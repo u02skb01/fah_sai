@@ -13,7 +13,7 @@ Built at the ETHChiangmai & Longevity Hackathon, 26 to 27 December 2026.
 4. **Settle:** if the season was clean, the village gets the other 70% and the funder gets a certificate. If it burned, the 70% goes back to the funder.
 5. **Dispute:** whoever loses from the report can challenge it. Kleros jurors decide using the [dispute policy](docs/dispute-policy.md).
 
-Fixed rules decide the result. A local AI model can put the evidence into plain words for jurors (`verifier/explain.js`). It doesn't decide anything and can't move money.
+Fixed rules decide the result. A local AI model can introduce the evidence to jurors in the voice of a TV lawyer, while the code writes the facts (`verifier/explain.js`). It doesn't decide anything and can't move money.
 
 ## The two demo villages
 

@@ -1,6 +1,6 @@
-// Writes a plain-English note about one evidence file, using a local model through Ollama.
+// Writes a note about one evidence file, with a TV-lawyer voice from a local model through Ollama.
 // Usage: node verifier/explain.js village-b
-// The note explains only. The code below does every comparison; the model just words them.
+// The note explains only. The code below writes every fact; the model only writes the opening and closing.
 // A person reads the note before it goes anywhere.
 const fs = require("fs");
 const path = require("path");
@@ -32,40 +32,37 @@ function facts(e) {
   return list;
 }
 
-/** Numbers in the note that are not in the facts. */
-function invented(note, source) {
-  const numbers = (s) => s.match(/\d+(\.\d+)?/g) || [];
-  const known = new Set(numbers(source).map(Number));
-  return numbers(note).filter((n) => !known.has(Number(n)));
-}
-
 async function explain(id) {
   const evidence = JSON.parse(fs.readFileSync(path.join(__dirname, "..", "evidence", id, "evidence.json"), "utf8"));
-  const source = facts(evidence).join("\n");
+  const list = facts(evidence);
+  // The model supplies the voice only. The facts are printed by the code, so it can't bend them.
   const prompt =
-    "Rewrite the facts below as one short paragraph in plain English for a juror. " +
-    "Keep every fact and add nothing: no opinions, causes, greetings or adjectives such as 'significant'. " +
-    "Copy every number and date exactly as written, without rounding. A fire point is a satellite detection, not a confirmed fire. " +
-    "Do not say how to vote. Return only the paragraph.\n\n" +
-    source;
+    "You are a sharp, confident lawyer in a TV drama, opening and closing a briefing to a jury about whether a field was burned. " +
+    "Use your own original words, with wit and swagger. Do not name any show or character. " +
+    "Do not state any facts, numbers, dates, evidence or verdict: a separate list of facts goes between your two parts. " +
+    "Do not take a side. The closing must tell the jury to weigh the facts and decide for themselves. " +
+    'Reply as JSON: {"opening": "one or two sentences", "closing": "one or two sentences"}';
   const res = await fetch(`${OLLAMA}/api/generate`, {
     method: "POST",
-    body: JSON.stringify({ model: MODEL, prompt, stream: false, options: { temperature: 0, seed: 1 } }),
+    body: JSON.stringify({
+      model: MODEL, prompt, stream: false, format: "json",
+      options: { temperature: 0.8, seed: Number(process.env.NOTE_SEED || 1) },
+    }),
   });
   if (!res.ok) throw new Error(`Ollama returned ${res.status}. Is it running, with ${MODEL} installed?`);
-  const note = (await res.json()).response.trim();
-  const extra = invented(note, source);
-  if (!note || extra.length) throw new Error(`Note rejected, it has numbers not in the evidence: ${extra.join(", ")}\n${note}`);
+  const { opening, closing } = JSON.parse((await res.json()).response);
+  const voice = `${opening} ${closing}`;
+  if (!opening || !closing || /\d|guilty|burn(ed|t)\b/i.test(voice))
+    throw new Error(`Note rejected, the model stated a fact or a verdict. Try another NOTE_SEED.\n${voice}`);
 
   const file = path.join(__dirname, "..", "evidence", id, "ai-note.md");
   fs.writeFileSync(
     file,
-    `**AI-generated explanation (${MODEL}, run locally). Not proof and not a decision.**\n\n${note}\n\n` +
-      `Facts given to the model:\n\n${facts(evidence).map((f) => `- ${f}`).join("\n")}\n`
+    `**AI-generated commentary (${MODEL}, run locally), in the voice of a TV lawyer. Not proof and not a decision.**\n\n` +
+      `*${opening.trim()}*\n\n${list.map((f) => `- ${f}`).join("\n")}\n\n*${closing.trim()}*\n`
   );
   console.log(fs.readFileSync(file, "utf8"));
 }
-
 explain(process.argv[2] || "village-b").catch((e) => {
   console.error("FAILED:", e.message);
   process.exit(1);

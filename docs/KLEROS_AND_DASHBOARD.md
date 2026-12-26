@@ -52,7 +52,9 @@ Our first run (case 24) used a GitHub link, so its description did not display.
 
 ### The AI note
 
-`node verifier/explain.js village-b` asks a local model (Ollama, `gemma3:4b`) to word the evidence, and saves [`ai-note.md`](../evidence/village-b/ai-note.md). Someone reads it, then `node scripts/testnet.js note` sends it to the case as evidence. It rejects notes with numbers that aren't in the evidence, but that doesn't catch wrong wording, so the read matters.
+`node verifier/explain.js village-b` asks a local model (Ollama, `gemma3:4b`) for an opening and a closing in the voice of a TV lawyer. The code writes the facts between them, and saves [`ai-note.md`](../evidence/village-b/ai-note.md). Someone reads it, then `node scripts/testnet.js note` sends it to the case as evidence. It rejects model lines that contain digits, "guilty" or "burned", but that doesn't catch every slant, so the read matters. Set `NOTE_SEED` to another number for a different draft.
+
+The note on case 25 is the earlier, plain version. The file in the repo is the new one.
 
 The note on case 25 was added **after the votes and the ruling**, so it did not influence them.
 
