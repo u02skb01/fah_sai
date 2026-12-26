@@ -39,6 +39,8 @@ Run on Arbitrum Sepolia on 26 December 2026. All 29 transactions are in [`deploy
 | Village challenges | | [Kleros case 24](https://sepolia.arbiscan.io/tx/0x0ae0432fcafd18e0b887afb8186e8887201cbebd6b0a98447994f9fea887550c) |
 | Settlement | [7 USDC to village, certificate 1](https://sepolia.arbiscan.io/tx/0xd2d7fdf03f09540c65062595d10614b4dc1f642a677b786c3c6c60f2046348ce) | [ruled "Burned", 7 USDC back to funder](https://sepolia.arbiscan.io/tx/0x952a6f3279ff8d50d6f81d69c92db7a4f15148f66cbd357ffb3858bf4907b789) |
 
+Guides: [architecture diagrams](docs/ARCHITECTURE.md) and [Kleros, wallets and dashboard](docs/KLEROS_AND_DASHBOARD.md).
+
 ## Run it
 Needs Node 24.
 
@@ -66,6 +68,7 @@ node scripts/testnet.js dispute
 ## Known limits
 - The testnet run covers one clean season and one dispute. The market contract is deployed, but no certificate has been listed, bought or retired on the public testnet.
 - We use the Kleros **development** court, whose periods last minutes. In the testnet run, as in rehearsals, **our own test wallet held all three juror votes** and we chose how it voted, so it shows the process working, not an independent verdict.
+- The Kleros web app shows our case as "dispute data is not valid", so jurors can't read the question there. See [the guide](docs/KLEROS_AND_DASHBOARD.md#known-problem-the-case-description-does-not-display).
 - One trusted verifier wallet submits reports. The dispute step is the check on it.
 - The burn rule can miss small or low-heat fires, and other land changes can look like a burn. Conflicting signs are marked "unclear" and need a person. We picked Village B by searching for a clear example, so it says nothing about accuracy.
 - If a village burns, the first 30% isn't recovered. The 30/70 split is our assumption.

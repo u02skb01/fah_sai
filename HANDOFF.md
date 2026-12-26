@@ -11,6 +11,8 @@ Updated 26 December 2026. Submission closes around 08:00 on 27 December. Aim for
 - Don't edit the evidence files or `docs/residue-guide.md`. Their hashes are on chain.
 - Addresses and transaction links are in `deployments/arbitrumSepolia.json`. The deploy and season commands skip what is already done.
 
+**Open:** Kleros case 24 shows "dispute data is not valid" (likely the https policyURI). Fixing it means a redeploy. See docs/KLEROS_AND_DASHBOARD.md.
+
 ## Traps
 - On this Windows PC, Smart App Control blocks Hardhat's local chain. Leave it on. `npx hardhat compile` works. Run tests in Docker (`node:24-slim`).
 - Kleros's development court can mark a case as ruled even if our escrow ran out of gas. The script sends extra gas, and `settleRuling(id)` recovers the money if it still happens.
