@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Fah Sai clickable mock</title>
+<meta name="claude:search" content="Clickable mock of Fah Sai, which pays villages not to burn. Replays the 2025 season for two invented villages with real satellite images, fire detections and Chiang Mai PM2.5. Village A is clean and paid. Village B is likely burned and goes to Kleros.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light;--ink:#12191d;--sub:#56636a;--line:#dde3e5;--bg:#f4f6f6;--grn:#0c6b4e;--red:#c23a14;--redbg:#fcebe4;--blue:#1b5fc7;--bluebg:#e8f0fc;--grnbg:#e4f3ec;--ambbg:#fdf1d3}
+*{box-sizing:border-box;min-width:0}html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 'IBM Plex Sans',system-ui,sans-serif;font-variant-numeric:tabular-nums;display:flex;flex-direction:column;overflow-x:clip}
+h1,h2,p,dl,dd,figure{margin:0}h1{font-size:24px;line-height:1.2;font-weight:600}h2{font-size:15px;font-weight:600}
+.w{width:100%;max-width:1400px;margin:0 auto;padding-inline:max(16px,1.8vw)}.row{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px}
+.sub{color:var(--sub)}.sm{font-size:13px}a{color:#144a9e}
+button{font:inherit;font-weight:500;color:inherit;min-height:36px;border-radius:6px;border:1px solid #b7c1c5;background:#fff;padding:0 14px;cursor:pointer}button:hover:not(:disabled){border-color:var(--ink)}button:disabled{color:#8d999e;cursor:default}
+:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.main{background:var(--grn);border-color:var(--grn);color:#fff;font-weight:600;min-height:42px}.main:hover:not(:disabled){background:#09543d}
+.link{border:0;background:none;padding:0;min-height:0;color:#144a9e;text-decoration:underline;text-underline-offset:2px}
+.top{background:#fff;border-bottom:1px solid var(--line)}.top .w{min-height:56px;gap:6px 24px}.brand{border:0;padding:0;font-size:18px;font-weight:700;background:none}.nav{border:0;border-radius:0;padding:0;min-height:56px;font-weight:600;border-bottom:2px solid var(--grn);margin-bottom:-1px;background:none}
+.net{margin-left:auto}.who{display:flex;align-items:center;gap:8px;font-weight:500}.who i{width:28px;height:28px;border-radius:50%;background:var(--ink);color:#fff;font:600 12px/28px 'IBM Plex Sans',sans-serif;text-align:center}
+main{flex:1 0 auto;padding-block:18px 28px}
+.st{display:inline-block;font-weight:600;font-size:13px;border-radius:4px;padding:2px 8px;background:#e6ebec;white-space:nowrap}.st.ok{background:var(--grnbg);color:#07523a}.st.hot{background:var(--redbg);color:#9b2a0a}.st.amb{background:var(--ambbg);color:#6b4a00}.st.ai{background:var(--bluebg);color:#144a9e}
+.card{background:#fff;border:1px solid var(--line);border-radius:8px}.ch{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 12px;padding:12px 16px;min-height:46px}.cb{padding:0 16px 16px}
+.crumb{display:flex;gap:6px;margin-bottom:6px;font-size:13px;color:var(--sub)}.head{margin-bottom:16px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 350px;gap:16px;align-items:start}.col{display:grid;gap:16px}
+.kv div{display:flex;justify-content:space-between;gap:16px;padding:7px 0;border-top:1px solid var(--line)}.kv dt{color:var(--sub)}.kv dd{font-weight:500;text-align:right}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--line)}.tabs button{border:0;border-radius:0;background:none;text-align:left;padding:12px 16px 11px;border-bottom:2px solid transparent;margin-bottom:-1px;font-weight:400}.tabs button+button{border-left:1px solid var(--line)}.tabs [aria-selected=true]{border-bottom-color:var(--grn);background:#f8faf9}.tabs button:disabled{color:inherit}
+.tabs span{display:block;color:var(--sub);font-size:13px}.tabs b{display:block;font-size:17px;font-weight:600;line-height:1.35}.tabs .hot b{color:#a83210}.tabs .ok b{color:var(--grn)}
+.pane{padding:14px 16px 16px;min-height:404px}.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 28px;margin-bottom:12px;min-height:32px}
+.seg{display:flex}.seg button{min-height:30px;padding:0 10px;font-size:13px;border-radius:0;margin-left:-1px}.seg button:first-child{border-radius:5px 0 0 5px}.seg button:last-child{border-radius:0 5px 5px 0}.seg [aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}figcaption{display:flex;justify-content:space-between;gap:8px;font-size:13px;margin-bottom:6px;font-weight:600}figcaption span{font-weight:400;color:var(--sub)}
+.img{position:relative;aspect-ratio:480/344;overflow:hidden;border-radius:4px;background:#e6eaeb}.img img{position:absolute;left:0;width:100%;height:139.54%}.img svg{position:absolute;inset:0;width:100%;height:100%}svg{display:block;width:100%}
+.nums{display:flex;flex-wrap:wrap;gap:6px 32px}.nums dt{font-size:13px;color:var(--sub)}.nums dd{font-size:18px;font-weight:600}.nums small{font-size:13px;font-weight:400;color:var(--sub)}.sw{display:inline-block;width:14px;height:3px;margin-right:6px;vertical-align:4px}
+.plot{position:relative}.tip{position:absolute;top:0;pointer-events:none;background:var(--ink);color:#fff;font-size:13px;border-radius:4px;padding:6px 9px;white-space:nowrap;display:none}
+.pay{display:grid;grid-template-columns:3fr 7fr;gap:3px;margin:2px 0 14px}.pay i{height:10px;background:#c9d2d5}.pay i:first-child{border-radius:5px 0 0 5px}.pay i:last-child{border-radius:0 5px 5px 0}.pay .paid{background:var(--grn)}.pay .lock{background:#e0b13a}.pay .back{background:#7d8a90}
+.amt{font-size:28px;font-weight:600;line-height:1.1;margin-bottom:12px}.amt small{font-size:14px;font-weight:400;color:var(--sub);margin-left:6px}
+.pays+*{margin-top:14px}.pays{list-style:none;margin:0;padding:0}.pays li{display:grid;grid-template-columns:1fr auto;gap:0 12px;padding:8px 0;border-top:1px solid var(--line)}.pays b{font-weight:600}.pays .sub{font-size:13px}.pays span:nth-child(even){text-align:right}
+.full{width:100%}
+table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:10px 16px;border-top:1px solid var(--line);vertical-align:middle}thead th{font-size:13px;font-weight:500;color:var(--sub);padding-block:8px}.x{overflow-x:auto}td.r,th.r{text-align:right}
+.list td{padding-block:14px}.list tbody tr{cursor:pointer}.list tbody tr:hover{background:#f8faf9}.thumb{display:flex;align-items:center;gap:14px}.thumb img{width:76px;height:54px;object-fit:cover;border-radius:4px}.open{border:0;background:none;padding:0;min-height:0;font-weight:600;font-size:16px}.open::after{content:''}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:16px 0}.stats div{padding:14px 16px}.stats dt{color:var(--sub)}.stats dd{font-size:24px;font-weight:600}
+.steps{list-style:none;margin:0 0 12px;padding:0}.steps li{display:grid;grid-template-columns:12px 1fr auto;gap:10px;align-items:center;padding:6px 0;color:#6b777c}.steps li::before{content:'';width:9px;height:9px;border-radius:50%;border:2px solid #b7c1c5}.steps .done{color:var(--ink)}.steps .done::before{background:var(--grn);border-color:var(--grn)}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--blue);animation:p .8s infinite alternate;margin-right:7px}.pop{animation:pop .45s ease-out}@keyframes pop{from{opacity:0}}@keyframes p{to{opacity:.2}}
+footer{position:sticky;bottom:0;background:#22292d;color:#dbe2e4;font-size:13px;z-index:2}footer .w{padding-block:8px;padding-bottom:max(8px,env(safe-area-inset-bottom))}footer button{min-height:32px;font-size:13px;background:none;color:#fff;border-color:#6b777c}footer button:hover:not(:disabled){border-color:#fff}footer .go{background:#fff;color:var(--ink);border-color:#fff;font-weight:600}footer .end{margin-left:auto}
+dialog{border:0;border-radius:10px;padding:22px;width:min(440px,calc(100vw - 32px));color:var(--ink);background:#fff;box-shadow:0 20px 60px rgb(0 0 0/.3)}dialog::backdrop{background:rgb(18 25 29/.5)}dialog h2{font-size:18px;margin-bottom:12px}dialog .btns{display:flex;gap:10px;margin-top:18px}dialog .btns button{flex:1;min-height:42px}
+.log .kv div{justify-content:flex-start}.log dt{flex:0 0 110px}.log dd{text-align:left;font-weight:400}
+dialog.rep{width:min(1000px,calc(100vw - 32px));max-height:calc(100dvh - 48px)}.rep th,.rep td{padding-inline:0 14px;vertical-align:top}.rep table{min-width:760px}.rep h3{font-size:14px;margin:20px 0 8px}
+select{font:inherit;min-height:36px;border:1px solid #b7c1c5;border-radius:5px;background:#fff;color:inherit;padding:0 8px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:1000px){.grid{grid-template-columns:minmax(0,1fr)}.side{order:-1}}
+@media(max-width:640px){.tabs{grid-template-columns:1fr 1fr}.tabs button:nth-child(3){border-left:0}.net{display:none}.who{margin-left:auto}.stats{gap:8px}.stats div{padding:10px 12px}.stats dd{font-size:18px}footer .end{margin:0;width:100%}.hide{display:none}th,td{padding-inline:10px}.pane{min-height:0}.thumb img{display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<header class="top"><div class="w row"><button class="brand" data-home="1">Fah Sai</button><button class="nav" data-home="1" id="home">Agreements</button><span class="st net">Test network</span><span class="who" id="who"></span></div></header>
+<main><div class="w" id="main"></div></main>
+<footer><div class="w row"><strong>Demo</strong><button class="go" id="next"></button><button id="reset">Reset</button><span id="clock"></span>
+<span class="end">Real 2025 satellite data. Invented villages. <span id="ailab"></span>Simulated payments. Transaction links open our earlier test run on another field.</span></div></footer>
+<dialog id="dlg" aria-labelledby="dt"></dialog>
+<div class="sr" aria-live="polite" id="live"></div>
+<script src="engine-data.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),esc=x=>String(x).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+// Everything about the evidence comes from engine-data.js, which ai-engine/run.js writes after a run. Village names are invented.
+const E=window.ENGINE;
+const N=151,MON=['January','February','March','April','May'],LEN=[31,28,31,30,31],OFF=[0,31,59,90,120];
+const dn=(m,d)=>OFF[m]+d,mo=n=>{let m=4;while(n<=OFF[m])m--;return m},dd=n=>n-OFF[mo(n)],lbl=n=>`${dd(n)} ${MON[mo(n)].slice(0,3)}`;
+const day=x=>dn(+x.slice(5,7)-1,+x.slice(8));
+const FARMS={};
+for(const [k,crop] of [['A',0],['B',68]]){
+ const e=E[k],v=e.run;
+ FARMS[k]={k,name:'Village '+k,no:k==='A'?1:2,crop,run:v,b:day(v.imagePair.before),a:day(v.imagePair.after),go:day(v.trigger.date),scar:e.burnScar,burned:v.rules.result==='burned',
+  fire:v.rules.fireDate?day(v.rules.fireDate):0,fires:v.rules.fires,det:e.firePoints[0],cams:e.imageDates.map(day),air:e.air,plants:e.plants.map(x=>({...x,n:day(x.date)}))};
+ FARMS[k].s=FARMS[k].cams[0];
+}
+// Who assessed the evidence. A stand-in run must never be shown as AI.
+const aiName=f=>f.run.runMode==='LIVE_AI'?'AI, '+esc(f.run.model):'AI stand-in';
+const air=n=>FARMS[S.farm].air[n-1],mean=n=>air(n).mean;
+const aqi=c=>{const[a,b,i,j]=[[0,9,0,50],[9.1,35.4,51,100],[35.5,55.4,101,150],[55.5,125.4,151,200]].find(z=>c<=z[1]);return Math.round(i+(j-i)*(c-a)/(b-a))};
+// Demo clock: the key dates (each waits for the demo bar), then the steps of the check.
+const KEY={start:'img',record_image_findings:'mark',weigh_explanations:'weigh'};
+const beats=k=>{
+ const f=FARMS[k];
+ return [{d:f.s,stop:1},...(f.fire?[{d:f.fire,k:'heat',stop:1}]:[]),
+  ...f.run.steps.map(s=>({d:f.go,k:s.topic?'src-'+s.topic:KEY[s.tool]||s.tool,ai:1,ms:({start:700,check_fire_points:150,check_burn_scar:150,compare_images:700,record_image_findings:1500,weigh_explanations:700,finish:150,final_assessment:150})[s.tool]||1400})),
+  {d:f.go,k:'res',ms:0},{d:N,k:'end',ms:0}];
+};
+const BEATS={A:beats('A'),B:beats('B')};
+const at=(f,k)=>BEATS[f].findIndex(b=>b.k===k);
+const fresh=()=>({money:'unfunded',i:0,play:false,tab:'',ir:true,plan:3,v2:1});
+let S={farm:'A',home:true,A:fresh(),B:fresh()},timer=0,busy=false,last='';
+const cur=()=>S[S.farm],beatOf=k=>BEATS[k][S[k].i],beat=()=>beatOf(S.farm),passedOf=(f,k)=>at(f,k)>-1&&S[f].i>=at(f,k),passed=k=>passedOf(S.farm,k),just=k=>cur().i===at(S.farm,k)&&last!==S.farm+cur().i?'pop':'';
+const signedOf=k=>!['unfunded','funded'].includes(S[k].money);
+const cap=x=>x[0].toUpperCase()+x.slice(1);
+function status(k){
+ const m=S[k].money,f=FARMS[k];
+ if(m!=='escrow')return {unfunded:['Awaiting funding',''],funded:['Awaiting signature','amb'],approved:['Challenge window','amb'],paid:['Completed','ok'],withhold:['Payment withheld','hot'],disputed:['In dispute','hot'],refunded:['Closed, refunded','']}[m];
+ return passedOf(k,'end')?['Needs decision','amb']:beatOf(k).ai?['Assessing','ai']:passedOf(k,'heat')?['Fire detected','hot']:['Active','ok'];
+}
+const role=()=>S.home?'Operator':({unfunded:'Funder',funded:'Village',withhold:'Village'})[cur().money]||'Operator';
+const PLANS=['Bale and sell','Plough in','Compost or mushrooms','Biochar','Biomass power','Mixed crops'];
+const TX='https://sepolia.arbiscan.io/tx/',KLEROS='https://dev--kleros-v2-testnet.netlify.app/#/cases/25';
+// Real transactions from the team's test run (fah_sai/deployments/arbitrumSepolia.json), read back from the chain on 27 December 2026.
+// The run used different fields from the ones shown here, so the demo bar and the column title must always say so.
+const REAL={A:[['Funder','Locked 10','0xcb139fc885e8426878e415b6352e2ca1154dbc6633fdd69e95ef8e6c6c03946a'],['Village','Signed, received 3','0xfc3f477dd67eaa6c60f8ab9e3811073edebffcfd6a9dd9e1b2cef045e95be707'],['Operator','Reported clean','0xc7137e913432159f33a2db046cc0c01138561a9beac19ce01c13ebbaba2a7e3a'],['Contract','Paid 7, issued certificate','0xfe4e3945f6d9e24999025e32fa4d6dede86687cf2a03b7311fd5a0a72985593c']],
+ B:[['Funder','Locked 10','0x5fc5eccf5c708abd36f9a84ca080411caf81f2132fa44aaa34df8cff539bc561'],['Village','Signed, received 3','0xf423ae7491249f434bd4f2ccd1407a62fbe4ea01ab99b46cf9a27e74f1a377e4'],['Operator','Reported burned','0xc2286c8cab6b63db7ce840322a2e040271e6bcbdc336e9c5cbde79fdd448f893'],['Village','Challenged at Kleros','0x107408b71a552479b01a1c10cb14bc914867440d7d4c365dca3b128ec6953a37'],['Kleros','Ruled burned, 7 returned','0x5080cf373e97cc3eed2deaa02c450fc52a3876c77515fb242b57d33cb84582d3']]};
+const CASE=[['18:59','Case opened','0x107408b71a552479b01a1c10cb14bc914867440d7d4c365dca3b128ec6953a37'],['19:00','Evidence file sent','0x15c64e8511ed655179dedd0cab9292c4c2761dd636f3b113f69de0661fc548b0'],['19:00','Jurors drawn','0x07dbfb64a8bede2585672b2582115cb72d02f8f39bcdfe123dc223c83ccc0fbc'],['19:02','Hidden votes sent','0xb22d494e706a05bdfc54382afc65f2b0dd2f75d0b49301d9c47c74ed6cdf80ed'],['19:02','Votes revealed','0x7cc23b3e4199de77d925696c1d06f62f4071d23f48e06099b42d3ad22cdd0cb1'],['19:12','Appeal window closed','0x0481086ae55f911baefcdd47fdab67110325eea5f58436e353630d6fe6c463b2'],['19:12','Ruled burned, 7 returned','0x5080cf373e97cc3eed2deaa02c450fc52a3876c77515fb242b57d33cb84582d3']];
+const ext=(u,x)=>`<a href="${u}" target="_blank" rel="noopener">${x}</a>`,tx=h=>ext(TX+h,h.slice(0,6)+'…'+h.slice(-4));
+
+const lab=(x,y,w,t,c)=>`<rect x="${x}" y="${y}" width="${w}" height="25" rx="3" fill="${c}"/><text x="${x+w/2}" y="${y+18}" font-size="16" font-weight="600" text-anchor="middle" fill="#fff">${t}</text>`;
+// Images are the engine's own files, unedited. The outline and marks are drawn on top.
+const MARK={NEW_DARK_PATCH:'Burn mark',CLOUD_SHADOW:'Cloud shadow',CLOUD:'Cloud',OTHER:'Change'};
+function field(o){
+ const f=FARMS[S.farm],top=f.crop,H=344;
+ const marks=!o.mark?'':f.run.imageFindings.filter(x=>x.image===o.w&&MARK[x.type]).map(x=>{const[l,u,q,d]=x.box.map(z=>z*480),T=Math.max(u,top+3),D=Math.min(d,top+H-3),W=MARK[x.type].length*9+18,X=Math.min(Math.max((l+q)/2-W/2,4),476-W),c=16;
+  if(D-T<6)return'';
+  return `<path d="M${l} ${T+c}V${T}H${l+c}M${q-c} ${T}H${q}V${T+c}M${q} ${D-c}V${D}H${q-c}M${l+c} ${D}H${l}V${D-c}" fill="none" stroke="#7cbcff" stroke-width="4"/>${lab(X,x.touchesPlot?326:D+6,W,MARK[x.type],'#1b5fc7')}`}).join('');
+ return `<div class="img"><img style="top:${-top/H*100}%" src="${S.farm}-${o.w}-${o.ir?'infrared':'colour'}.png" alt="Satellite image of the field, ${o.ir?'infrared':'true colour'}"><svg viewBox="0 ${top} 480 ${H}" aria-hidden="true">
+ <rect x="160" y="160" width="160" height="160" fill="none" stroke="#ffd800" stroke-width="3.5"/>
+ ${o.heat?`<rect x="84" y="84" width="312" height="312" fill="none" stroke="#ff7a4d" stroke-width="3.5" stroke-dasharray="9 6"/>${lab(190,72,166,'Fire point, '+lbl(f.fire),'#b83510')}`:''}
+ ${marks?`<g class="${just('mark')}">${marks}</g>`:''}
+ <path d="M14 ${top+328}V${top+334}H54V${top+328}" stroke="#fff" stroke-width="2.4" fill="none"/><text x="12" y="${top+321}" font-size="15" fill="#fff" font-weight="600" paint-order="stroke" stroke="#000" stroke-opacity=".5" stroke-width="3">100 m</text></svg></div>`;
+}
+const fig=(t,s,o)=>`<figure><figcaption>${t}<span>${s}</span></figcaption>${field(o)}</figure>`;
+const kv=a=>`<dl class="kv">${a.map(x=>`<div><dt>${x[0]}</dt><dd>${x[1]}</dd></div>`).join('')}</dl>`;
+const card=(t,chip,body)=>`<section class="card"><div class="ch"><h2>${t}</h2>${chip||''}</div><div class="cb">${body}</div></section>`;
+const chip=x=>`<span class="st ${x[1]}">${x[0]}</span>`;
+
+const NAMES={images:'Images',fire_points:'Fire points',plant_health:'Plant health',air_quality:'Air quality'};
+const VERDICT={images:{POINTS_TO_BURNING:'Burn mark',NO_SIGN_OF_BURNING:'No burn mark'},fire_points:{POINTS_TO_BURNING:'Detected',NO_SIGN_OF_BURNING:'None'},plant_health:{POINTS_TO_BURNING:'Sharp drop',NO_SIGN_OF_BURNING:'No sharp drop'}};
+const reading=()=>{const k=beat().k;return !beat().ai?'':k.startsWith('src-')?k.slice(4):passed('src-air_quality')?'air_quality':'images'};
+const tab=()=>reading()||cur().tab||'images';
+function evidence(){
+ const s=cur(),f=FARMS[S.farm],d=beat().d,res=passed('res'),heat=f.fire&&passed('heat'),after=passed('img'),t=tab(),rd=reading();
+ const near=n=>f.plants.find(x=>x.n===n),n2=x=>x.toFixed(2),lastImg=f.cams.filter(n=>n<=d).at(-1),lp=near(lastImg);
+ const w=d>=f.b?'before':'start',wd=w==='before'?f.b:f.s;
+ if(!signedOf(S.farm))return `<section class="card"><div class="ch"><h2>Field</h2><span class="sub">16 ha</span></div><div class="cb"><div class="pair">${fig('True colour',lbl(f.s)+' 2025',{w:'start'})}${fig('Infrared',lbl(f.s)+' 2025',{w:'start',ir:1})}</div></div></section>`;
+ const val={images:lbl(lastImg),fire_points:heat?`${f.fires} detected`:'None',plant_health:n2(lp.plot),air_quality:`${mean(d).toFixed(0)} µg/m³`},sub={images:'Latest image',fire_points:'Fire points',plant_health:'Plant health',air_quality:'PM2.5'};
+ const tabs=Object.keys(NAMES).map(k=>{const V=res?f.run.sources.find(x=>x.source===k)?.verdict:'',c=V==='POINTS_TO_BURNING'?'hot':V==='NO_SIGN_OF_BURNING'?'ok':'',x=!V?val[k]:V==='CONTEXT_ONLY'?'Regional only':VERDICT[k]?.[V]||'Unclear';
+  return `<button role="tab" id="tab-${k}" data-tab="${k}" aria-selected="${t===k}" class="${rd===k?'':c||(k==='fire_points'&&heat?'hot':'')}" ${rd?'disabled':''}><span>${res?NAMES[k]:sub[k]}</span><b>${rd===k?'<i class="dot"></i>Checking':x}</b></button>`}).join('');
+ let body='';
+ if(t==='images')body=after?`<div class="bar"><span class="sub">Burn scar <b style="color:var(--ink)">${f.scar.plotPct}%</b> of field. Threshold ${f.scar.limitPct}%</span><div class="seg" role="group" aria-label="Image type"><button id="v-ir" data-ir="1" aria-pressed="${s.ir}">Infrared</button><button id="v-col" data-ir="0" aria-pressed="${!s.ir}">True colour</button></div></div><div class="pair">${fig('Before',lbl(f.b)+' 2025',{w:'before',ir:s.ir,mark:passed('mark')})}${fig('After',lbl(f.a)+' 2025',{w:'after',ir:s.ir,mark:passed('mark')})}</div>`
+  :`<div class="pair">${fig('True colour',lbl(wd)+' 2025',{w,heat})}${fig('Infrared',lbl(wd)+' 2025',{w,ir:1})}</div>`;
+ else if(t==='fire_points')body=`<div class="pair">${fig('Search area, 390 m around the field',lbl(after?f.a:wd)+' 2025',{w:after?'after':w,heat})}<div>${heat?kv([['Date',lbl(f.fire)+' 2025'],['Time of day',f.det.part==='night'?'Night':'Day'],['Confidence',cap(esc(f.det.confidence))],['Location accuracy','About 375 m'],['Source','NASA FIRMS, VIIRS']]):kv([['Detections','None'],['Period',`1 Jan – ${lbl(d)} 2025`],['Location accuracy','About 375 m'],['Source','NASA FIRMS, VIIRS']])}</div></div>`;
+ else if(t==='plant_health'){const p=near(f.b),q=near(f.a),z=k=>after?`${n2(p[k])} → ${n2(q[k])}`:n2(lp[k]);
+  body=`<div class="bar"><dl class="nums"><div><dt><i class="sw" style="background:var(--grn)"></i>This field</dt><dd>${z('plot')}</dd></div><div><dt><i class="sw" style="background:#87949a"></i>Surrounding land</dt><dd>${z('around')}</dd></div><div><dt>Period</dt><dd>${after?`${lbl(f.b)} – ${lbl(f.a)}`:lbl(lastImg)}</dd></div></dl></div><div class="plot"><svg id="chart" data-m="plants" role="img" aria-label="Plant health index of this field and the surrounding land"></svg><div class="tip" id="tip"></div></div>`}
+ else{const m=mean(d);body=`<div class="bar"><dl class="nums"><div><dt>PM2.5, ${lbl(d)}</dt><dd>${m.toFixed(1)} <small>µg/m³</small></dd></div><div><dt>US AQI</dt><dd>${aqi(m)}</dd></div><div><dt>Sensor</dt><dd>Up to 50 km away</dd></div><div><dt>Used in result</dt><dd>No</dd></div></dl></div><div class="plot"><svg id="chart" data-m="season" role="img" aria-label="Daily mean PM2.5 at a regional sensor"></svg><div class="tip" id="tip"></div></div>`}
+ return `<section class="card"><div class="tabs" role="tablist" aria-label="Evidence">${tabs}</div><div class="pane" role="tabpanel">${body}</div></section>`;
+}
+const BTN={unfunded:['fund','Fund 10 USDC'],funded:['sign','Review and sign'],withhold:['contest','Contest decision']};
+function payment(){
+ const m=cur().money,f=FARMS[S.farm],ready=m==='escrow'&&passed('end'),b=ready?(f.burned?['hold','Withhold 7 USDC']:['pay','Approve 7 USDC']):BTN[m];
+ const one=signedOf(S.farm)?['Paid','ok','paid']:m==='funded'?['Locked','amb','lock']:['Not funded','',''],two=m==='unfunded'?['Not funded','','']:m==='paid'?['Paid','ok','paid']:m==='refunded'?['Returned to funder','','back']:m==='withhold'||m==='disputed'?['Withheld','hot','lock']:m==='approved'?['Approved','amb','lock']:['Locked','amb','lock'];
+ const locked=m==='unfunded'||m==='paid'||m==='refunded'?0:m==='funded'?10:7;
+ return card('Payment','',`<p class="amt">${m==='unfunded'?10:locked} USDC<small>${m==='unfunded'?'to fund':'in escrow'}</small></p><div class="pay"><i class="${one[2]}"></i><i class="${two[2]}"></i></div>
+ <ul class="pays"><li><b>3 USDC</b>${chip(one)}<span class="sub">On signing</span></li><li><b>7 USDC</b>${chip(two)}<span class="sub">After 31 May, if not burned</span></li></ul>
+ ${b?`<button class="main full" id="act-${b[0]}" data-act="${b[0]}">${b[1]}</button>`:''}${m==='withhold'?'<p class="sub sm" style="margin-top:8px">5 minutes to contest</p>':m==='approved'?'<p class="sub sm">Released when the 5-minute challenge window closes</p>':''}`);
+}
+function assessment(){
+ const f=FARMS[S.farm],v=f.run,d=beat().d;
+ if(!signedOf(S.farm))return'';
+ if(!passed('res'))return card('Assessment',beat().ai?chip(['In progress','ai']):chip(passed('heat')?['Waiting for clear image','amb']:['Monitoring','']),kv([['Season day',`${d} of ${N}`],['Clear images',f.cams.filter(n=>n<=d).length],['Fire points',passed('heat')?f.fires:0]]));
+ return card('Assessment',chip([esc(v.headline.startsWith('Likely')?'Likely burned':v.headline),f.burned?'hot':v.clean?'ok':'amb']),kv([['Recommendation',esc(cap(v.recommendation))],['Date',lbl(f.go)+' 2025'],['Assessed by',aiName(f)]])+v.notes.map(x=>`<p class="sm" style="margin-top:6px"><b>${esc(x)}</b></p>`).join('')+'<button class="full" id="report" style="margin-top:10px">View report</button>');
+}
+function outcome(){
+ const m=cur().money;
+ if(m==='disputed'||m==='refunded'){const n=m==='refunded'?7:3;return card('Dispute',chip(m==='refunded'?['Ruled: burned','hot']:['Voting','amb']),`<ul class="steps">${CASE.map((c,i)=>`<li class="${i<n?'done':''}"><span>${c[1].replace('Ruled burned, 7 returned','Ruling')}</span>${i<n?tx(c[2]):''}</li>`).join('')}</ul>${kv([['Court','Kleros test court'],['Case',ext(KLEROS,'25')],['Field','Test-run field, not this one'],['Votes','All 3 by our own wallet']])}`)}
+ return m==='paid'?card('Clean Air Certificate',chip(['Issued','ok']),kv([['Number','1'],['Owner','Funder'],['Field','Test-run field, not this one'],['Season','1 Jan – 31 May 2025'],['Contract',ext('https://sepolia.arbiscan.io/address/0xEF1a192900F1434D68028DCb567B72D3a9D3fBBF','0xEF1a…fBBF')]])):'';
+}
+function activity(){
+ const m=cur().money,f=FARMS[S.farm],T=REAL[S.farm],L=[],past=x=>['unfunded','funded','escrow','approved','withhold','paid','disputed','refunded'].indexOf(m)>=x;
+ if(past(1))L.push(['1 Jan','10 USDC locked in escrow','Funder',tx(T[0][2])]);
+ if(past(2))L.push(['1 Jan','Agreement signed, 3 USDC paid','Village',tx(T[1][2])]);
+ if(past(2)){if(passed('heat'))L.push([lbl(f.fire),'Fire detected near the field','NASA FIRMS','']);if(passed('img')&&f.fire)L.push([lbl(f.a),'Clear image received','Sentinel-2','']);if(passed('res'))L.push([lbl(f.go),'Assessment: '+esc(f.run.headline[0].toLowerCase()+f.run.headline.slice(1)),aiName(f),''])}
+ if(past(3))L.push(['31 May',f.burned?'Reported burned, 7 USDC withheld':'Reported clean, payment approved','Operator',tx(T[2][2])]);
+ if(m==='paid')L.push(['31 May','7 USDC paid, certificate issued','Escrow contract',tx(T[3][2])]);
+ if(m==='disputed'||m==='refunded')L.push(['31 May','Decision contested, Kleros case opened','Village',tx(T[3][2])]);
+ if(m==='refunded')L.push(['31 May','Ruled burned, 7 USDC returned to funder','Kleros',tx(T[4][2])]);
+ return L.length?`<section class="card"><div class="ch"><h2>Activity</h2></div><div class="x"><table><thead><tr><th scope="col">Date</th><th scope="col">Event</th><th scope="col" class="hide">By</th><th scope="col" class="r">Test-run transaction</th></tr></thead><tbody>${L.reverse().map(x=>`<tr><td class="sub" style="white-space:nowrap">${x[0]}</td><td>${x[1]}</td><td class="sub hide">${x[2]}</td><td class="r">${x[3]||'–'}</td></tr>`).join('')}</tbody></table></div></section>`:'';
+}
+function detail(){
+ const s=cur(),f=FARMS[S.farm];
+ return `<div class="head"><div class="crumb"><button class="link" data-home="1" id="home2">Agreements</button><span>/</span><span>${f.name}</span></div><div class="row"><h1>${f.name}</h1>${chip(status(S.farm))}</div></div>
+ <div class="grid"><div class="col">${evidence()}${activity()}</div><div class="col side">${payment()}${outcome()}${assessment()}
+ ${card('Terms','',kv([['Commitment','No open burning'],['Season','1 Jan – 31 May 2025'],['Field','16 ha'],['Residue plan',signedOf(S.farm)?PLANS[s.plan]:'Chosen at signing'],['If burned','7 USDC returns to funder'],['Disputes','Kleros']]))}</div></div>`;
+}
+function home(){
+ const amt=k=>({unfunded:[0,0],funded:[10,0],paid:[0,10],refunded:[0,3]})[S[k].money]||[7,3],sum=i=>amt('A')[i]+amt('B')[i];
+ const need=['A','B'].filter(k=>S[k].money==='escrow'&&passedOf(k,'end')).length;
+ return `<h1>Agreements</h1><dl class="stats"><div class="card"><dt>In escrow</dt><dd>${sum(0)} USDC</dd></div><div class="card"><dt>Paid to villages</dt><dd>${sum(1)} USDC</dd></div><div class="card"><dt>Needs decision</dt><dd>${need}</dd></div></dl>
+ <section class="card x"><table class="list"><thead><tr><th scope="col">Village</th><th scope="col" class="hide">Season</th><th scope="col" class="hide">Fire points</th><th scope="col">Reward</th><th scope="col" class="hide">In escrow</th><th scope="col">Status</th></tr></thead><tbody>${['A','B'].map(k=>`<tr data-farm="${k}"><td><div class="thumb"><img src="${k}-start-colour.png" alt=""><div><button class="open" id="f${k}" data-farm="${k}">${FARMS[k].name}</button><div class="sub sm">16 ha</div></div></div></td><td class="hide">1 Jan – 31 May 2025</td><td class="hide">${!signedOf(k)?'–':passedOf(k,'heat')?FARMS[k].fires:0}</td><td>10 USDC</td><td class="hide">${amt(k)[0]} USDC</td><td>${chip(status(k))}</td></tr>`).join('')}</tbody></table></section>`;
+}
+function report(){
+ const W={FITS:'Fits',UNCLEAR:'Unclear',AGAINST:'Against'},f=FARMS[S.farm],v=f.run,d=$('dlg'),c=x=>`<td><b>${W[x.value]}</b><br><span class="sub">${esc(x.reason)}</span></td>`;
+ d.className='rep';d.innerHTML=`<div class="row" style="justify-content:space-between"><h2 id="dt" style="margin:0">Assessment report, ${f.name}</h2><button id="no">Close</button></div><p style="margin-top:10px">${esc(v.summary)}</p>
+ <h3>Possible explanations</h3><div class="x"><table><thead><tr>${['Explanation',...Object.values(NAMES),'Conclusion'].map(x=>`<th scope="col">${x}</th>`).join('')}</tr></thead><tbody>${v.explanations.map(x=>`<tr><th scope="row">${x.name}</th>${Object.keys(NAMES).map(k=>c(x.cells[k])).join('')}<td><b>${x.conclusion}</b></td></tr>`).join('')}</tbody></table></div>
+ <h3>Limits</h3><p class="sub">${v.uncertainties.map(x=>esc(x.replace(/\.$/,''))+'.').join(' ')} Air quality is regional and is not used in the result.</p>
+ <h3>Run log</h3><div class="log">${kv(v.steps.map(s=>[s.actor==='CODE'?'Fixed rule':aiName(f),esc(s.result)]))}</div>
+ <h3>Method</h3><p class="sub">${aiName(f).startsWith('AI,')?'':'No AI model is connected. A stand-in program compares pixels and numbers. '}Plant health is the satellite NBR index. PM2.5 comes from a public sensor (AirGradient, via OpenAQ), corrected with the US EPA formula. Grey days are modelled (CAMS, via Open-Meteo). Contains modified Copernicus Sentinel data 2025. Fires: NASA FIRMS.</p>`;
+ d.showModal();$('no').onclick=()=>d.close();
+}
+let pts=[];
+function chart(){
+ const v=$('chart');if(!v)return;
+ const W=v.clientWidth||500,P=v.dataset.m==='plants',H=P?338:361,L=42,R=W-12,B=H-26,T=22,f=FARMS[S.farm],d=beat().d,fire=f.fire;
+ const y=P?k=>B-(B-T)*(k+.1)/.6:k=>B-(B-T)*k/100,x=k=>L+(R-L)*(k-.5)/N;
+ const tx=(X,Y,t,a='')=>`<text x="${X}" y="${Y}" font-size="13" fill="#56636a" ${a}>${t}</text>`,halo='paint-order="stroke" stroke="#fff" stroke-width="4"';
+ let o=(P?[0,.2,.4]:[0,20,40,60,80,100]).map(k=>`<line x1="${L}" x2="${R}" y1="${y(k)}" y2="${y(k)}" stroke="#dde3e5"/>`+tx(L-7,y(k)+4.5,k,'text-anchor="end"')).join('');
+ o+=OFF.map((k,i)=>tx(x(k+LEN[i]/2),H-7,MON[i].slice(0,3),'text-anchor="middle"')+(i?`<line x1="${x(k+.5)}" x2="${x(k+.5)}" y1="${B}" y2="${B+5}" stroke="#9aa6ab"/>`:'')).join('');
+ if(P){
+  const q=f.plants.filter(z=>z.n<=d);
+  o+=`<rect x="${x(f.b)}" y="${T}" width="${x(f.a)-x(f.b)}" height="${B-T}" fill="#e8f0fc"/>`;
+  for(const [k,c,w] of [['around','#87949a',2.4],['plot','#0c6b4e',3.4]])o+=`<polyline points="${q.map(z=>x(z.n).toFixed(1)+','+y(z[k]).toFixed(1)).join(' ')}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linejoin="round"/>`+q.map(z=>`<circle cx="${x(z.n).toFixed(1)}" cy="${y(z[k]).toFixed(1)}" r="${k==='plot'?4.5:3}" fill="${c}" stroke="#fff" stroke-width="1.5"/>`).join('');
+  pts=q.map(z=>[x(z.n),y(z.plot),`${lbl(z.n)}<br>This plot ${z.plot.toFixed(2)}<br>Land around it ${z.around.toFixed(2)}`]);
+ }else{
+  const days=Array.from({length:d},(_,i)=>i+1),bw=(R-L)/N*.72;
+  o+=days.map(k=>`<rect x="${(x(k)-bw/2).toFixed(1)}" y="${y(mean(k)).toFixed(1)}" width="${bw.toFixed(1)}" height="${(B-y(mean(k))).toFixed(1)}" fill="${air(k).source==='sensor'?'#7ba4dd':'#b9c3c7'}"/>`).join('');
+  o+=`<line x1="${L}" x2="${R}" y1="${y(15)}" y2="${y(15)}" stroke="#a83210" stroke-width="1.4" stroke-dasharray="6 4"/>`+tx(R-4,y(15)-6,'WHO daily guideline, 15','text-anchor="end" style="fill:#8a2608;font-weight:600" '+halo);
+  pts=days.map(k=>[x(k),y(mean(k)),`${lbl(k)}<br>PM2.5 mean ${mean(k).toFixed(1)} µg/m³<br>US AQI ${aqi(mean(k))}${air(k).source==='sensor'?'':'<br>Modelled, no sensor data'}`]);
+ }
+ if(fire)o+=`<line x1="${x(fire)}" x2="${x(fire)}" y1="${T}" y2="${B}" stroke="#c23a14" stroke-width="1.8"/>`+tx(x(fire)-6,T+10,'Fire point, '+lbl(fire),'text-anchor="end" style="fill:#a83210;font-weight:600" '+halo);
+ o+=`<text x="0" y="11" font-size="13" fill="#56636a">${P?'Plant health index (NBR)':'PM2.5, µg/m³, daily mean. Grey days are modelled'}</text><g id="cur"></g>`;
+ v.setAttribute('height',H);v.innerHTML=o;
+ v.onpointermove=e=>{const r=v.getBoundingClientRect(),X=e.clientX-r.left,p=pts.reduce((a,c)=>Math.abs(c[0]-X)<Math.abs(a[0]-X)?c:a),t=$('tip');
+  $('cur').innerHTML=`<line x1="${p[0]}" x2="${p[0]}" y1="${T}" y2="${B}" stroke="#12191d" stroke-width="1"/><circle cx="${p[0]}" cy="${p[1]}" r="4" fill="#12191d"/>`;
+  t.innerHTML=p[2];t.style.display='block';t.style.left=(p[0]>W/2?p[0]-t.offsetWidth-10:p[0]+10)+'px';t.style.top='22px'};
+ v.onpointerleave=()=>{$('tip').style.display='none';$('cur').innerHTML=''};
+}
+
+// The demo bar moves time forward. It is not part of the product.
+function advance(){
+ const s=cur(),B=BEATS[S.farm];
+ if(S.home)return null;
+ if(s.money==='approved')return['Close challenge window',()=>{s.money='paid'}];
+ if(s.money==='disputed')return['Skip to ruling',()=>{s.money='refunded'}];
+ if(s.money!=='escrow'||passed('end'))return null;
+ if(s.play||beat().ai)return['Assessing evidence',null];
+ return[`Skip to ${lbl(B[s.i+1].d)}`,()=>{s.i++;s.tab='';s.play=!beat().stop}];
+}
+function render(){
+ const foc=document.activeElement?.id,r=role();
+ $('who').innerHTML=`<i>${r[0]}</i>${r==='Village'?FARMS[S.farm].name:r}`;
+ $('ailab').textContent=aiName(FARMS[S.farm]).startsWith('AI,')?'Recorded AI run. ':'AI stand-in, not a real model. ';
+ $('main').innerHTML=S.home?home():detail();
+ chart();
+ const a=advance(),s=cur();
+ $('next').hidden=!a;$('next').textContent=a?a[0]:'';$('next').disabled=!a?.[1];
+ $('clock').textContent=(S.home||!signedOf(S.farm)?'':`Date: ${lbl(beat().d)} 2025`);
+ if(foc&&foc!==document.activeElement?.id)$(foc)?.focus({preventScroll:true});
+ const say=S.home?'':status(S.farm)[0];if($('live').textContent!==say)$('live').textContent=say;
+ last=S.farm+s.i;
+}
+function tick(){
+ clearTimeout(timer);const s=cur();if(!s.play||S.home)return;
+ timer=setTimeout(()=>{s.i++;if(passed('end'))s.play=false;render();tick()},beat().ms);
+}
+// Mirrors FahSaiEscrow: fund, sign, report(clean) + finalize, report(burned), challenge, rule.
+const ACTS={
+ fund:['Fund agreement','Fund 10 USDC','funded',f=>[['Amount','10 USDC'],[f.name+' on signing','3 USDC'],[f.name+' after 31 May, if not burned','7 USDC'],['Back to you, if burned','7 USDC']]],
+ sign:['Sign agreement','Sign','escrow',f=>[['Commitment','No open burning'],['Season','1 Jan – 31 May 2025'],['<label for="plan">Residue plan</label>',`<select id="plan">${PLANS.map((p,i)=>`<option value="${i}" ${i===cur().plan?'selected':''}>${p}</option>`).join('')}</select>`],['You receive now','3 USDC'],['After 31 May, if not burned','7 USDC']]],
+ pay:['Approve payment','Approve','approved',f=>[['Assessment',esc(f.run.headline)],['Amount','7 USDC'],['To',f.name],['Challenge window','5 minutes']]],
+ hold:['Withhold payment','Withhold','withhold',f=>[['Assessment',esc(f.run.headline)],['Amount','7 USDC'],['Reported as','Burned'],['Time to contest','5 minutes']]],
+ contest:['Contest decision','Open dispute','disputed',f=>[['Question','Was the field burned?'],['Decided by','Kleros jurors'],['At stake','7 USDC'],['Fee','Small, in test ETH']]]
+};
+function ask(k){
+ const a=ACTS[k],f=FARMS[S.farm],d=$('dlg'),s=cur();busy=false;d.className='';
+ d.innerHTML=`<h2 id="dt">${a[0]}</h2>${kv(a[3](f))}<div class="btns"><button id="no">Cancel</button><button class="main" id="yes">${a[1]}</button></div>`;
+ d.showModal();$('no').onclick=()=>d.close();
+ $('yes').onclick=()=>{if(busy)return;busy=true;$('yes').disabled=$('no').disabled=true;$('yes').innerHTML='<i class="dot" style="background:#fff"></i>Confirming';
+  setTimeout(()=>{busy=false;d.close();s.money=a[2];render();scrollTo(0,0)},1000)};
+}
+$('dlg').addEventListener('cancel',e=>busy&&e.preventDefault());
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button,tr[data-farm]');if(!b||b.disabled)return;const s=cur(),q=b.dataset;
+ if(q.farm){clearTimeout(timer);S.farm=q.farm;S.home=false;last=S.farm+cur().i;render();scrollTo(0,0);tick()}
+ else if(q.home){clearTimeout(timer);S.home=true;render();scrollTo(0,0)}
+ else if(q.act)ask(q.act);
+ else if(q.tab){s.tab=q.tab;render()}
+ else if(q.ir){s.ir=q.ir==='1';render()}
+ else if(b.id==='report')report();
+ else if(b.id==='next'){const a=advance();if(a?.[1]){a[1]();render();scrollTo(0,0);tick()}}
+ else if(b.id==='reset'){clearTimeout(timer);S={farm:'A',home:true,A:fresh(),B:fresh()};render();scrollTo(0,0)}
+});
+document.addEventListener('change',e=>{if(e.target.id==='plan')cur().plan=+e.target.value});
+let rw=innerWidth;addEventListener('resize',()=>{if(rw!==innerWidth){rw=innerWidth;chart()}});
+const hot=self.claude?.hot;hot?.snapshot(()=>S);
+const start=d=>{if(d?.A?.v2&&d.B?.v2)S=d;render();tick()};
+hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script>
+</body>
+</html>

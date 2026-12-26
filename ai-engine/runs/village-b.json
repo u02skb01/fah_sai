@@ -1,0 +1,248 @@
+{
+  "notice": "Real public satellite data for an anonymous field. The village, its people and its agreement are invented.",
+  "village": "village-b",
+  "period": {
+    "start": "2025-01-01",
+    "end": "2025-05-31"
+  },
+  "runMode": "STAND_IN",
+  "model": "pixel comparison, not AI",
+  "startedAt": "2026-12-26T19:03:12.987Z",
+  "seconds": 0.3,
+  "usage": null,
+  "trigger": {
+    "date": "2025-03-24",
+    "type": "NEW_IMAGE_AFTER_FIRE",
+    "text": "Clear satellite image arrived after a fire point, so the check started"
+  },
+  "rules": {
+    "result": "burned",
+    "scar": true,
+    "coverage": true,
+    "fires": 1,
+    "fireBetweenImages": true,
+    "fireDate": "2025-03-21"
+  },
+  "aiStatus": "DONE",
+  "problem": null,
+  "imagePair": {
+    "before": "2025-03-14",
+    "after": "2025-03-24"
+  },
+  "imageSummary": "One new dark patch that looks like a burn mark",
+  "imageFindings": [
+    {
+      "type": "NEW_DARK_PATCH",
+      "image": "after",
+      "box": [
+        0.383,
+        0.383,
+        0.617,
+        0.667
+      ],
+      "note": "New dark red patch, looks like a burn mark",
+      "touchesPlot": true
+    }
+  ],
+  "droppedBoxes": 0,
+  "sources": [
+    {
+      "source": "images",
+      "verdict": "POINTS_TO_BURNING",
+      "reason": "New dark patch on this plot"
+    },
+    {
+      "source": "fire_points",
+      "verdict": "POINTS_TO_BURNING",
+      "reason": "Fire detected near the plot"
+    },
+    {
+      "source": "plant_health",
+      "verdict": "POINTS_TO_BURNING",
+      "reason": "Fell on this plot only"
+    },
+    {
+      "source": "air_quality",
+      "verdict": "CONTEXT_ONLY",
+      "reason": "Regional, can't show which field"
+    }
+  ],
+  "explanations": [
+    {
+      "id": "FIRE_ON_PLOT",
+      "name": "Fire on this plot",
+      "cells": {
+        "images": {
+          "value": "FITS",
+          "reason": "New dark patch on this plot"
+        },
+        "fire_points": {
+          "value": "FITS",
+          "reason": "Fire detected near the plot"
+        },
+        "plant_health": {
+          "value": "FITS",
+          "reason": "Fell on this plot only"
+        },
+        "air_quality": {
+          "value": "UNCLEAR",
+          "reason": "Regional, can't show which field"
+        }
+      },
+      "conclusion": "Likely"
+    },
+    {
+      "id": "FIRE_NEXT_DOOR",
+      "name": "Fire next door only",
+      "cells": {
+        "images": {
+          "value": "AGAINST",
+          "reason": "The patch is on this plot"
+        },
+        "fire_points": {
+          "value": "UNCLEAR",
+          "reason": "Accurate to about 375 m"
+        },
+        "plant_health": {
+          "value": "AGAINST",
+          "reason": "Land around it did not fall"
+        },
+        "air_quality": {
+          "value": "UNCLEAR",
+          "reason": "Regional, can't show which field"
+        }
+      },
+      "conclusion": "Less supported"
+    },
+    {
+      "id": "PLOUGHING_OR_HARVEST",
+      "name": "Ploughing or harvest",
+      "cells": {
+        "images": {
+          "value": "UNCLEAR",
+          "reason": "Can also darken a field"
+        },
+        "fire_points": {
+          "value": "AGAINST",
+          "reason": "Would not show as a fire"
+        },
+        "plant_health": {
+          "value": "UNCLEAR",
+          "reason": "Can also lower this index"
+        },
+        "air_quality": {
+          "value": "UNCLEAR",
+          "reason": "Regional, can't show which field"
+        }
+      },
+      "conclusion": "Less supported"
+    }
+  ],
+  "summary": "A new dark patch appeared, and plant health fell on this plot but not around it.",
+  "assessment": "POTENTIAL_NONCOMPLIANCE",
+  "action": "REQUEST_REVIEW",
+  "clean": false,
+  "headline": "Likely burned in March",
+  "recommendation": "withhold, pending review",
+  "notes": [],
+  "uncertainties": [
+    "Satellites can miss small or short fires",
+    "The evidence does not show who caused a fire",
+    "No report can prove burning never happened"
+  ],
+  "evidenceHash": "0xedfcd708b00ae740c79a6707b444811ed11946f3a0555315903428fc40f939c3",
+  "steps": [
+    {
+      "n": 1,
+      "actor": "CODE",
+      "tool": "start",
+      "status": "DONE",
+      "result": "Clear satellite image arrived after a fire point, so the check started",
+      "ms": 0
+    },
+    {
+      "n": 2,
+      "actor": "CODE",
+      "tool": "check_fire_points",
+      "status": "DONE",
+      "result": "1 fire point within 390 m, on 21 March",
+      "ms": 0
+    },
+    {
+      "n": 3,
+      "actor": "CODE",
+      "tool": "check_burn_scar",
+      "status": "DONE",
+      "result": "Burn scar on 23.5% of the plot. The limit is 20%",
+      "ms": 0
+    },
+    {
+      "n": 4,
+      "actor": "STAND_IN",
+      "tool": "compare_images",
+      "status": "DONE",
+      "result": "Opened images from 14 March and 24 March",
+      "ms": 259
+    },
+    {
+      "n": 5,
+      "actor": "STAND_IN",
+      "tool": "record_image_findings",
+      "status": "DONE",
+      "result": "One new dark patch that looks like a burn mark",
+      "ms": 13
+    },
+    {
+      "n": 6,
+      "actor": "STAND_IN",
+      "tool": "get_measurements",
+      "topic": "fire_points",
+      "status": "DONE",
+      "result": "Checked the NASA fire points",
+      "ms": 0
+    },
+    {
+      "n": 7,
+      "actor": "STAND_IN",
+      "tool": "get_measurements",
+      "topic": "plant_health",
+      "status": "DONE",
+      "result": "Compared plant health with the land around the plot",
+      "ms": 0
+    },
+    {
+      "n": 8,
+      "actor": "STAND_IN",
+      "tool": "get_measurements",
+      "topic": "air_quality",
+      "status": "DONE",
+      "result": "Checked regional air quality",
+      "ms": 0
+    },
+    {
+      "n": 9,
+      "actor": "STAND_IN",
+      "tool": "weigh_explanations",
+      "status": "DONE",
+      "result": "Weighed 4 sources. Fire on this plot fits best",
+      "ms": 0
+    },
+    {
+      "n": 10,
+      "actor": "STAND_IN",
+      "tool": "finish",
+      "status": "DONE",
+      "result": "Wrote the summary for the operator",
+      "ms": 0
+    },
+    {
+      "n": 11,
+      "actor": "CODE",
+      "tool": "final_assessment",
+      "status": "DONE",
+      "result": "Likely burned in March. Recommendation: withhold, pending review",
+      "ms": 0
+    }
+  ],
+  "reportHash": "0xd99023b0ed0d2aea5d7c9c9ac2bd6b2c50db484daad7289df8d08fe014a37d2b"
+}

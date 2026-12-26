@@ -1,0 +1,13 @@
+{
+  "name": "fah-sai-ai-engine",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "assess": "node run.js",
+    "test": "node --test test.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0",
+    "pngjs": "^7.0.0"
+  }
+}

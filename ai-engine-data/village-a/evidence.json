@@ -1,0 +1,102 @@
+{
+  "notice": "Real public satellite data for an anonymous field. The village, its people and its agreement are invented.",
+  "village": "village-a",
+  "area": "Chiang Mai province",
+  "farmlandPct": 69,
+  "period": {
+    "start": "2025-01-01",
+    "end": "2025-05-31"
+  },
+  "plotSizeM": 400,
+  "ruleResult": "clean",
+  "firePoints": {
+    "onPlot": [],
+    "searchM": 390
+  },
+  "burnScar": {
+    "plotPct": 1.3,
+    "surroundingsPct": 1.2,
+    "before": "2025-04-18",
+    "after": "2025-04-23",
+    "limitPct": 20,
+    "acrossFireDate": null
+  },
+  "coverage": {
+    "satelliteImages": 21,
+    "usable": 19,
+    "needed": 6,
+    "longestGapDays": 15
+  },
+  "images": [
+    {
+      "role": "start",
+      "view": "true colour",
+      "file": "images/start-colour.png",
+      "date": "2025-01-03",
+      "sha256": "0xb46fa03caa2fafc02d7eda0db9c06f4efd83a8e97786783881a3d4ed4e8e5983"
+    },
+    {
+      "role": "start",
+      "view": "infrared (B12, B8A, B4)",
+      "file": "images/start-infrared.png",
+      "date": "2025-01-03",
+      "sha256": "0x244bd0596ed8c947dc44bf6005304f476cd3d8cc5d1918d12446defeadb14e17"
+    },
+    {
+      "role": "before",
+      "view": "true colour",
+      "file": "images/before-colour.png",
+      "date": "2025-04-18",
+      "sha256": "0xfbac155ece10bd90f8e1bcb0560f31f042e8e8935dfbb5562a204afa69389de2"
+    },
+    {
+      "role": "before",
+      "view": "infrared (B12, B8A, B4)",
+      "file": "images/before-infrared.png",
+      "date": "2025-04-18",
+      "sha256": "0x6a65b361c6450e1d39dc0efce36ba9d8e06a12802afbde492abfc382123b88fc"
+    },
+    {
+      "role": "after",
+      "view": "true colour",
+      "file": "images/after-colour.png",
+      "date": "2025-04-23",
+      "sha256": "0x8185353e19ab2c5edbbcfec7c6cd71dea23d069c2cff7d91e90648dee83ba4a4"
+    },
+    {
+      "role": "after",
+      "view": "infrared (B12, B8A, B4)",
+      "file": "images/after-infrared.png",
+      "date": "2025-04-23",
+      "sha256": "0xbaf9f5ed9465b4e1a257d06d192da54cf96859e918c5c9096dd49687a271f1c6"
+    },
+    {
+      "role": "later",
+      "view": "true colour",
+      "file": "images/later-colour.png",
+      "date": "2025-05-08",
+      "sha256": "0x4c234b3fa188beb0f72ab31eb4eb398ed896f3488724720f717cab35f1e38aab"
+    },
+    {
+      "role": "later",
+      "view": "infrared (B12, B8A, B4)",
+      "file": "images/later-infrared.png",
+      "date": "2025-05-08",
+      "sha256": "0x371d98ce290872219fd6b40a238670bbefbd25057494085dda54bb7bec1bcc7f"
+    }
+  ],
+  "imageArea": {
+    "sizeM": 1200,
+    "plotBox": [
+      0.333,
+      0.333,
+      0.667,
+      0.667
+    ],
+    "note": "Images are unmarked. plotBox is left, top, right, bottom, for code only: don't send it to the image model"
+  },
+  "sources": [
+    "NASA FIRMS VIIRS S-NPP",
+    "Copernicus Sentinel-2 L2A via Element 84 Earth Search"
+  ]
+}
