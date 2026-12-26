@@ -23,7 +23,7 @@ Fixed rules decide the result. A local AI model can introduce the evidence to ju
 | Village B | Fire point on 12 March 2025, burn scar on 93.5% of the plot | Village disputes, jurors decide |
 
 ## On the testnet
-Run on Arbitrum Sepolia on 26 December 2026. All 21 transactions are in [`deployments/arbitrumSepolia.json`](deployments/arbitrumSepolia.json).
+Run on Arbitrum Sepolia on 26 December 2026. All 23 transactions, including the two pieces of evidence added after the ruling, are in [`deployments/arbitrumSepolia.json`](deployments/arbitrumSepolia.json).
 
 | Contract | Address |
 |---|---|
@@ -39,7 +39,9 @@ Run on Arbitrum Sepolia on 26 December 2026. All 21 transactions are in [`deploy
 | Village challenges | | [Kleros case 25](https://sepolia.arbiscan.io/tx/0x107408b71a552479b01a1c10cb14bc914867440d7d4c365dca3b128ec6953a37) |
 | Settlement | [7 USDC to village, certificate 1](https://sepolia.arbiscan.io/tx/0xfe4e3945f6d9e24999025e32fa4d6dede86687cf2a03b7311fd5a0a72985593c) | [ruled "Burned", 7 USDC back to funder](https://sepolia.arbiscan.io/tx/0x5080cf373e97cc3eed2deaa02c450fc52a3876c77515fb242b57d33cb84582d3) |
 
-Guides: [architecture diagrams](docs/ARCHITECTURE.md) and [Kleros, wallets and dashboard](docs/KLEROS_AND_DASHBOARD.md).
+See the case in the Kleros web app: [case 25](https://dev--kleros-v2-testnet.netlify.app/#/cases/25).
+
+Guides: [architecture diagrams](docs/ARCHITECTURE.md), [Kleros, wallets and dashboard](docs/KLEROS_AND_DASHBOARD.md) and the [demo script](docs/DEMO.md).
 
 ## Run it
 Needs Node 24.
@@ -56,18 +58,21 @@ node scripts/testnet.js b
 node scripts/testnet.js dispute
 ```
 
-`wallets` writes new test keys to `.env`, which is never committed. Transactions are saved in `deployments/arbitrumSepolia.json`.
+`wallets` writes new test keys to `.env`, which is never committed. Transactions are saved in `deployments/arbitrumSepolia.json`, and steps already recorded there are skipped, so move that file aside for a fresh run.
+
+`node scripts/live-demo.js check` shows whether the wallets are ready for the live step in the demo. `node verifier/explain.js village-b` writes the AI note and needs [Ollama](https://ollama.com) with `gemma3:4b`.
 
 ## Folders
 - `contracts/`: escrow, certificate and USDC marketplace
-- `verifier/`: satellite check
+- `verifier/`: satellite check and AI note
 - `evidence/`: public evidence for the demo villages
-- `scripts/`: testnet run
-- `docs/`: residue guide and dispute policy
+- `scripts/`: testnet run and live demo step
+- `docs/`: residue guide, dispute policy, demo script, guides and contract ABIs
 
 ## Known limits
 - The testnet run covers one clean season and one dispute. The market contract is deployed, but no certificate has been listed, bought or retired on the public testnet.
 - We use the Kleros **development** court, whose periods last minutes. In the testnet run, as in rehearsals, **our own test wallet held all three juror votes** and we chose how it voted, so it shows the process working, not an independent verdict.
+- The satellite images and the AI note on case 25 were added **after** the ruling. At the time of the vote the case had the evidence file only. The note on the case is an earlier, plain version of the one now in the repo.
 - An earlier run (`deployments/arbitrumSepolia-run1.json`, case 24) didn't display in the Kleros web app because the policy link wasn't on IPFS. Case 25 does.
 - One trusted verifier wallet submits reports. The dispute step is the check on it.
 - The burn rule can miss small or low-heat fires, and other land changes can look like a burn. Conflicting signs are marked "unclear" and need a person. We picked Village B by searching for a clear example, so it says nothing about accuracy.

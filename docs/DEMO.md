@@ -16,10 +16,20 @@
 | 1:00 | **Terminal, live step** | "This is live. A funder is locking 10 test dollars. The village signs, and 3 arrive straight away. The other 7 stay locked until the season is checked." |
 | 1:25 | Dashboard: Village A | "This village didn't burn. It was paid in full." |
 | 1:35 | Dashboard: Village B | "Real satellite images, ten days apart. A fire was detected on 12 March, and 93.5% of the plot shows a burn scar." |
-| 1:55 | Kleros case 25: Evidence, then Votes | "The village disputed it, so it went to Kleros. Jurors saw the same images and ruled: burned. The contract refunded the funder. We ran this earlier, with our own test juror." |
+| 1:55 | Kleros case 25: Evidence, then Votes | "The village disputed it, so it went to Kleros. The case shows the satellite images. The ruling: burned, and the contract refunded the funder. We ran this earlier, and our own wallet cast the votes." |
 | 2:25 | Slide 7: the ask | "Burning peaks in March. We want one village, one hotel and one university to test whether paying works, and what it does to the air. If it does, any region can run its own. Clear sky is a longevity product. Thank you." |
 
 Two people is easier: one talks, one clicks. **Stop on slide 7.** The slides after it are for questions. Slide 6 is the backup for the dashboard.
+
+## If you play a recording instead
+
+Record 1:00 to 2:25 as four screen clips: the `go` command and its transaction, Village A, Village B, Kleros case 25. Join them into one 85-second video.
+
+- Run `prep` before you press record, and `go` while recording. Don't cut or speed up the `go` clip.
+- Change "This is live" to "This is a real transaction on Arbitrum's test network, recorded earlier".
+- Record the screen without sound and talk over it on stage, or add a voice for the submission copy.
+- Hide `.env`, other tabs, bookmarks and notifications.
+- Keep the video file on the laptop, not only online.
 
 ## The live step
 
@@ -61,7 +71,6 @@ Kleros needs no wallet on stage: you only read a finished case. Never open `.env
 - [ ] Sensor gives real readings, or is left out
 - [ ] Full run timed twice, under 3 minutes
 - [ ] Backup video on the laptop
-- [ ] Team names on slide 4
 
 ## Say it plainly
 
