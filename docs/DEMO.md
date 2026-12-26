@@ -1,88 +1,72 @@
-# Fah Sai demo plan
+# Fah Sai: 3-minute demo
 
-Draft. Assumes about 3 minutes on stage; adjust to the real slot.
+3 minutes to present, 2 minutes of questions. The script below ends at 2:45, so there are 15 seconds spare.
 
-## Where things stand
+**One step is live:** a funder locks 10 test USDC and the village gets 3 straight away. It took 9 seconds in rehearsal. Everything else already happened on the testnet, because a Kleros case takes 25 to 60 minutes.
 
-| Piece | State |
-|---|---|
-| Contracts and one full run on Arbitrum Sepolia | Done |
-| Kleros ruling (case 25) | Done, and it displays in the web app |
-| Website / dashboard | **Not in the repo yet.** A teammate is working on it |
-| Slides | Not started |
-| Air sensor | Nothing in the repo |
-| Certificate sale and retirement | Tested locally, not yet run on the testnet |
-
-There is no Fah Sai website yet. Today you interact with it through the script, the explorer links and the Kleros web app.
-
-## Stage script (3 minutes)
+## On stage
 
 | Time | Show | Say |
 |---|---|---|
-| 0:00 | "Is this fog?" photo | Burning season smoke looks like fog |
-| 0:20 | The problem | Villages burn residue because it is the cheapest way to clear a field. Fah Sai pays them not to |
-| 0:40 | Architecture slide | Funder locks money, satellites check, escrow pays, jurors settle disputes |
-| 1:00 | Dashboard: Village A | No fire point, no burn scar. Village paid in full, funder gets a certificate |
-| 1:30 | Dashboard: Village B images, before and after | Fire point on 12 March 2025, burn scar on 93.5% of the plot |
-| 2:00 | Kleros case 25, Votes tab | The village disagreed. Jurors ruled, and the escrow refunded the funder |
-| 2:25 | **Live:** buy and retire certificate 1 | A hotel buys the certificate and retires it in its name |
-| 2:50 | Limits and next steps | Test network, invented villages, real satellite data |
+| 0:00 | Slide 1: photo | "This is the view flying into Chiang Mai. Hands up for fog. Hands up for smoke." |
+| 0:08 | Slide 2, hold up the sensor | "It's smoke. In March, one station north of Chiang Mai hit 17 times the WHO daily guideline. This sensor shows the air in this room right now." |
+| 0:22 | Slide 3: health | "This is a longevity problem. People in the north could lose 2.7 years of life to this air. And where air got cleaner, older women had about 20% lower dementia risk." |
+| 0:37 | Slide 4: Fah Sai | "Most longevity products help one person cope with bad air. Fah Sai, Thai for clear sky, goes to the source: we pay farmers not to burn." |
+| 0:45 | Slide 5: how it works | "A hotel locks the money. The village gets 30% when it signs. Satellites check the field. If it stayed clean, the other 70% is paid. If the village disagrees, jurors decide." |
+| 1:00 | **Terminal, live step** | "This is live. A funder is locking 10 test dollars. The village signs, and 3 arrive straight away. The other 7 stay locked until the season is checked." |
+| 1:25 | Dashboard: Village A | "This village didn't burn. It was paid in full." |
+| 1:35 | Dashboard: Village B | "Real satellite images, ten days apart. A fire was detected on 12 March, and 93.5% of the plot shows a burn scar." |
+| 1:55 | Kleros case 25: Evidence, then Votes | "The village disputed it, so it went to Kleros. Jurors saw the same images and ruled: burned. The contract refunded the funder. We ran this earlier, with our own test juror." |
+| 2:25 | Slide 7: the ask | "Burning peaks in March. We want one village, one hotel and one university to test whether paying works, and what it does to the air. If it does, any region can run its own. Clear sky is a longevity product. Thank you." |
 
-If the dashboard isn't ready, replace its parts with the evidence images and the transaction links in the README.
+Two people is easier: one talks, one clicks. **Stop on slide 7.** The slides after it are for questions. Slide 6 is the backup for the dashboard.
 
-## What is live and what is recorded
+## The live step
 
-- **Recorded:** funding, reports, the dispute. A dispute takes 25 to 60 minutes, so it can't run on stage. Say "we ran this earlier today".
-- **Live:** reading the chain in the dashboard, and buying and retiring the certificate.
+Run it on the laptop that holds `.env`, from the project folder. No MetaMask needed.
 
-## The live wallet step
+| When | Command | What it does |
+|---|---|---|
+| Any time | `node scripts/live-demo.js check` | Shows balances and says READY or NOT READY. Sends nothing |
+| 10 minutes before | `node scripts/live-demo.js prep` | Moves test USDC back to the funder and approves the escrow |
+| On stage | `node scripts/live-demo.js go` | Locks 10, pays 3, then opens the transaction in the browser |
 
-Needs the dashboard buttons (or a small script, not written yet).
+Each `go` uses 10 USDC, and 7 of it stays locked. When `check` says NOT READY, get 20 more test USDC for FUNDER from [faucet.circle.com](https://faucet.circle.com) (choose Arbitrum Sepolia), then run `prep`.
 
-**Before going on stage**
-1. Use a separate browser profile with only test wallets. Install MetaMask and add Arbitrum Sepolia (chain ID 421614).
-2. **Buyer:** a new wallet with a little Arbitrum Sepolia ETH and test USDC from [faucet.circle.com](https://faucet.circle.com).
-3. **Seller:** whoever holds the FUNDER key imports it privately and lists certificate 1 (approve, then list). Never show the key on screen.
+**If nothing happens within 20 seconds,** say "the test network is slow" and move to the dashboard. Don't run it again on stage.
 
-**On stage**
-1. Switch to the buyer wallet.
-2. Approve the USDC, then buy.
-3. Retire it with a name such as "Demo Hotel".
-4. Open the transaction on `sepolia.arbiscan.io`.
+## Wallets
 
-Retiring works **once**. Rehearsing it uses up certificate 1, so rehearse up to the wallet confirmation and cancel. A second certificate needs another clean season.
+| Role | Address | Needed for |
+|---|---|---|
+| FUNDER | `0xfBc5593fD787c2fF27d2230F8fCE9387b7B4C446` | Live step: at least 10 USDC and a little test ETH |
+| VILLAGE | `0xe9eE6E22B5d928f1473C2AB51b102E74f4AAaA8D` | Live step: a little test ETH |
+| VERIFIER | `0x3b129Ea9264C27356610eA1DeA94aE6DFE1f1442` | Nothing on stage |
+| JUROR | `0x4b59e8c7fE7F35928d264d29360a5AF852682683` | Nothing on stage |
 
-## Testing on devices
+Kleros needs no wallet on stage: you only read a finished case. Never open `.env` while the screen is shared.
 
-Do this on the actual presentation laptop and one phone:
+## Tabs to open first, in this order
 
-- [ ] Dashboard loads on venue Wi-Fi and on a phone hotspot
-- [ ] Both villages, images and links show
-- [ ] Kleros case 25 opens
-- [ ] Wallet connects and is on Arbitrum Sepolia
-- [ ] Text is readable on the projector
+1. Slides, on slide 1
+2. Terminal in the project folder, large text, with the `go` command typed but not run
+3. Dashboard
+4. [Kleros case 25](https://dev--kleros-v2-testnet.netlify.app/#/cases/25)
 
-For phones, the dashboard has to be hosted (GitHub Pages works). Wallet buttons on a phone need the MetaMask in-app browser.
+## Checklist
 
-**Sensor:** show it only if it really produces readings at the venue. It never moves money. Label any sample data "simulated".
+- [ ] `check` says READY on the venue Wi-Fi, and again on a phone hotspot
+- [ ] Dashboard shows both villages
+- [ ] Case 25 opens and shows the images and votes
+- [ ] Sensor gives real readings, or is left out
+- [ ] Full run timed twice, under 3 minutes
+- [ ] Backup video on the laptop
+- [ ] Team names on slide 4
 
-## Backup
-
-Record the whole demo as a video, including the live step on a rehearsal setup if possible. Keep it on the laptop, with screenshots of case 25 and the dashboard. If a transaction hangs for more than 20 seconds, switch to the video.
-
-## Slides
-
-1. "Is this fog?" photo
-2. The problem, with sourced air quality figures
-3. How it works (from [ARCHITECTURE.md](ARCHITECTURE.md))
-4. Demo
-5. Why Kleros
-6. Limits and next steps
-
-## Say this out loud
+## Say it plainly
 
 - The villages are invented and the satellite data is real.
-- Our own test wallet held all three juror votes.
+- Our own test wallet cast the juror votes.
 - A certificate is not a carbon credit or a health claim.
 
 ## Likely questions
@@ -92,14 +76,10 @@ Record the whole demo as a video, including the live step on a rehearsal setup i
 | Why blockchain? | The money is locked before the season and released by published rules, and anyone can check it |
 | Who decides if it burned? | Fixed satellite rules first, Kleros jurors if challenged |
 | Can the satellite miss fires? | Yes, small or low-heat ones. Unclear cases need a person |
-| Is AI deciding payment? | No. Fixed rules give the result. A local model only words the evidence for jurors |
+| Does AI decide the payment? | No. It only words the evidence for jurors |
+| Does paying farmers work? | In a trial of 171 villages in Punjab, paying part upfront cut burning by about 10 percentage points. We still have to test it here |
+| Isn't most of the smoke forest fires? | Yes, farmland is about 9.5% of Chiang Mai's modeled burning emissions (source slide). We start there because farmers can be paid to do something else |
+| Why not carbon credits? | We only claim what we can check: this plot, these dates, no burn found |
+| What else can farmers do with the residue? | Show the options slide |
+| Can the certificate be sold? | The market contract is deployed and tested, but we haven't made a sale on the public testnet |
 | Is the contract audited? | No. It is a prototype |
-
-## Order of work before 07:00
-
-1. ~~Fix the Kleros case text and redeploy~~ (done)
-2. Connect the dashboard
-3. Add buy and retire
-4. Slides
-5. Rehearse twice, then record the video
-6. Devfolio text and submit
