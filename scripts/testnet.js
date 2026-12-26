@@ -1,6 +1,7 @@
 // Runs the demo on Arbitrum Sepolia. Every step is saved, so a stopped run can be started again.
 //   node scripts/testnet.js wallets    create test wallets in .env (never overwrites) and show addresses
 //   node scripts/testnet.js balances   show gas and test USDC
+//   node scripts/testnet.js bridge     move Sepolia ETH in VERIFIER to Arbitrum Sepolia
 //   node scripts/testnet.js split      share gas from VERIFIER to the other wallets
 //   node scripts/testnet.js deploy     deploy escrow, certificate and market
 //   node scripts/testnet.js a          village A: clean season, paid, certificate issued
@@ -95,6 +96,27 @@ async function balances() {
     const [gas, coins] = await Promise.all([provider.getBalance(a), usdc().balanceOf(a)]);
     console.log(role.padEnd(9), a, ethers.formatEther(gas), "ETH", ethers.formatUnits(coins, 6), "USDC");
   }
+}
+
+/** Moves plain Sepolia ETH in the VERIFIER wallet to Arbitrum Sepolia through the official bridge. */
+async function bridge() {
+  if (FORK) throw new Error("The bridge only runs on the public testnet");
+  const l1 = new ethers.JsonRpcProvider(process.env.SEPOLIA_RPC || "https://ethereum-sepolia-rpc.publicnode.com", 11155111, { staticNetwork: true });
+  const wallet = new ethers.Wallet(process.env.VERIFIER_KEY, l1);
+  const have = await l1.getBalance(wallet.address);
+  const value = have - ethers.parseEther("0.002"); // left behind to pay the bridge fee
+  console.log("Sepolia ETH in VERIFIER:", ethers.formatEther(have));
+  if (value < ethers.parseEther("0.01")) throw new Error(`Not enough Sepolia ETH yet. Send some to ${wallet.address}`);
+  const before = await provider.getBalance(wallet.address);
+  const inbox = new ethers.Contract("0xaAe29B0366299461418F5324a79Afc425BE5ae21", ["function depositEth() payable returns (uint256)"], wallet);
+  const tx = await inbox.depositEth({ value });
+  console.log("deposit sent", tx.hash);
+  await tx.wait();
+  for (let i = 0; i < 60; i++) {
+    if ((await provider.getBalance(wallet.address)) > before) return balances();
+    await pass(30, "waiting for the bridge (often 10 to 20 minutes)");
+  }
+  throw new Error("Deposit is confirmed but has not arrived yet. Check again with balances. Do not send it twice.");
 }
 
 /** Fund only VERIFIER with gas, then share it with the other wallets. */
@@ -287,7 +309,7 @@ async function dispute() {
   console.log("ruling", s.ruling, "status", Number(a.status), "(5 = village paid, 6 = funder refunded)");
 }
 
-const commands = { wallets, balances, split, deploy, a: villageA, b: villageB, dispute };
+const commands = { wallets, balances, bridge, split, deploy, a: villageA, b: villageB, dispute };
 const run = commands[process.argv[2]];
 if (!run) {
   console.log("Use one of:", Object.keys(commands).join(", "));

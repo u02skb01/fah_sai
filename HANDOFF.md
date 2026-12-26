@@ -8,7 +8,7 @@ Updated 26 December 2026. Submission closes around 08:00 on 27 December. Aim for
 - `scripts/testnet.js` ran both lifecycles from start to finish on a private copy of Arbitrum Sepolia. **Nothing is on the public testnet yet.**
 
 ## Next: testnet run
-1. `node scripts/testnet.js balances`. VERIFIER needs about 0.02 Arbitrum Sepolia ETH. Then `node scripts/testnet.js split` shares it with the others. FUNDER needs 20 test USDC from faucet.circle.com.
+1. `node scripts/testnet.js balances`. VERIFIER needs about 0.02 Arbitrum Sepolia ETH. If it holds plain Sepolia ETH instead, run `node scripts/testnet.js bridge` once. Then `node scripts/testnet.js split` shares it with the others. FUNDER needs 20 test USDC from faucet.circle.com.
 2. Check that these open in a browser, because the contracts store links to them: `evidence/village-a/evidence.json`, `evidence/village-b/evidence.json` and `docs/dispute-policy.md` under `https://raw.githubusercontent.com/u02skb01/fah_sai/main/`.
 3. Don't edit the evidence files or `docs/residue-guide.md` after deployment. Their hashes go on chain.
 4. Run `deploy`, then `a`, `b` and `dispute`, one at a time. Each can be run again if it stops. `a` waits 5 minutes. `dispute` takes roughly 25 to 60 minutes.
