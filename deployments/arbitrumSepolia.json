@@ -110,6 +110,11 @@
       "label": "village-b: AI note sent to Kleros",
       "hash": "0xb64721939c12729b864746d1f9e5a60832cbe369e6ba343ee0ef61b8bdf073b0",
       "link": "https://sepolia.arbiscan.io/tx/0xb64721939c12729b864746d1f9e5a60832cbe369e6ba343ee0ef61b8bdf073b0"
+    },
+    {
+      "label": "village-b: images sent to Kleros",
+      "hash": "0x6fd2e346a92f953ab88ecb803b21afbcc944f84c212375336a49d46e2803aff1",
+      "link": "https://sepolia.arbiscan.io/tx/0x6fd2e346a92f953ab88ecb803b21afbcc944f84c212375336a49d46e2803aff1"
     }
   ],
   "escrow": "0x3026982b5c236d6894A14659d6FDda6BA727297c",
@@ -127,6 +132,7 @@
     "committed": true,
     "voted": true,
     "ruling": 2,
-    "noteSent": true
+    "noteSent": true,
+    "imagesSent": true
   }
 }

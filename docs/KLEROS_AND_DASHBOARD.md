@@ -56,6 +56,8 @@ Our first run (case 24) used a GitHub link, so its description did not display.
 
 The note on case 25 was added **after the votes and the ruling**, so it did not influence them.
 
+The before and after images are shown in the case's Evidence tab (`node scripts/testnet.js images`, which `b` now runs itself). On case 25 they were also added after the ruling.
+
 ## 3. How to test it
 
 **Contract tests** (no wallet, no testnet, uses a stand-in for Kleros). Needs Node 24:

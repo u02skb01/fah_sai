@@ -6,6 +6,7 @@
 //   node scripts/testnet.js deploy     deploy escrow, certificate and market
 //   node scripts/testnet.js a          village A: clean season, paid, certificate issued
 //   node scripts/testnet.js b          village B: burned, challenged, sent to Kleros
+//   node scripts/testnet.js images     put the before and after images in the Kleros case (b does this too)
 //   node scripts/testnet.js note       send the saved AI note to the Kleros case
 //   node scripts/testnet.js dispute    move village B's Kleros case through to its ruling
 // LOCAL_FORK=1 rehearses against a private copy of the chain and skips the waiting.
@@ -235,7 +236,27 @@ async function villageB() {
     const evidence = { name: "Satellite evidence", description: "Fire points and before and after images", fileURI: REPO + "evidence/village-b/evidence.json" };
     await send("village-b: evidence sent to Kleros", kleros("EvidenceModule", "VERIFIER").submitEvidence(s.dispute, JSON.stringify(evidence)));
   }
+  await images(); // jurors need to see the pictures, not only the data file
   console.log("village-b dispute", s.dispute);
+}
+
+/** Shows the before and after images inside the Kleros case. */
+async function images() {
+  const id = state["village-b"]?.dispute;
+  if (!id) throw new Error("Run b first");
+  if (state["village-b"].imagesSent) return console.log("Images already sent to case", id);
+  const { images: list } = JSON.parse(fs.readFileSync(path.join(ROOT, "evidence", "village-b", "evidence.json"), "utf8"));
+  const description = list
+    .map((i) => {
+      const label = `${i.file === "before.png" ? "Before" : "After"}, ${i.date}`;
+      const url = `${REPO}evidence/village-b/${i.file}`;
+      return `**${label}**\n\n![${label}](${url})\n\n[Open the ${label.toLowerCase()} image](${url})`;
+    })
+    .join("\n\n");
+  const evidence = { name: "Satellite images, before and after", description: `The yellow square is the registered plot.\n\n${description}` };
+  await send("village-b: images sent to Kleros", kleros("EvidenceModule", "VERIFIER").submitEvidence(id, JSON.stringify(evidence)));
+  state["village-b"].imagesSent = true;
+  save();
 }
 
 /** Sends the saved AI note to the current Kleros case. Read the note first. */
@@ -323,7 +344,7 @@ async function dispute() {
   console.log("ruling", s.ruling, "status", Number(a.status), "(5 = village paid, 6 = funder refunded)");
 }
 
-const commands = { wallets, balances, bridge, split, deploy, a: villageA, b: villageB, note, dispute };
+const commands = { wallets, balances, bridge, split, deploy, a: villageA, b: villageB, images, note, dispute };
 const run = commands[process.argv[2]];
 if (!run) {
   console.log("Use one of:", Object.keys(commands).join(", "));
