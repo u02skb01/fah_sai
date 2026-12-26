@@ -1,6 +1,7 @@
 // Runs the demo on Arbitrum Sepolia. Every step is saved, so a stopped run can be started again.
 //   node scripts/testnet.js wallets    create test wallets in .env (never overwrites) and show addresses
 //   node scripts/testnet.js balances   show gas and test USDC
+//   node scripts/testnet.js split      share gas from VERIFIER to the other wallets
 //   node scripts/testnet.js deploy     deploy escrow, certificate and market
 //   node scripts/testnet.js a          village A: clean season, paid, certificate issued
 //   node scripts/testnet.js b          village B: burned, challenged, sent to Kleros
@@ -94,6 +95,20 @@ async function balances() {
     const [gas, coins] = await Promise.all([provider.getBalance(a), usdc().balanceOf(a)]);
     console.log(role.padEnd(9), a, ethers.formatEther(gas), "ETH", ethers.formatUnits(coins, 6), "USDC");
   }
+}
+
+/** Fund only VERIFIER with gas, then share it with the other wallets. */
+async function split() {
+  const share = ethers.parseEther("0.005");
+  const need = [];
+  for (const role of ROLES.slice(1)) {
+    const a = await who(role).getAddress();
+    if ((await provider.getBalance(a)) < share / 2n) need.push([role, a]);
+  }
+  const have = await provider.getBalance(await who("VERIFIER").getAddress());
+  if (have < share * BigInt(need.length + 1)) throw new Error(`VERIFIER has ${ethers.formatEther(have)} ETH. Send it 0.02 Arbitrum Sepolia ETH first.`);
+  for (const [role, to] of need) await send(`gas for ${role}`, who("VERIFIER").sendTransaction({ to, value: share }));
+  await balances();
 }
 
 async function deploy() {
@@ -272,7 +287,7 @@ async function dispute() {
   console.log("ruling", s.ruling, "status", Number(a.status), "(5 = village paid, 6 = funder refunded)");
 }
 
-const commands = { wallets, balances, deploy, a: villageA, b: villageB, dispute };
+const commands = { wallets, balances, split, deploy, a: villageA, b: villageB, dispute };
 const run = commands[process.argv[2]];
 if (!run) {
   console.log("Use one of:", Object.keys(commands).join(", "));

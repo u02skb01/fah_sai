@@ -30,6 +30,7 @@ npm install
 npx hardhat test
 node scripts/testnet.js wallets
 node scripts/testnet.js balances
+node scripts/testnet.js split
 node scripts/testnet.js deploy
 node scripts/testnet.js a
 node scripts/testnet.js b
