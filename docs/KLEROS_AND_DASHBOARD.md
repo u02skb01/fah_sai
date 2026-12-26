@@ -40,17 +40,15 @@ A period can end early. Someone has to send a transaction to move the case on, a
 | Staking, evidence, voting | `stake`, `villageB` and `dispute` in [`scripts/testnet.js`](../scripts/testnet.js) |
 | Case text and juror count | `deploy` in `scripts/testnet.js` |
 | Rules for jurors | [`docs/dispute-policy.md`](dispute-policy.md) |
-| Our case | [Kleros devnet case 24](https://dev--kleros-v2-testnet.netlify.app/#/cases/24) |
+| Our case | [Kleros devnet case 25](https://dev--kleros-v2-testnet.netlify.app/#/cases/25) |
 
 In the web app, look at the **Evidence** and **Votes** tabs. No wallet connection is needed to read them.
 
-### Known problem: the case description does not display
+### The juror policy is on IPFS
 
-Case 24 is headed **"The dispute data is not valid, please vote Refuse to arbitrate"**. The on-chain result is correct (ruling 2, funder refunded), but a juror can't see our question in the web app.
+Kleros only accepts an IPFS policy link. Ours is `/ipfs/bafkreigfzu2ctaxedq4dysxvbxxkaviommyl2mcyt3a24r2rq6iswvzamm`, a copy of [`dispute-policy.md`](dispute-policy.md). Editing the file on GitHub does not change that copy. A new version has to be uploaded again, then deployed again.
 
-**Likely cause:** the [Kleros template schema](https://github.com/kleros/kleros-v2/blob/dev/kleros-sdk/src/dataMappings/utils/disputeDetailsSchema.ts) only accepts an IPFS or multiaddr `policyURI`. Ours is an `https://` GitHub link. We found this by reading the schema and have not yet confirmed it with a fixed case.
-
-**Fix:** put `dispute-policy.md` on IPFS, change `policyURI` in `scripts/testnet.js` to `/ipfs/<CID>`, then deploy again and rerun the demo. The template is stored when the escrow is deployed, so it can't be changed for the current one. The contract code stays the same.
+Our first run (case 24) used a GitHub link, so its description did not display.
 
 ## 3. How to test it
 
@@ -63,7 +61,7 @@ npx hardhat test
 
 19 tests should pass. The dispute tests are under "Lifecycle B" in [`test/escrow.test.js`](../test/escrow.test.js). On Windows with Smart App Control, run them in Docker (`node:24-slim`) instead.
 
-**Look at the real run:** open case 24 above, or the transaction links in the [README](../README.md#on-the-testnet).
+**Look at the real run:** open case 25 above, or the transaction links in the [README](../README.md#on-the-testnet).
 
 **Run your own copy on the testnet:**
 
@@ -79,8 +77,8 @@ These are public addresses. The private keys are only in `.env` on the machine t
 | Role | Address | What it does | USDC after the run |
 |---|---|---|---|
 | VERIFIER | `0x3b129Ea9264C27356610eA1DeA94aE6DFE1f1442` | Deploys, reports results, submits evidence | 0 |
-| FUNDER | `0xfBc5593fD787c2fF27d2230F8fCE9387b7B4C446` | Locks USDC, owns certificate 1 | 7 |
-| VILLAGE | `0xe9eE6E22B5d928f1473C2AB51b102E74f4AAaA8D` | Signs, gets paid, challenges | 13 |
+| FUNDER | `0xfBc5593fD787c2fF27d2230F8fCE9387b7B4C446` | Locks USDC, owns certificate 1 | 14 |
+| VILLAGE | `0xe9eE6E22B5d928f1473C2AB51b102E74f4AAaA8D` | Signs, gets paid, challenges | 26 |
 | JUROR | `0x4b59e8c7fE7F35928d264d29360a5AF852682683` | Our test juror | 0 |
 
 ## 5. The whole process
@@ -91,7 +89,7 @@ These are public addresses. The private keys are only in `.env` on the machine t
 | 2. Lock 10 USDC | Funder | `fund` | done | done |
 | 3. Sign, get 3 USDC | Village | `sign` | done | done |
 | 4. Report | Verifier | `report` | clean | burned |
-| 5. Challenge | Village | `challenge` | no | case 24 |
+| 5. Challenge | Village | `challenge` | no | case 25 |
 | 6. Settle | Anyone, or Kleros | `finalize` or `rule` | 7 to village, certificate 1 | 7 to funder |
 
 The demo seasons are January to May 2025, so the satellite data already existed when the agreements were made.

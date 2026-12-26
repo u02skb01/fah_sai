@@ -1,0 +1,166 @@
+{
+  "note": "Test network only",
+  "tx": [
+    {
+      "label": "gas for FUNDER",
+      "hash": "0xe28b6cb864eb9740c91c779fe842388ab4fa3a7933e8e4742e980a27c806b933",
+      "link": "https://sepolia.arbiscan.io/tx/0xe28b6cb864eb9740c91c779fe842388ab4fa3a7933e8e4742e980a27c806b933"
+    },
+    {
+      "label": "gas for VILLAGE",
+      "hash": "0xbf778168a8091b230237007eeafdf8a37309d87750b9132869d295e233a470b1",
+      "link": "https://sepolia.arbiscan.io/tx/0xbf778168a8091b230237007eeafdf8a37309d87750b9132869d295e233a470b1"
+    },
+    {
+      "label": "gas for JUROR",
+      "hash": "0xe35419ad516a28550f10d2ee650306e28ba985fad1f4d709b7a9692dc667dbe3",
+      "link": "https://sepolia.arbiscan.io/tx/0xe35419ad516a28550f10d2ee650306e28ba985fad1f4d709b7a9692dc667dbe3"
+    },
+    {
+      "label": "Deploy FahSaiEscrow",
+      "hash": "0x2424deb8ef8ec8a04528d25d290ed750c1f9f71be53266ae3e12bab45b0dead6",
+      "link": "https://sepolia.arbiscan.io/tx/0x2424deb8ef8ec8a04528d25d290ed750c1f9f71be53266ae3e12bab45b0dead6"
+    },
+    {
+      "label": "Deploy CertificateMarket",
+      "hash": "0x3d821e868f032612a53035aa5e7104875977f20ba0c912f82aca1f7f0a1efab1",
+      "link": "https://sepolia.arbiscan.io/tx/0x3d821e868f032612a53035aa5e7104875977f20ba0c912f82aca1f7f0a1efab1"
+    },
+    {
+      "label": "village-a: funder approves 10 USDC",
+      "hash": "0x8651b2b23656caa699ad32f46cceb2e81e5368c59c58861d34f5fac31b492752",
+      "link": "https://sepolia.arbiscan.io/tx/0x8651b2b23656caa699ad32f46cceb2e81e5368c59c58861d34f5fac31b492752"
+    },
+    {
+      "label": "village-a: funder locks 10 USDC",
+      "hash": "0xd517f873f2ad5cf57b8c3448668a090bcef29eb5212c915a431c78a269fb1b57",
+      "link": "https://sepolia.arbiscan.io/tx/0xd517f873f2ad5cf57b8c3448668a090bcef29eb5212c915a431c78a269fb1b57"
+    },
+    {
+      "label": "village-a: village picks a residue plan, gets 3 USDC",
+      "hash": "0x179c839160907066f65dca4c37d5abb0275d20ab4b8e9e590b26b02ccbc37e58",
+      "link": "https://sepolia.arbiscan.io/tx/0x179c839160907066f65dca4c37d5abb0275d20ab4b8e9e590b26b02ccbc37e58"
+    },
+    {
+      "label": "village-a: verifier reports clean",
+      "hash": "0x97ae5b0b1afa158f176a4622e3e8043af99611864c81844dbde562ab4ea04e0c",
+      "link": "https://sepolia.arbiscan.io/tx/0x97ae5b0b1afa158f176a4622e3e8043af99611864c81844dbde562ab4ea04e0c"
+    },
+    {
+      "label": "village-a: 7 USDC released, certificate issued",
+      "hash": "0xd2d7fdf03f09540c65062595d10614b4dc1f642a677b786c3c6c60f2046348ce",
+      "link": "https://sepolia.arbiscan.io/tx/0xd2d7fdf03f09540c65062595d10614b4dc1f642a677b786c3c6c60f2046348ce"
+    },
+    {
+      "label": "juror: test PNK from the Kleros faucet",
+      "hash": "0x50113d217b05e54f1a49f628bd9f0331b7b1131183c76fe181e67b860739f920",
+      "link": "https://sepolia.arbiscan.io/tx/0x50113d217b05e54f1a49f628bd9f0331b7b1131183c76fe181e67b860739f920"
+    },
+    {
+      "label": "juror: approve PNK",
+      "hash": "0x10b359f27a733dfef4fadcd9d8faaff17429a5949a984a7e19dc0f690d4434a8",
+      "link": "https://sepolia.arbiscan.io/tx/0x10b359f27a733dfef4fadcd9d8faaff17429a5949a984a7e19dc0f690d4434a8"
+    },
+    {
+      "label": "juror: stake in the General Court",
+      "hash": "0x94c7b3f665bfe039aa70ef820569034dda6ee4c122dc4d4bf18c4f0132666863",
+      "link": "https://sepolia.arbiscan.io/tx/0x94c7b3f665bfe039aa70ef820569034dda6ee4c122dc4d4bf18c4f0132666863"
+    },
+    {
+      "label": "village-b: funder approves 10 USDC",
+      "hash": "0xd1108a047cca5b75662d9a060ac43ae7d896dbac6853f3194132b8b8bcf4df98",
+      "link": "https://sepolia.arbiscan.io/tx/0xd1108a047cca5b75662d9a060ac43ae7d896dbac6853f3194132b8b8bcf4df98"
+    },
+    {
+      "label": "village-b: funder locks 10 USDC",
+      "hash": "0x9bbca85f843ff7285d45e32e93b088365b1e46fc2b3870cb3c261fee0a316ecb",
+      "link": "https://sepolia.arbiscan.io/tx/0x9bbca85f843ff7285d45e32e93b088365b1e46fc2b3870cb3c261fee0a316ecb"
+    },
+    {
+      "label": "village-b: village picks a residue plan, gets 3 USDC",
+      "hash": "0xc9f29c03186c97be056c114636312b4280a0f2d1e2cf49715704c0ef8e612e04",
+      "link": "https://sepolia.arbiscan.io/tx/0xc9f29c03186c97be056c114636312b4280a0f2d1e2cf49715704c0ef8e612e04"
+    },
+    {
+      "label": "village-b: verifier reports burned",
+      "hash": "0xd80e9acc8151a5192094a686503652137de2debab411b1266b3c0f2a147f3d6f",
+      "link": "https://sepolia.arbiscan.io/tx/0xd80e9acc8151a5192094a686503652137de2debab411b1266b3c0f2a147f3d6f"
+    },
+    {
+      "label": "village-b: village challenges, Kleros case opened",
+      "hash": "0x0ae0432fcafd18e0b887afb8186e8887201cbebd6b0a98447994f9fea887550c",
+      "link": "https://sepolia.arbiscan.io/tx/0x0ae0432fcafd18e0b887afb8186e8887201cbebd6b0a98447994f9fea887550c"
+    },
+    {
+      "label": "village-b: evidence sent to Kleros",
+      "hash": "0x254e60574189b1e62b03aefb75f1921fbffa9fcb1d67ae69885027390f8206b5",
+      "link": "https://sepolia.arbiscan.io/tx/0x254e60574189b1e62b03aefb75f1921fbffa9fcb1d67ae69885027390f8206b5"
+    },
+    {
+      "label": "kleros: move on from phase 0",
+      "hash": "0xa2df5cb2570c70ec537f431fdceebfe724797c8ba9eae543c93aa0eb2584dc29",
+      "link": "https://sepolia.arbiscan.io/tx/0xa2df5cb2570c70ec537f431fdceebfe724797c8ba9eae543c93aa0eb2584dc29"
+    },
+    {
+      "label": "kleros: move on from phase 1",
+      "hash": "0x349cfa7dd0d233b2ccf1a65b2dbf48d2f42f3b0c6ccbd64f44428496c620b395",
+      "link": "https://sepolia.arbiscan.io/tx/0x349cfa7dd0d233b2ccf1a65b2dbf48d2f42f3b0c6ccbd64f44428496c620b395"
+    },
+    {
+      "label": "kleros: draw jurors",
+      "hash": "0x484977b5efd0f2b36da3d41cf35f52c4b7e110b25b574012a88f33f536de182c",
+      "link": "https://sepolia.arbiscan.io/tx/0x484977b5efd0f2b36da3d41cf35f52c4b7e110b25b574012a88f33f536de182c"
+    },
+    {
+      "label": "kleros: evidence period finished",
+      "hash": "0xab1f312bd13abab04c5048a1329a31e19151a08f4708b364c3e5e2a3bc881f29",
+      "link": "https://sepolia.arbiscan.io/tx/0xab1f312bd13abab04c5048a1329a31e19151a08f4708b364c3e5e2a3bc881f29"
+    },
+    {
+      "label": "juror: secret vote committed",
+      "hash": "0x09d8f8f1778fa22e64e638706af851b935d0907641b4e5d85c7d89c44d649954",
+      "link": "https://sepolia.arbiscan.io/tx/0x09d8f8f1778fa22e64e638706af851b935d0907641b4e5d85c7d89c44d649954"
+    },
+    {
+      "label": "kleros: commit period finished",
+      "hash": "0x5e1158ca3137348b7032e57de3f8dd24c7f7ab97ec745e27d1dc7ec71da6978a",
+      "link": "https://sepolia.arbiscan.io/tx/0x5e1158ca3137348b7032e57de3f8dd24c7f7ab97ec745e27d1dc7ec71da6978a"
+    },
+    {
+      "label": "juror: vote revealed",
+      "hash": "0x8e0ee469fbab9f12fa0f88fd40340b1ff082820592361ddc76b1606e889f0be6",
+      "link": "https://sepolia.arbiscan.io/tx/0x8e0ee469fbab9f12fa0f88fd40340b1ff082820592361ddc76b1606e889f0be6"
+    },
+    {
+      "label": "kleros: vote period finished",
+      "hash": "0x4c2f340b963e9e5a935e89ca33f54215688e2714765b866c3497bb8d37630656",
+      "link": "https://sepolia.arbiscan.io/tx/0x4c2f340b963e9e5a935e89ca33f54215688e2714765b866c3497bb8d37630656"
+    },
+    {
+      "label": "kleros: appeal period finished",
+      "hash": "0x4664858be42c0192d935b981b669650a8db853b9fe40fbce0b68213909a3541e",
+      "link": "https://sepolia.arbiscan.io/tx/0x4664858be42c0192d935b981b669650a8db853b9fe40fbce0b68213909a3541e"
+    },
+    {
+      "label": "kleros: ruling carried out by the escrow",
+      "hash": "0x952a6f3279ff8d50d6f81d69c92db7a4f15148f66cbd357ffb3858bf4907b789",
+      "link": "https://sepolia.arbiscan.io/tx/0x952a6f3279ff8d50d6f81d69c92db7a4f15148f66cbd357ffb3858bf4907b789"
+    }
+  ],
+  "escrow": "0x7eDE57A7F1370467BE32577C089A7e6875c5f9a8",
+  "certificate": "0x001202c28e8d8d0fCeadf1564b70e09BcC546767",
+  "market": "0x961c09F2c472A39035e8D077F0D3FD56EdB4f2A0",
+  "arbitrator": "Kleros V2 devnet on Arbitrum Sepolia",
+  "village-a": {
+    "agreement": "1",
+    "certificateId": "1"
+  },
+  "village-b": {
+    "agreement": "2",
+    "dispute": "24",
+    "salt": "98494340435429637494593291322396874018420775318427796067307076213723693055708",
+    "committed": true,
+    "voted": true,
+    "ruling": 2
+  }
+}

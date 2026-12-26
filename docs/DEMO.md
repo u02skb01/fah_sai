@@ -7,7 +7,7 @@ Draft. Assumes about 3 minutes on stage; adjust to the real slot.
 | Piece | State |
 |---|---|
 | Contracts and one full run on Arbitrum Sepolia | Done |
-| Kleros ruling (case 24) | Done, but the question doesn't display in the web app |
+| Kleros ruling (case 25) | Done, and it displays in the web app |
 | Website / dashboard | **Not in the repo yet.** A teammate is working on it |
 | Slides | Not started |
 | Air sensor | Nothing in the repo |
@@ -24,7 +24,7 @@ There is no Fah Sai website yet. Today you interact with it through the script, 
 | 0:40 | Architecture slide | Funder locks money, satellites check, escrow pays, jurors settle disputes |
 | 1:00 | Dashboard: Village A | No fire point, no burn scar. Village paid in full, funder gets a certificate |
 | 1:30 | Dashboard: Village B images, before and after | Fire point on 12 March 2025, burn scar on 93.5% of the plot |
-| 2:00 | Kleros case 24, Votes tab | The village disagreed. Jurors ruled, and the escrow refunded the funder |
+| 2:00 | Kleros case 25, Votes tab | The village disagreed. Jurors ruled, and the escrow refunded the funder |
 | 2:25 | **Live:** buy and retire certificate 1 | A hotel buys the certificate and retires it in its name |
 | 2:50 | Limits and next steps | Test network, invented villages, real satellite data |
 
@@ -58,7 +58,7 @@ Do this on the actual presentation laptop and one phone:
 
 - [ ] Dashboard loads on venue Wi-Fi and on a phone hotspot
 - [ ] Both villages, images and links show
-- [ ] Kleros case 24 opens
+- [ ] Kleros case 25 opens
 - [ ] Wallet connects and is on Arbitrum Sepolia
 - [ ] Text is readable on the projector
 
@@ -68,7 +68,7 @@ For phones, the dashboard has to be hosted (GitHub Pages works). Wallet buttons 
 
 ## Backup
 
-Record the whole demo as a video, including the live step on a rehearsal setup if possible. Keep it on the laptop, with screenshots of case 24 and the dashboard. If a transaction hangs for more than 20 seconds, switch to the video.
+Record the whole demo as a video, including the live step on a rehearsal setup if possible. Keep it on the laptop, with screenshots of case 25 and the dashboard. If a transaction hangs for more than 20 seconds, switch to the video.
 
 ## Slides
 
@@ -97,7 +97,7 @@ Record the whole demo as a video, including the live step on a rehearsal setup i
 
 ## Order of work before 07:00
 
-1. Fix the Kleros case text and redeploy, if we are doing it (new addresses and certificate)
+1. ~~Fix the Kleros case text and redeploy~~ (done)
 2. Connect the dashboard
 3. Add buy and retire
 4. Slides

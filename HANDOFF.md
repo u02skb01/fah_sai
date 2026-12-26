@@ -5,13 +5,13 @@ Updated 26 December 2026. Submission closes around 08:00 on 27 December. Aim for
 ## State
 - Contracts done, 19 tests pass. Don't change them without a careful review.
 - Evidence is ready for Village A (clean) and Village B (burned).
-- `scripts/testnet.js` ran both lifecycles from start to finish on a private copy of Arbitrum Sepolia. **The public testnet run is done** (README, "On the testnet"). Village A paid, Village B refunded after Kleros case 24.
+- `scripts/testnet.js` ran both lifecycles from start to finish on a private copy of Arbitrum Sepolia. **The public testnet run is done** (README, "On the testnet"). Village A paid, Village B refunded after Kleros case 25.
 
 ## Testnet run: done
 - Don't edit the evidence files or `docs/residue-guide.md`. Their hashes are on chain.
 - Addresses and transaction links are in `deployments/arbitrumSepolia.json`. The deploy and season commands skip what is already done.
 
-**Open:** Kleros case 24 shows "dispute data is not valid" (likely the https policyURI). Fixing it means a redeploy. See docs/KLEROS_AND_DASHBOARD.md.
+**Policy:** the live case reads the IPFS copy of `docs/dispute-policy.md`. If the policy changes, upload it again, update `policyURI` in `scripts/testnet.js` and redeploy.
 
 ## Traps
 - On this Windows PC, Smart App Control blocks Hardhat's local chain. Leave it on. `npx hardhat compile` works. Run tests in Docker (`node:24-slim`).

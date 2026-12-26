@@ -144,7 +144,7 @@ async function deploy() {
       { id: "0x1", title: "Not burned", description: "Pay the village the remaining 70%." },
       { id: "0x2", title: "Burned", description: "Return the remaining 70% to the funder." },
     ],
-    policyURI: REPO + "docs/dispute-policy.md",
+    policyURI: "/ipfs/bafkreigfzu2ctaxedq4dysxvbxxkaviommyl2mcyt3a24r2rq6iswvzamm", // docs/dispute-policy.md; Kleros needs IPFS
     frontendUrl: "",
     arbitratorChainID: "421614",
     arbitratorAddress: KLEROS.KlerosCore.address,
