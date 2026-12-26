@@ -6,6 +6,7 @@
 //   node scripts/testnet.js deploy     deploy escrow, certificate and market
 //   node scripts/testnet.js a          village A: clean season, paid, certificate issued
 //   node scripts/testnet.js b          village B: burned, challenged, sent to Kleros
+//   node scripts/testnet.js note       send the saved AI note to the Kleros case
 //   node scripts/testnet.js dispute    move village B's Kleros case through to its ruling
 // LOCAL_FORK=1 rehearses against a private copy of the chain and skips the waiting.
 const fs = require("fs");
@@ -237,6 +238,19 @@ async function villageB() {
   console.log("village-b dispute", s.dispute);
 }
 
+/** Sends the saved AI note to the current Kleros case. Read the note first. */
+async function note() {
+  const id = state["village-b"]?.dispute;
+  if (!id) throw new Error("Run b first");
+  const file = path.join(ROOT, "evidence", "village-b", "ai-note.md");
+  if (!fs.existsSync(file)) throw new Error("No note yet. Run: node verifier/explain.js village-b");
+  if (state["village-b"].noteSent) return console.log("Note already sent to case", id);
+  const evidence = { name: "AI explanation (not proof)", description: fs.readFileSync(file, "utf8") };
+  await send("village-b: AI note sent to Kleros", kleros("EvidenceModule", "VERIFIER").submitEvidence(id, JSON.stringify(evidence)));
+  state["village-b"].noteSent = true;
+  save();
+}
+
 async function dispute() {
   const s = state["village-b"];
   if (!s?.dispute) throw new Error("Run b first");
@@ -309,7 +323,7 @@ async function dispute() {
   console.log("ruling", s.ruling, "status", Number(a.status), "(5 = village paid, 6 = funder refunded)");
 }
 
-const commands = { wallets, balances, bridge, split, deploy, a: villageA, b: villageB, dispute };
+const commands = { wallets, balances, bridge, split, deploy, a: villageA, b: villageB, note, dispute };
 const run = commands[process.argv[2]];
 if (!run) {
   console.log("Use one of:", Object.keys(commands).join(", "));

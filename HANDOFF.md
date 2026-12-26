@@ -24,7 +24,7 @@ Updated 26 December 2026. Submission closes around 08:00 on 27 December. Aim for
 ## Next
 1. Dashboard: map, escrow timeline, evidence images, certificate buy and retire, air quality panel.
 2. Pitch opening: "Is this fog?" photo, then the reveal with air quality figures and the live sensor.
-3. AI evidence note. It explains the result and never decides payment.
+3. ~~AI evidence note~~ done: `verifier/explain.js`. The note on case 25 was sent after the ruling.
 4. Sensor readings to the dashboard and `flagReview`.
 5. Thai residue guide, checked by a Thai speaker. If it changes, deploy again and redo the testnet run.
 6. Devfolio text and a backup video.

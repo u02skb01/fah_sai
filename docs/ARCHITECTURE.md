@@ -30,7 +30,6 @@ flowchart LR
 
     DASH[Dashboard<br/>HTML]
     SENSOR[Air sensor]
-    AI[AI evidence note]
 
     FIRMS --> CHECK
     S2 --> CHECK
@@ -51,7 +50,8 @@ flowchart LR
     DASH -.->|buy, retire| MKT
     SENSOR -.->|readings| DASH
     SENSOR -.->|flagReview| ESC
-    GH -.-> AI
+    GH --> AI["AI evidence note<br/>local Gemma"]
+    AI -->|note as evidence, after human check| KL
     AI -.->|explains only| DASH
 ```
 
@@ -113,6 +113,6 @@ stateDiagram-v2
 | Plot location | Kept private by us | The plot hash on chain commits to the private file |
 | Money | The escrow contract | Unaudited |
 | Dispute | Kleros jurors | In the demo, our own test wallet held all three votes |
-| AI (planned) | Nobody needs to | It only explains, and can't move money |
+| AI note | Nobody needs to | A person reads it first. It only explains, and can't move money |
 
 More detail: [Kleros, wallets and dashboard guide](KLEROS_AND_DASHBOARD.md).

@@ -105,6 +105,11 @@
       "label": "kleros: ruling carried out by the escrow",
       "hash": "0x5080cf373e97cc3eed2deaa02c450fc52a3876c77515fb242b57d33cb84582d3",
       "link": "https://sepolia.arbiscan.io/tx/0x5080cf373e97cc3eed2deaa02c450fc52a3876c77515fb242b57d33cb84582d3"
+    },
+    {
+      "label": "village-b: AI note sent to Kleros",
+      "hash": "0xb64721939c12729b864746d1f9e5a60832cbe369e6ba343ee0ef61b8bdf073b0",
+      "link": "https://sepolia.arbiscan.io/tx/0xb64721939c12729b864746d1f9e5a60832cbe369e6ba343ee0ef61b8bdf073b0"
     }
   ],
   "escrow": "0x3026982b5c236d6894A14659d6FDda6BA727297c",
@@ -121,6 +126,7 @@
     "salt": "64863335821049599421356467923361108289430576744547281192244677563764219560387",
     "committed": true,
     "voted": true,
-    "ruling": 2
+    "ruling": 2,
+    "noteSent": true
   }
 }

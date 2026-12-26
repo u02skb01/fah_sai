@@ -50,6 +50,12 @@ Kleros only accepts an IPFS policy link. Ours is `/ipfs/bafkreigfzu2ctaxedq4dysx
 
 Our first run (case 24) used a GitHub link, so its description did not display.
 
+### The AI note
+
+`node verifier/explain.js village-b` asks a local model (Ollama, `gemma3:4b`) to word the evidence, and saves [`ai-note.md`](../evidence/village-b/ai-note.md). Someone reads it, then `node scripts/testnet.js note` sends it to the case as evidence. It rejects notes with numbers that aren't in the evidence, but that doesn't catch wrong wording, so the read matters.
+
+The note on case 25 was added **after the votes and the ruling**, so it did not influence them.
+
 ## 3. How to test it
 
 **Contract tests** (no wallet, no testnet, uses a stand-in for Kleros). Needs Node 24:
@@ -146,6 +152,7 @@ document.getElementById("out").textContent = lines.join("\n");
 | Escrow timeline and links | `tx` list in the deployments JSON (`label`, `link`) |
 | Evidence | `evidence/village-a/evidence.json` (and `village-b`) |
 | Images | `before.png` and `after.png` in the same folder |
+| AI note | `evidence/village-b/ai-note.md`, shown with its "not proof" label |
 | Certificate | `certificate.record(1)` and `certificate.ownerOf(1)` |
 | Market listing | `market.listings(1)`, where price 0 means not listed |
 | Dispute | `run["village-b"].dispute` and `.ruling`, plus a link to the Kleros case |

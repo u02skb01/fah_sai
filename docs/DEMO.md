@@ -92,7 +92,7 @@ Record the whole demo as a video, including the live step on a rehearsal setup i
 | Why blockchain? | The money is locked before the season and released by published rules, and anyone can check it |
 | Who decides if it burned? | Fixed satellite rules first, Kleros jurors if challenged |
 | Can the satellite miss fires? | Yes, small or low-heat ones. Unclear cases need a person |
-| Is AI deciding payment? | No. No AI is used in the current result |
+| Is AI deciding payment? | No. Fixed rules give the result. A local model only words the evidence for jurors |
 | Is the contract audited? | No. It is a prototype |
 
 ## Order of work before 07:00
