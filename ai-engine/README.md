@@ -11,7 +11,7 @@ npm run assess   # runs both villages and updates the portal
 npm test
 ```
 
-Then open `mock-ui/index.html`.
+Then open `mock-ui/index.html`. For the demo, follow the [demo script](../docs/PORTAL_DEMO.md).
 
 ## Switch to real AI
 

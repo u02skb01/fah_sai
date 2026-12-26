@@ -45,6 +45,8 @@ table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:10px 16p
 footer{position:sticky;bottom:0;background:#22292d;color:#dbe2e4;font-size:13px;z-index:2}footer .w{padding-block:8px;padding-bottom:max(8px,env(safe-area-inset-bottom))}footer button{min-height:32px;font-size:13px;background:none;color:#fff;border-color:#6b777c}footer button:hover:not(:disabled){border-color:#fff}footer .go{background:#fff;color:var(--ink);border-color:#fff;font-weight:600}footer .end{margin-left:auto}
 dialog{border:0;border-radius:10px;padding:22px;width:min(440px,calc(100vw - 32px));color:var(--ink);background:#fff;box-shadow:0 20px 60px rgb(0 0 0/.3)}dialog::backdrop{background:rgb(18 25 29/.5)}dialog h2{font-size:18px;margin-bottom:12px}dialog .btns{display:flex;gap:10px;margin-top:18px}dialog .btns button{flex:1;min-height:42px}
 .log .kv div{justify-content:flex-start}.log dt{flex:0 0 110px}.log dd{text-align:left;font-weight:400}
+.btn{display:flex;align-items:center;justify-content:center;gap:6px;min-height:40px;border:1px solid #b7c1c5;border-radius:6px;background:#fff;color:var(--ink);font-weight:600;text-decoration:none;padding:0 14px}.btn:hover{border-color:var(--ink)}.btn+.sm,.cap{margin-top:6px;text-align:center}
+.why{list-style:none;margin:0 0 4px;padding:0}.why li{display:grid;grid-template-columns:1fr auto;gap:2px 10px;padding:9px 0;border-top:1px solid var(--line)}.why .sub{grid-column:1/-1;font-size:13px}.why b{font-weight:600}
 dialog.rep{width:min(1000px,calc(100vw - 32px));max-height:calc(100dvh - 48px)}.rep th,.rep td{padding-inline:0 14px;vertical-align:top}.rep table{min-width:760px}.rep h3{font-size:14px;margin:20px 0 8px}
 select{font:inherit;min-height:36px;border:1px solid #b7c1c5;border-radius:5px;background:#fff;color:inherit;padding:0 8px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
@@ -151,23 +153,29 @@ function evidence(){
  return `<section class="card"><div class="tabs" role="tablist" aria-label="Evidence">${tabs}</div><div class="pane" role="tabpanel">${body}</div></section>`;
 }
 const BTN={unfunded:['fund','Fund 10 USDC'],funded:['sign','Review and sign'],withhold:['contest','Contest decision']};
+const btn=(u,x)=>`<a class="btn" href="${u}" target="_blank" rel="noopener">${x} <span aria-hidden="true">↗</span></a>`;
+// The real test-run transaction that matches the latest payment step
+const proof=()=>{const n={funded:0,escrow:1,approved:2,withhold:2,paid:3,disputed:3,refunded:4}[cur().money];return n===undefined?'':`<div style="margin-top:10px">${btn(TX+REAL[S.farm][n][2],'View on blockchain')}<p class="sub sm">Our test run of this step, on another field</p></div>`};
 function payment(){
  const m=cur().money,f=FARMS[S.farm],ready=m==='escrow'&&passed('end'),b=ready?(f.burned?['hold','Withhold 7 USDC']:['pay','Approve 7 USDC']):BTN[m];
  const one=signedOf(S.farm)?['Paid','ok','paid']:m==='funded'?['Locked','amb','lock']:['Not funded','',''],two=m==='unfunded'?['Not funded','','']:m==='paid'?['Paid','ok','paid']:m==='refunded'?['Returned to funder','','back']:m==='withhold'||m==='disputed'?['Withheld','hot','lock']:m==='approved'?['Approved','amb','lock']:['Locked','amb','lock'];
  const locked=m==='unfunded'||m==='paid'||m==='refunded'?0:m==='funded'?10:7;
  return card('Payment','',`<p class="amt">${m==='unfunded'?10:locked} USDC<small>${m==='unfunded'?'to fund':'in escrow'}</small></p><div class="pay"><i class="${one[2]}"></i><i class="${two[2]}"></i></div>
  <ul class="pays"><li><b>3 USDC</b>${chip(one)}<span class="sub">On signing</span></li><li><b>7 USDC</b>${chip(two)}<span class="sub">After 31 May, if not burned</span></li></ul>
- ${b?`<button class="main full" id="act-${b[0]}" data-act="${b[0]}">${b[1]}</button>`:''}${m==='withhold'?'<p class="sub sm" style="margin-top:8px">5 minutes to contest</p>':m==='approved'?'<p class="sub sm">Released when the 5-minute challenge window closes</p>':''}`);
+ ${b?`<button class="main full" id="act-${b[0]}" data-act="${b[0]}">${b[1]}</button>`:''}${m==='withhold'?'<p class="sub sm" style="margin-top:8px">5 minutes to contest</p>':m==='approved'?'<p class="sub sm">Released when the 5-minute challenge window closes</p>':''}${proof()}`);
 }
 function assessment(){
  const f=FARMS[S.farm],v=f.run,d=beat().d;
  if(!signedOf(S.farm))return'';
  if(!passed('res'))return card('Assessment',beat().ai?chip(['In progress','ai']):chip(passed('heat')?['Waiting for clear image','amb']:['Monitoring','']),kv([['Season day',`${d} of ${N}`],['Clear images',f.cams.filter(n=>n<=d).length],['Fire points',passed('heat')?f.fires:0]]));
- return card('Assessment',chip([esc(v.headline.startsWith('Likely')?'Likely burned':v.headline),f.burned?'hot':v.clean?'ok':'amb']),kv([['Recommendation',esc(cap(v.recommendation))],['Date',lbl(f.go)+' 2025'],['Assessed by',aiName(f)]])+v.notes.map(x=>`<p class="sm" style="margin-top:6px"><b>${esc(x)}</b></p>`).join('')+'<button class="full" id="report" style="margin-top:10px">View report</button>');
+ return card('Assessment',chip([esc(v.headline.startsWith('Likely')?'Likely burned':v.headline),f.burned?'hot':v.clean?'ok':'amb']),`<ul class="why" aria-label="Explanations checked">${v.explanations.map(x=>{
+  const K=Object.keys(NAMES),fit=K.filter(k=>x.cells[k].value==='FITS'),no=K.find(k=>x.cells[k].value==='AGAINST'),on=x.conclusion==='Likely';
+  const say=on&&x.id==='FIRE_ON_PLOT'?cap(fit.map(k=>NAMES[k].toLowerCase()).join(', ').replace(/, ([^,]*)$/,' and $1'))+' agree':x.cells[on||!no?'images':no].reason;
+  return `<li><b>${x.name}</b>${chip([x.conclusion,on?(x.id==='FIRE_ON_PLOT'?'hot':'ok'):''])}<span class="sub">${esc(say)}</span></li>`}).join('')}</ul>`+kv([['Recommendation',esc(cap(v.recommendation))],['Assessed by',aiName(f)]])+v.notes.map(x=>`<p class="sm" style="margin-top:6px"><b>${esc(x)}</b></p>`).join('')+'<button class="full" id="report" style="margin-top:10px">View report</button>');
 }
 function outcome(){
  const m=cur().money;
- if(m==='disputed'||m==='refunded'){const n=m==='refunded'?7:3;return card('Dispute',chip(m==='refunded'?['Ruled: burned','hot']:['Voting','amb']),`<ul class="steps">${CASE.map((c,i)=>`<li class="${i<n?'done':''}"><span>${c[1].replace('Ruled burned, 7 returned','Ruling')}</span>${i<n?tx(c[2]):''}</li>`).join('')}</ul>${kv([['Court','Kleros test court'],['Case',ext(KLEROS,'25')],['Field','Test-run field, not this one'],['Votes','All 3 by our own wallet']])}`)}
+ if(m==='disputed'||m==='refunded'){const n=m==='refunded'?7:3;return card('Dispute',chip(m==='refunded'?['Ruled: burned','hot']:['Voting','amb']),`${btn(KLEROS,'Open Kleros case 25')}<p class="sub sm cap" style="margin-bottom:8px">Our real test case, on another field</p><ul class="steps">${CASE.map((c,i)=>`<li class="${i<n?'done':''}"><span>${c[1].replace('Ruled burned, 7 returned','Ruling')}</span>${i<n?tx(c[2]):''}</li>`).join('')}</ul>${kv([['Court','Kleros test court'],['Votes','All 3 by our own wallet']])}`)}
  return m==='paid'?card('Clean Air Certificate',chip(['Issued','ok']),kv([['Number','1'],['Owner','Funder'],['Field','Test-run field, not this one'],['Season','1 Jan – 31 May 2025'],['Contract',ext('https://sepolia.arbiscan.io/address/0xEF1a192900F1434D68028DCb567B72D3a9D3fBBF','0xEF1a…fBBF')]])):'';
 }
 function activity(){
