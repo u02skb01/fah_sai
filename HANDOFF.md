@@ -5,14 +5,11 @@ Updated 26 December 2026. Submission closes around 08:00 on 27 December. Aim for
 ## State
 - Contracts done, 19 tests pass. Don't change them without a careful review.
 - Evidence is ready for Village A (clean) and Village B (burned).
-- `scripts/testnet.js` ran both lifecycles from start to finish on a private copy of Arbitrum Sepolia. **Nothing is on the public testnet yet.**
+- `scripts/testnet.js` ran both lifecycles from start to finish on a private copy of Arbitrum Sepolia. **The public testnet run is done** (README, "On the testnet"). Village A paid, Village B refunded after Kleros case 24.
 
-## Next: testnet run
-1. `node scripts/testnet.js balances`. VERIFIER needs about 0.02 Arbitrum Sepolia ETH. If it holds plain Sepolia ETH instead, run `node scripts/testnet.js bridge` once. Then `node scripts/testnet.js split` shares it with the others. FUNDER needs 20 test USDC from faucet.circle.com.
-2. Check that these open in a browser, because the contracts store links to them: `evidence/village-a/evidence.json`, `evidence/village-b/evidence.json` and `docs/dispute-policy.md` under `https://raw.githubusercontent.com/u02skb01/fah_sai/main/`.
-3. Don't edit the evidence files or `docs/residue-guide.md` after deployment. Their hashes go on chain.
-4. Run `deploy`, then `a`, `b` and `dispute`, one at a time. Each can be run again if it stops. `a` waits 5 minutes. `dispute` takes roughly 25 to 60 minutes.
-5. Commit `deployments/arbitrumSepolia.json`, then update "Known limits" in the README.
+## Testnet run: done
+- Don't edit the evidence files or `docs/residue-guide.md`. Their hashes are on chain.
+- Addresses and transaction links are in `deployments/arbitrumSepolia.json`. The deploy and season commands skip what is already done.
 
 ## Traps
 - On this Windows PC, Smart App Control blocks Hardhat's local chain. Leave it on. `npx hardhat compile` works. Run tests in Docker (`node:24-slim`).
@@ -22,12 +19,12 @@ Updated 26 December 2026. Submission closes around 08:00 on 27 December. Aim for
 - Never print or commit `.env`. Exact plot locations are in `data/private/`, which is ignored.
 - Commit with the GitHub no-reply address set in this repo.
 
-## After that
+## Next
 1. Dashboard: map, escrow timeline, evidence images, certificate buy and retire, air quality panel.
 2. Pitch opening: "Is this fog?" photo, then the reveal with air quality figures and the live sensor.
 3. AI evidence note. It explains the result and never decides payment.
 4. Sensor readings to the dashboard and `flagReview`.
-5. Thai residue guide, checked by a Thai speaker. If it changes, deploy again.
+5. Thai residue guide, checked by a Thai speaker. If it changes, deploy again and redo the testnet run.
 6. Devfolio text and a backup video.
 
 ## Say this honestly in the demo
