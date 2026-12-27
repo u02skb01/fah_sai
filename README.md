@@ -15,12 +15,23 @@ Built at the ETHChiangmai & Longevity Hackathon, 26 to 27 December 2026.
 
 Fixed rules decide the result. A local AI model can introduce the evidence to jurors in the voice of a TV lawyer, while the code writes the facts (`verifier/explain.js`). It doesn't decide anything and can't move money.
 
+## See it
+| What | Open it |
+|---|---|
+| **Portal:** Village A gets paid, Village B goes to dispute | Open `mock-ui/index.html?station=off` in a browser. No setup needed. Follow the [portal demo script](docs/PORTAL_DEMO.md) |
+| **Stage view:** four-scene presentation | `cd stage && node serve.mjs`, then open `http://127.0.0.1:4173/` |
+| **AI engine:** compares images, fire points, plant health and air quality | [How it works](ai-engine/README.md) |
+| **Air station:** live PM2.5 from a physical sensor | [Set it up](station/README.md), then open the portal without `?station=off` |
+
+**What is real:** the satellite and air-quality data, the test-network transactions and Kleros case 25. **What is simulated:** payments in the portal, and its AI steps, which run on a stand-in program. The Claude connection is built but hasn't been run. The portal's fields are different from the fields in the testnet run below.
+
 ## The two demo villages
+These are the fields used in the testnet run.
 
 | | Satellite evidence | Expected ending |
 |---|---|---|
 | Village A | No fire points, no burn scar | Village paid in full, certificate issued |
-| Village B | Fire point on 12 March 2025, burn scar on 93.5% of the plot | Village disputes, jurors decide |
+| Village B | Fire point on 12 March 2025, burn scar found on the plot | Village disputes, jurors decide |
 
 ## On the testnet
 Run on Arbitrum Sepolia on 26 December 2026. All 23 transactions, including the two pieces of evidence added after the ruling, are in [`deployments/arbitrumSepolia.json`](deployments/arbitrumSepolia.json).
@@ -41,7 +52,7 @@ Run on Arbitrum Sepolia on 26 December 2026. All 23 transactions, including the 
 
 See the case in the Kleros web app: [case 25](https://dev--kleros-v2-testnet.netlify.app/#/cases/25).
 
-Guides: [architecture diagrams](docs/ARCHITECTURE.md), [Kleros, wallets and dashboard](docs/KLEROS_AND_DASHBOARD.md) and the [demo script](docs/DEMO.md).
+Guides: [architecture diagrams](docs/ARCHITECTURE.md), [Kleros, wallets and dashboard](docs/KLEROS_AND_DASHBOARD.md), the [demo script](docs/DEMO.md) and the [portal demo script](docs/PORTAL_DEMO.md).
 
 ## Run it
 Needs Node 24.
@@ -67,6 +78,12 @@ node scripts/testnet.js dispute
 - `verifier/`: satellite check and AI note
 - `evidence/`: public evidence for the demo villages
 - `scripts/`: testnet run and live demo step
+- `mock-ui/`: the portal
+- `ai-engine/`, `ai-engine-data/`: evidence assessment and the data it uses
+- `station/`: air sensor firmware and the laptop service that reads it
+- `stage/`: presentation view, works offline
+- `evidence-lab/`: the satellite rule with pictures, tried on public plots
+- `qa/`, `verifier-diff/`: test records
 - `docs/`: residue guide, dispute policy, demo script, guides and contract ABIs
 
 ## Known limits
@@ -77,7 +94,8 @@ node scripts/testnet.js dispute
 - One trusted verifier wallet submits reports. The dispute step is the check on it.
 - The burn rule can miss small or low-heat fires, and other land changes can look like a burn. Conflicting signs are marked "unclear" and need a person. We picked Village B by searching for a clear example, so it says nothing about accuracy.
 - If a village burns, the first 30% isn't recovered. The 30/70 split is our assumption.
+- The air sensor shows the air where it stands. It can't say who burned, and it never affects a payment.
 - The contracts haven't been audited.
 
 ## Data
-NASA FIRMS (VIIRS S-NPP), Copernicus Sentinel-2 through Element 84 Earth Search, and ESA WorldCover 2021.
+NASA FIRMS (VIIRS S-NPP), Copernicus Sentinel-2 through Element 84 Earth Search, and ESA WorldCover 2021. Air quality in the portal: OpenAQ.

@@ -15,7 +15,7 @@
 | 0:45 | Slide 5: how it works | "A hotel locks the money. The village gets 30% when it signs. Satellites check the field. If it stayed clean, the other 70% is paid. If the village disagrees, jurors decide." |
 | 1:00 | **Terminal, live step** | "This is live. A funder is locking 10 test dollars. The village signs, and 3 arrive straight away. The other 7 stay locked until the season is checked." |
 | 1:25 | Dashboard: Village A | "This village didn't burn. It was paid in full." |
-| 1:35 | Dashboard: Village B | "Real satellite images, ten days apart. A fire was detected on 12 March, and 93.5% of the plot shows a burn scar." |
+| 1:35 | Dashboard: Village B | "Real satellite images, ten days apart. A fire was detected on 12 March, and our check found a burn scar on the plot." |
 | 1:55 | Kleros case 25: Evidence, then Votes | "The village disputed it, so it went to Kleros. The case shows the satellite images. The ruling: burned, and the contract refunded the funder. We ran this earlier, and our own wallet cast the votes." |
 | 2:25 | Slide 7: the ask | "Burning peaks in March. We want one village, one hotel and one university to test whether paying works, and what it does to the air. If it does, any region can run its own. Clear sky is a longevity product. Thank you." |
 
