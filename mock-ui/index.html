@@ -54,9 +54,11 @@ select{font:inherit;min-height:36px;border:1px solid #b7c1c5;border-radius:5px;b
 @media(max-width:640px){.tabs{grid-template-columns:1fr 1fr}.tabs button:nth-child(3){border-left:0}.net{display:none}.who{margin-left:auto}.stats{gap:8px}.stats div{padding:10px 12px}.stats dd{font-size:18px}footer .end{margin:0;width:100%}.hide{display:none}th,td{padding-inline:10px}.pane{min-height:0}.thumb img{display:none}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
+<link rel="stylesheet" href="sensor-panel.css">
 </head>
 <body>
 <header class="top"><div class="w row"><button class="brand" data-home="1">Fah Sai</button><button class="nav" data-home="1" id="home">Agreements</button><span class="st net">Test network</span><span class="who" id="who"></span></div></header>
+<section id="venue-air"></section>
 <main><div class="w" id="main"></div></main>
 <footer><div class="w row"><strong>Demo</strong><button class="go" id="next"></button><button id="reset">Reset</button><span id="clock"></span>
 <span class="end">Real 2025 satellite data. Invented villages. <span id="ailab"></span>Simulated payments. Transaction links open our earlier test run on another field.</span></div></footer>
@@ -299,5 +301,6 @@ const start=d=>{if(d?.A?.v2&&d.B?.v2)S=d;render();tick()};
 hot?.ready?hot.ready(start):start(hot?.data);
 }
 </script>
+<script src="sensor-panel.js"></script>
 </body>
 </html>

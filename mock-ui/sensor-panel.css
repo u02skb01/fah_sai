@@ -1,0 +1,20 @@
+/* Venue-sensor strip, filled by sensor-panel.js. Built from the page's own tokens and classes
+   (.w .row .st .nums .plot .tip .dot, the demo bar's dark ground). Every selector starts with .vs */
+.vs{background:#22292d;color:#fff}
+.vs>.w{display:grid;grid-template-columns:minmax(300px,1.1fr) 290px 112px minmax(280px,1fr);gap:10px 32px;align-items:center;padding-block:8px}
+.vs-id .row{gap:6px 10px}
+.vs-id p{margin-top:3px;max-width:70ch;color:#dbe2e4}
+.vs .vs-n{background:#fff;color:var(--ink)}
+.vs-hero dt,.vs-hero small,.vs-hero .vs-when,.vs .nums dt,.vs .nums small{color:#b7c1c5}
+.vs-hero dt,.vs-hero .vs-when{font-size:13px}
+.vs-hero dd{white-space:nowrap}
+.vs-hero .vs-when{white-space:normal}
+.vs-pm{font-size:52px;font-weight:600;line-height:1.05;letter-spacing:-.02em}
+.vs-hero small{font-size:15px}
+.vs .nums{display:grid;gap:6px}
+.vs .nums dd{white-space:nowrap}
+.vs-plot svg{background:#fff;border-radius:4px}
+.vs[data-state=stale] .vs-pm,.vs[data-state=stale] .nums dd{color:#87949a}
+.vs[data-sim]{background:repeating-linear-gradient(135deg,#22292d 0 8px,#333d42 8px 16px)}
+@media(max-width:1080px){.vs>.w{grid-template-columns:290px 112px minmax(240px,1fr)}.vs-id{grid-column:1/-1}}
+@media(max-width:760px){.vs>.w{grid-template-columns:1fr 1fr}.vs-plot{grid-column:1/-1}}
