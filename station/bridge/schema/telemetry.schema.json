@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "fahsai.telemetry/1",
+  "title": "One air-station record, as written to the log and served by the bridge",
+  "type": "object",
+  "required": ["schema", "fixture", "source", "site", "host_ts", "seq", "up_ms", "raw", "measured", "indicative", "estimated", "quality"],
+  "additionalProperties": false,
+  "properties": {
+    "schema": { "const": "fahsai.telemetry/1" },
+    "fixture": { "type": "boolean", "description": "true for any record that did not come from the physical device in this run. A fixture is never shown as live." },
+    "source": {
+      "type": "object",
+      "required": ["kind", "board", "sensor", "fw", "boot"],
+      "additionalProperties": false,
+      "properties": {
+        "kind": { "enum": ["live_device", "dev_fixture"] },
+        "board": { "enum": ["wio_terminal", "uno_r4", "esp32s3", "none"] },
+        "sensor": { "const": "M702-UART" },
+        "fw": { "type": "string" },
+        "boot": { "type": "string", "pattern": "^[0-9a-f]{8}$" }
+      }
+    },
+    "site": {
+      "type": "object",
+      "required": ["id", "label", "indoor"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string" },
+        "label": { "type": "string" },
+        "indoor": { "type": "boolean" }
+      }
+    },
+    "host_ts": { "type": "string", "format": "date-time", "description": "Laptop receipt time, UTC. The device has no clock." },
+    "seq": { "type": "integer", "minimum": 0 },
+    "up_ms": { "type": "integer", "minimum": 0 },
+    "raw": { "type": "string", "pattern": "^[0-9a-f]{34}$", "description": "The exact 17-byte sensor frame." },
+    "measured": {
+      "type": "object",
+      "required": ["pm25_ugm3", "pm10_ugm3", "temp_c", "rh_pct"],
+      "additionalProperties": false,
+      "properties": {
+        "pm25_ugm3": { "type": "number" },
+        "pm10_ugm3": { "type": "number" },
+        "temp_c": { "type": "number" },
+        "rh_pct": { "type": "number" }
+      }
+    },
+    "indicative": {
+      "type": "object",
+      "required": ["tvoc_ugm3"],
+      "additionalProperties": false,
+      "properties": { "tvoc_ugm3": { "type": "number" } }
+    },
+    "estimated": {
+      "type": "object",
+      "description": "Values the module reports but very likely derives from its VOC element. Never shown as measured gas concentrations.",
+      "required": ["eco2_ppm", "ech2o_ugm3"],
+      "additionalProperties": false,
+      "properties": {
+        "eco2_ppm": { "type": "number" },
+        "ech2o_ugm3": { "type": "number" }
+      }
+    },
+    "quality": {
+      "type": "object",
+      "required": ["ok", "flags"],
+      "additionalProperties": false,
+      "properties": {
+        "ok": { "type": "boolean" },
+        "flags": {
+          "type": "array",
+          "items": { "enum": ["warmup", "range", "voc_range", "stuck", "rh_high", "gap_before", "moved"] }
+        }
+      }
+    }
+  }
+}

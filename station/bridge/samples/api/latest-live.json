@@ -1,0 +1,43 @@
+{
+  "state": "live",
+  "age_ms": 705,
+  "record": {
+    "schema": "fahsai.telemetry/1",
+    "fixture": true,
+    "source": {
+      "kind": "dev_fixture",
+      "board": "uno_r4",
+      "sensor": "M702-UART",
+      "fw": "capture-sim 1",
+      "boot": "51a70001"
+    },
+    "site": {
+      "id": "simulated",
+      "label": "SIMULATED, not a measurement (captured sample)",
+      "indoor": true
+    },
+    "host_ts": "2026-12-26T14:24:43.242Z",
+    "seq": 9,
+    "up_ms": 130000,
+    "raw": "3c02024e001300be001c002119093b00f9",
+    "measured": {
+      "pm25_ugm3": 28,
+      "pm10_ugm3": 33,
+      "temp_c": 25.9,
+      "rh_pct": 59
+    },
+    "indicative": {
+      "tvoc_ugm3": 190
+    },
+    "estimated": {
+      "eco2_ppm": 590,
+      "ech2o_ugm3": 19
+    },
+    "quality": {
+      "ok": true,
+      "flags": []
+    }
+  },
+  "fixture": true,
+  "mode": "simulated"
+}
