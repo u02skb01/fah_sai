@@ -1,0 +1,224 @@
+{
+  "notice": "Real public satellite data for an anonymous field. The village, its people and its agreement are invented.",
+  "village": "village-a",
+  "period": {
+    "start": "2025-01-01",
+    "end": "2025-05-31"
+  },
+  "runMode": "STAND_IN",
+  "model": "pixel comparison, not AI",
+  "startedAt": "2026-12-26T19:03:12.565Z",
+  "seconds": 0.3,
+  "usage": null,
+  "trigger": {
+    "date": "2025-05-31",
+    "type": "SEASON_ENDED",
+    "text": "Season ended with 19 clear images, so the closing check started"
+  },
+  "rules": {
+    "result": "clean",
+    "scar": false,
+    "coverage": true,
+    "fires": 0,
+    "fireBetweenImages": false,
+    "fireDate": null
+  },
+  "aiStatus": "DONE",
+  "problem": null,
+  "imagePair": {
+    "before": "2025-04-18",
+    "after": "2025-04-23"
+  },
+  "imageSummary": "No new burn mark. One dark area looks like cloud shadow",
+  "imageFindings": [
+    {
+      "type": "CLOUD_SHADOW",
+      "image": "before",
+      "box": [
+        0.717,
+        0,
+        0.933,
+        0.283
+      ],
+      "note": "Dark in this image only, looks like cloud shadow",
+      "touchesPlot": false
+    }
+  ],
+  "droppedBoxes": 0,
+  "sources": [
+    {
+      "source": "images",
+      "verdict": "NO_SIGN_OF_BURNING",
+      "reason": "No new burn mark on the plot"
+    },
+    {
+      "source": "fire_points",
+      "verdict": "NO_SIGN_OF_BURNING",
+      "reason": "None all season"
+    },
+    {
+      "source": "plant_health",
+      "verdict": "NO_SIGN_OF_BURNING",
+      "reason": "No unusual drop"
+    },
+    {
+      "source": "air_quality",
+      "verdict": "CONTEXT_ONLY",
+      "reason": "Regional, can't show which field"
+    }
+  ],
+  "explanations": [
+    {
+      "id": "FIRE_ON_PLOT",
+      "name": "Fire on this plot",
+      "cells": {
+        "images": {
+          "value": "AGAINST",
+          "reason": "No new burn mark on the plot"
+        },
+        "fire_points": {
+          "value": "AGAINST",
+          "reason": "None all season"
+        },
+        "plant_health": {
+          "value": "AGAINST",
+          "reason": "No unusual drop"
+        },
+        "air_quality": {
+          "value": "UNCLEAR",
+          "reason": "Regional, can't show which field"
+        }
+      },
+      "conclusion": "Less supported"
+    },
+    {
+      "id": "CLOUD_SHADOW",
+      "name": "Cloud shadow",
+      "cells": {
+        "images": {
+          "value": "FITS",
+          "reason": "Dark in one image only"
+        },
+        "fire_points": {
+          "value": "FITS",
+          "reason": "No fire detected"
+        },
+        "plant_health": {
+          "value": "FITS",
+          "reason": "No unusual drop"
+        },
+        "air_quality": {
+          "value": "UNCLEAR",
+          "reason": "Regional, can't show which field"
+        }
+      },
+      "conclusion": "Likely"
+    }
+  ],
+  "summary": "No new burn mark, no fire points and no unusual drop in plant health.",
+  "assessment": "SUPPORTED",
+  "action": "PROPOSE_ACCEPTANCE",
+  "clean": true,
+  "headline": "No burning detected",
+  "recommendation": "approve payment",
+  "notes": [],
+  "uncertainties": [
+    "Satellites can miss small or short fires",
+    "No report can prove burning never happened"
+  ],
+  "evidenceHash": "0x36c258d040e37de95d9faf9bbf5a53e77e5452422ae711edf9a5a9699eeb0921",
+  "steps": [
+    {
+      "n": 1,
+      "actor": "CODE",
+      "tool": "start",
+      "status": "DONE",
+      "result": "Season ended with 19 clear images, so the closing check started",
+      "ms": 0
+    },
+    {
+      "n": 2,
+      "actor": "CODE",
+      "tool": "check_fire_points",
+      "status": "DONE",
+      "result": "No fire points within 390 m",
+      "ms": 0
+    },
+    {
+      "n": 3,
+      "actor": "CODE",
+      "tool": "check_burn_scar",
+      "status": "DONE",
+      "result": "Burn scar on 1.3% of the plot. The limit is 20%",
+      "ms": 0
+    },
+    {
+      "n": 4,
+      "actor": "STAND_IN",
+      "tool": "compare_images",
+      "status": "DONE",
+      "result": "Opened images from 18 April and 23 April",
+      "ms": 322
+    },
+    {
+      "n": 5,
+      "actor": "STAND_IN",
+      "tool": "record_image_findings",
+      "status": "DONE",
+      "result": "No new burn mark. One dark area looks like cloud shadow",
+      "ms": 17
+    },
+    {
+      "n": 6,
+      "actor": "STAND_IN",
+      "tool": "get_measurements",
+      "topic": "fire_points",
+      "status": "DONE",
+      "result": "Checked the NASA fire points",
+      "ms": 0
+    },
+    {
+      "n": 7,
+      "actor": "STAND_IN",
+      "tool": "get_measurements",
+      "topic": "plant_health",
+      "status": "DONE",
+      "result": "Compared plant health with the land around the plot",
+      "ms": 0
+    },
+    {
+      "n": 8,
+      "actor": "STAND_IN",
+      "tool": "get_measurements",
+      "topic": "air_quality",
+      "status": "DONE",
+      "result": "Checked regional air quality",
+      "ms": 0
+    },
+    {
+      "n": 9,
+      "actor": "STAND_IN",
+      "tool": "weigh_explanations",
+      "status": "DONE",
+      "result": "Weighed 4 sources. Cloud shadow fits best",
+      "ms": 2
+    },
+    {
+      "n": 10,
+      "actor": "STAND_IN",
+      "tool": "finish",
+      "status": "DONE",
+      "result": "Wrote the summary for the operator",
+      "ms": 0
+    },
+    {
+      "n": 11,
+      "actor": "CODE",
+      "tool": "final_assessment",
+      "status": "DONE",
+      "result": "No burning detected. Recommendation: approve payment",
+      "ms": 0
+    }
+  ],
+  "reportHash": "0xd1c3c3914f4412c733e5b4b146ce208bbd877b566e5b6c020f294d7b32b4ed45"
+}
