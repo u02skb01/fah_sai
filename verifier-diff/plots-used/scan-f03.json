@@ -1,0 +1,9 @@
+{
+  "id": "scan-f03",
+  "name": "Scan cell f03 (verifier-diff)",
+  "area": "Chiang Mai province",
+  "lon": 98.326,
+  "lat": 18.35,
+  "seasonStart": "2025-01-01",
+  "seasonEnd": "2025-05-31"
+}

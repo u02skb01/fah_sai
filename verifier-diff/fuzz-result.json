@@ -1,0 +1,40 @@
+{
+  "seed": 1,
+  "trials": 5000,
+  "match": 5000,
+  "mismatch": 0,
+  "his_threw": 0,
+  "results": {
+    "burned": 302,
+    "clean": 258,
+    "unclear": 4440
+  },
+  "covered": {
+    "pair skipped, gap over 35 days": 2107,
+    "scar found": 1559,
+    "5 or 6 images used": 1035,
+    "image excluded for cloud": 1853,
+    "both values of the offset flag": 3211,
+    "fire point rejected (distance or season)": 3165,
+    "pair with gap of exactly 35 days": 870,
+    "tie: largest share in two or more pairs": 416,
+    "fire point in radius": 1691,
+    "scar with fire points, none matched": 221,
+    "band outside tile": 401,
+    "clear share exactly 0.8": 318,
+    "scar, some fire points matched and some not": 72,
+    "scar share exactly 0.2": 240
+  },
+  "wrong_copies_caught_in_trials": {
+    "fireRadiusM": 1456,
+    "matchDays": 18,
+    "maxGapDays": 333,
+    "minImages": 184,
+    "scarShare": 252,
+    "minClearShare": 318,
+    "scarDrop": 206,
+    "scarMaxAfter": 363
+  },
+  "first_mismatches": [],
+  "finished_at": "2026-12-26T14:27:50.745Z"
+}

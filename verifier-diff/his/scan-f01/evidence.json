@@ -1,0 +1,98 @@
+{
+  "notice": "Early prototype. Real satellite data, invented village. This does not describe any real farmer.",
+  "plot": {
+    "id": "scan-f01",
+    "name": "Scan cell f01 (verifier-diff)",
+    "area": "Chiang Mai province",
+    "seasonStart": "2025-01-01",
+    "seasonEnd": "2025-05-31",
+    "plotHash": "0xff3bf006f749825864d4b5f09be99ea2cc50437bb48d0f739811a07d6e250c2d"
+  },
+  "result": "unclear",
+  "firePoints": [
+    {
+      "date": "2025-03-29",
+      "time": "1938",
+      "confidence": "n",
+      "frp": 0.56
+    },
+    {
+      "date": "2025-03-29",
+      "time": "1938",
+      "confidence": "n",
+      "frp": 0.56
+    }
+  ],
+  "burnScar": {
+    "sharePct": 10,
+    "before": "2025-03-04",
+    "after": "2025-03-07",
+    "found": false
+  },
+  "imagesUsed": [
+    "2025-01-01",
+    "2025-01-06",
+    "2025-01-11",
+    "2025-01-13",
+    "2025-01-16",
+    "2025-01-18",
+    "2025-01-21",
+    "2025-01-23",
+    "2025-01-26",
+    "2025-01-31",
+    "2025-02-02",
+    "2025-02-05",
+    "2025-02-07",
+    "2025-02-10",
+    "2025-02-12",
+    "2025-02-15",
+    "2025-02-17",
+    "2025-02-22",
+    "2025-02-27",
+    "2025-03-02",
+    "2025-03-04",
+    "2025-03-07",
+    "2025-03-12",
+    "2025-03-14",
+    "2025-03-17",
+    "2025-03-22",
+    "2025-03-24",
+    "2025-03-27",
+    "2025-03-29",
+    "2025-04-06",
+    "2025-04-08",
+    "2025-04-10",
+    "2025-04-21",
+    "2025-04-23",
+    "2025-04-26",
+    "2025-05-06",
+    "2025-05-08"
+  ],
+  "images": [
+    {
+      "file": "before.png",
+      "date": "2025-03-04",
+      "sha256": "0xc4bfa5699cafcfb057e0e6445ab12ec16bfd8312d44f3c57ee97781fdc871755"
+    },
+    {
+      "file": "after.png",
+      "date": "2025-03-07",
+      "sha256": "0xe2c1e90823843c65a58652bb5b65fc962c271d8c681b3e242f9826bc400d4277"
+    }
+  ],
+  "rules": {
+    "halfWidthM": 200,
+    "fireRadiusM": 390,
+    "scarDrop": 0.27,
+    "scarMaxAfter": 0.1,
+    "scarShare": 0.2,
+    "minClearShare": 0.8,
+    "minImages": 6,
+    "maxGapDays": 35,
+    "matchDays": 20
+  },
+  "sources": [
+    "NASA FIRMS VIIRS S-NPP",
+    "Copernicus Sentinel-2 L2A via Earth Search"
+  ]
+}
