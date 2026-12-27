@@ -1,0 +1,66 @@
+{
+  "fixture": false,
+  "label": "Example plot, public location",
+  "not_a_village": true,
+  "no_agreement": true,
+  "before": "2025-02-22",
+  "after": "2025-02-27",
+  "scar_share": 0.945,
+  "rule_result": "burned",
+  "land_cover_note": "ESA WorldCover 2021 classes the plot as 84% tree cover, 16% grassland. Less than half of it is cropland, so the pictures do not show burning of crop residue on a field.",
+  "picked_as_clear_example": true,
+  "picture_m": 1200,
+  "plot_m": 400,
+  "false_colour_bands": "short-wave infrared, near infrared, red",
+  "false_colour_bands_as_named": "swir22,nir08,red",
+  "unclear_reason": null,
+  "rule_pixels": 378,
+  "compared_pixels": 400,
+  "scar_threshold": 0.2,
+  "plot_name_in_analysis": "Public example, burned (no village; picked as a clear case)",
+  "pictures": {
+    "truecolor_before.png": {
+      "from": "truecolor_2025-02-22.png",
+      "date": "2025-02-22",
+      "date_b": null,
+      "sha256": "0x00543c34a210dd86db3a204ecc2401e472320f1319d3ffef0da19558159ba66f"
+    },
+    "truecolor_after.png": {
+      "from": "truecolor_2025-02-27.png",
+      "date": "2025-02-27",
+      "date_b": null,
+      "sha256": "0x843655cc1b6fae0851d7616a75d37c9545a8dce71c701fa48acef236aa7bbe4a"
+    },
+    "falsecolor_before.png": {
+      "from": "falsecolor_2025-02-22.png",
+      "date": "2025-02-22",
+      "date_b": null,
+      "sha256": "0x5dce386c8357ab0d1bdff6d440091dbb1bb2b5fa35baa98ced39681782e6320e"
+    },
+    "falsecolor_after.png": {
+      "from": "falsecolor_2025-02-27.png",
+      "date": "2025-02-27",
+      "date_b": null,
+      "sha256": "0x35506404c8ca6ad5b74973353d33ca2625ac679e51dd7b52c003e7bf561873d1"
+    },
+    "nbr_before.png": {
+      "from": "nbr_2025-02-22.png",
+      "date": "2025-02-22",
+      "date_b": null,
+      "sha256": "0x57b9d8a90b728e67943e543ac6fa002da8004ae14d51eb0ecad62ea6b84586e2"
+    },
+    "nbr_after.png": {
+      "from": "nbr_2025-02-27.png",
+      "date": "2025-02-27",
+      "date_b": null,
+      "sha256": "0x458c676e95cae01556fd864cfec8d33cf6420cf061ee400fa06cc18fe5890306"
+    },
+    "dnbr.png": {
+      "from": "dnbr_2025-02-22_2025-02-27.png",
+      "date": "2025-02-22",
+      "date_b": "2025-02-27",
+      "sha256": "0x39599f5f01dec24f37bfa6038bf7bc9848cf172fd4db2d30618a280b1d5be62e"
+    }
+  },
+  "source": "evidence lab, out/public-burned/analysis.json"
+}

@@ -1,0 +1,43 @@
+{
+  "fixture": false,
+  "onchain": {
+    "agreement": 2,
+    "kleros_case": 25,
+    "evidence_hash": "0xf3234a9dabf363d85713481eea3f04f13b1b8be3a8c348ad90043bd9d192c5b7",
+    "matches_repo_file": true,
+    "fire_date": "2025-03-12",
+    "image_pair": [
+      "2025-03-04",
+      "2025-03-14"
+    ],
+    "scar_pct": 93.5,
+    "repo_file": "evidence/village-b/evidence.json",
+    "repo_file_sha256": "0xf3234a9dabf363d85713481eea3f04f13b1b8be3a8c348ad90043bd9d192c5b7",
+    "fire_points_in_file": [
+      "2025-03-12"
+    ],
+    "chain_read_at": "2026-12-26T18:52:52Z"
+  },
+  "teammate_mock": {
+    "source": "reference/teammate-dashboard/index.html",
+    "fire_date": "2025-03-21",
+    "image_pair": [
+      "2025-03-14",
+      "2025-03-24"
+    ],
+    "scar_pct": 23.5,
+    "evidence_hash_in_mock": "0x1d46614b1dddac03cca0b7bca3e01d87fa6d36dca7f82d205f51536a04422690",
+    "mock_says": "Real case 25 used a different field",
+    "payments": "simulated",
+    "mock_says_in_full": "Simulated here. Real case 25 used a different field",
+    "mock_statements": [
+      "simulated payments",
+      "Simulated. Nothing is sent to a blockchain.",
+      "The same payment steps ran on Arbitrum Sepolia on 26 December 2026, with evidence from another field."
+    ],
+    "run_mode": "STAND_IN",
+    "evidence_hash_equals_onchain": false,
+    "source_sha256": "0xf368a9fe3261d1cbf3e7421f52f0bbd2e407fd40119523d785c639a8e6033ba7"
+  },
+  "conclusion": "The evidence hash stored on chain for agreement 2 (Kleros case 25) equals the SHA-256 of the repo's Village B evidence file, so the case-25 evidence is the fire point of 2025-03-12, the images of 2025-03-04 and 2025-03-14, and a scar on 93.5% of the plot. The teammate's mock shows a different field for its Village B (fire 2025-03-21, images 2025-03-14 and 2025-03-24, 23.5%) with simulated payments and a different evidence hash, and says so itself, so its figures must never be shown next to case 25."
+}

@@ -1,0 +1,57 @@
+{
+  "ok": true,
+  "mode": "simulated",
+  "fixture": true,
+  "state": "live",
+  "serial": "connected",
+  "port": "tcp://127.0.0.1:54837",
+  "transport": "tcp",
+  "source": {
+    "board": "uno_r4",
+    "fw": "capture-sim 1",
+    "boot": "51a70001",
+    "sim": true,
+    "fixture": true
+  },
+  "last_frame_age_ms": 710,
+  "displays": 1,
+  "devices": 2,
+  "site": {
+    "id": "simulated",
+    "label": "SIMULATED, not a measurement (captured sample)",
+    "indoor": true
+  },
+  "started_at": "2026-12-26T14:24:24.525Z",
+  "uptime_s": 19,
+  "problems": [],
+  "counters": {
+    "lines_in": 14,
+    "non_json_lines": 0,
+    "json_errors": 0,
+    "oversize_lines": 0,
+    "unknown_type": 0,
+    "hello": 2,
+    "bad_hello": 0,
+    "records_valid": 10,
+    "records_rejected": 1,
+    "rejected": {
+      "field_mismatch": 1
+    },
+    "records_ignored_not_source": 0,
+    "device_errors": {
+      "checksum": 1
+    },
+    "d_lines_sent": 19,
+    "devices_attached": 2,
+    "devices_detached": 0,
+    "boots_seen": 0,
+    "source_changes": 1,
+    "frac_gt9": 0,
+    "pauses": 0,
+    "internal_errors": 0,
+    "logged": 10,
+    "log_write_errors": 0,
+    "restored": 0,
+    "restore_skipped": 0
+  }
+}

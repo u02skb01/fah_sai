@@ -1,0 +1,92 @@
+{
+  "mode": "simulated",
+  "site": {
+    "id": "simulated",
+    "label": "SIMULATED, not a measurement (captured sample)",
+    "indoor": true
+  },
+  "bridge_uptime_s": 19,
+  "fixture": true,
+  "minutes": 5,
+  "from": "2026-12-26T14:19:43.958Z",
+  "to": "2026-12-26T14:24:43.958Z",
+  "stats_over": "records with quality.ok true",
+  "voc_stats_over": "records with quality.ok true and neither warmup nor voc_range (tvoc, eco2, ech2o only)",
+  "counts": {
+    "valid": 10,
+    "quality_ok": 10,
+    "quality_not_ok": 0,
+    "rejected": 2,
+    "rejected_by_reason": {
+      "field_mismatch": 1,
+      "checksum": 1
+    }
+  },
+  "flags": {
+    "warmup": 4,
+    "rh_high": 1
+  },
+  "channels": {
+    "pm25_ugm3": {
+      "group": "measured",
+      "n": 10,
+      "min": 10,
+      "mean": 19,
+      "max": 28
+    },
+    "pm10_ugm3": {
+      "group": "measured",
+      "n": 10,
+      "min": 15,
+      "mean": 24,
+      "max": 33
+    },
+    "temp_c": {
+      "group": "measured",
+      "n": 10,
+      "min": 25,
+      "mean": 25.45,
+      "max": 25.9
+    },
+    "rh_pct": {
+      "group": "measured",
+      "n": 10,
+      "min": 50,
+      "mean": 57.9,
+      "max": 90
+    },
+    "tvoc_ugm3": {
+      "group": "indicative",
+      "n": 6,
+      "min": 140,
+      "mean": 165,
+      "max": 190
+    },
+    "eco2_ppm": {
+      "group": "estimated",
+      "n": 6,
+      "min": 540,
+      "mean": 565,
+      "max": 590
+    },
+    "ech2o_ugm3": {
+      "group": "estimated",
+      "n": 6,
+      "min": 14,
+      "mean": 16.5,
+      "max": 19
+    }
+  },
+  "gaps": {
+    "rule": "more than 6 s between two records",
+    "count": 0,
+    "total_s": 0,
+    "longest_s": 0,
+    "list": []
+  },
+  "observed_s": 18.02,
+  "first_record_ts": "2026-12-26T14:24:25.224Z",
+  "last_record_ts": "2026-12-26T14:24:43.242Z",
+  "since_last_s": 0.72,
+  "device_uptime_s": 130
+}

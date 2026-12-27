@@ -1,0 +1,12 @@
+{
+  "_about": "How plots were chosen, kept here because the private plot files cannot be edited (their hashes are on chain). analyse.js turns an entry into the warning picked_as_clear_example.",
+  "village-b": {
+    "picked_as_clear_example": true,
+    "source": "README.md of the repository: \"We picked Village B by searching for a clear example, so it says nothing about accuracy.\""
+  },
+  "village-a": {
+    "picked_as_clear_example": true,
+    "confirmed": false,
+    "source": "verifier/find-plots.js, which only lists the cells with the most fire points and the cells with no fire point within 1.5 km. That Village A came from the second list is assumed, not confirmed by the teammate"
+  }
+}

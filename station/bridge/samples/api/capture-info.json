@@ -1,0 +1,16 @@
+{
+  "note": "Everything in this folder is SIMULATED (fixture: true). These are real responses of the bridge code, captured by tools/capture_samples.js from a server run on the test transport.",
+  "captured_at": "2026-12-26T14:24:49.300Z",
+  "node": "v20.20.1",
+  "server_command": "node src/server.js --tcp <sensor socket> --tcp <display socket> --http-port 0 --data-dir <tmp> --config <tmp config with a SIMULATED site>",
+  "requests": {
+    "latest-no_data.json": "GET /api/telemetry/latest (before any reading)",
+    "latest-live.json": "GET /api/telemetry/latest",
+    "latest-stale.json": "GET /api/telemetry/latest (more than 6 s after the last reading)",
+    "health.json": "GET /api/health",
+    "history.json": "GET /api/telemetry/history?minutes=5&step_s=10",
+    "summary.json": "GET /api/telemetry/summary?minutes=5",
+    "devices.json": "GET /api/devices",
+    "stream.txt": "GET /api/telemetry/stream (first events, raw)"
+  }
+}

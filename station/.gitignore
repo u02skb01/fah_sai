@@ -1,0 +1,11 @@
+# telemetry log written by the bridge
+data/
+# Arduino build output
+.build/
+node_modules/
+# local credentials: never commit
+arduino_secrets.h
+*secrets*.h
+!*secrets*.example.h
+*.secrets
+station-net.json

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="801" viewBox="0 0 1200 801" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>Public example, clean (no village): the rule says clean (no burn scar large enough, no fire detection counted)</title>
+<desc>The rule's tests with the value found, the value needed and whether each was met, the result in words, and every data-quality warning in full.</desc>
+<rect width="1200" height="801" fill="#ffffff"/>
+<text x="40" y="48" font-size="28" fill="#191919" font-weight="700">Public example, clean (no village): the rule says clean (no burn scar large</text>
+<text x="40" y="83" font-size="28" fill="#191919" font-weight="700">enough, no fire detection counted)</text>
+<text x="40" y="113" font-size="18" fill="#4d4d4d">The rule's tests, each with the value found and the value needed. The same thresholds apply to every plot.</text>
+<text x="40" y="165" font-size="16" fill="#4d4d4d" font-weight="700">Test</text>
+<text x="700" y="165" font-size="16" fill="#4d4d4d" font-weight="700">Found</text>
+<text x="880" y="165" font-size="16" fill="#4d4d4d" font-weight="700">Needed</text>
+<text x="1040" y="165" font-size="16" fill="#4d4d4d" font-weight="700">Test met?</text>
+<line x1="40" x2="1160" y1="175" y2="175" stroke="#9a9a9a" stroke-width="1.5"/>
+<g class="trace-row" data-test="enough_images" data-pass="true">
+<text x="40" y="209" font-size="19" fill="#191919">Clear images of the plot in the season</text>
+<text x="700" y="209" font-size="19" fill="#191919" font-weight="700">19</text>
+<text x="880" y="209" font-size="19" fill="#191919">at least 6</text>
+<path d="M1040 204 l5 6 l9 -13" fill="none" stroke="#191919" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1064" y="209" font-size="19" fill="#191919" font-weight="700">yes (pass)</text>
+</g>
+<line x1="40" x2="1160" y1="225" y2="225" stroke="#e4e4e4" stroke-width="1"/>
+<g class="trace-row" data-test="scar_share" data-pass="false">
+<text x="40" y="255" font-size="19" fill="#191919">Largest share of the plot with a burn scar, in one image pair</text>
+<text x="700" y="255" font-size="19" fill="#191919" font-weight="700">0.25%</text>
+<text x="880" y="255" font-size="19" fill="#191919">at least 20.0%</text>
+<path d="M1041 243 l12 12 M1053 243 l-12 12" fill="none" stroke="#191919" stroke-width="3" stroke-linecap="round"/>
+<text x="1064" y="255" font-size="19" fill="#191919">no (fail)</text>
+</g>
+<line x1="40" x2="1160" y1="271" y2="271" stroke="#e4e4e4" stroke-width="1"/>
+<g class="trace-row" data-test="fire_point_match" data-pass="false">
+<text x="40" y="301" font-size="19" fill="#191919">Fire detections that match that scar in time</text>
+<text x="700" y="301" font-size="19" fill="#191919" font-weight="700">0</text>
+<text x="880" y="301" font-size="19" fill="#191919">at least 1</text>
+<path d="M1041 289 l12 12 M1053 289 l-12 12" fill="none" stroke="#191919" stroke-width="3" stroke-linecap="round"/>
+<text x="1064" y="301" font-size="19" fill="#191919">no (fail)</text>
+</g>
+<line x1="40" x2="1160" y1="317" y2="317" stroke="#e4e4e4" stroke-width="1"/>
+<g class="trace-row" data-test="fire_points_in_radius" data-pass="false">
+<text x="40" y="347" font-size="19" fill="#191919">Fire detections counted near the plot</text>
+<text x="700" y="347" font-size="19" fill="#191919" font-weight="700">0</text>
+<text x="880" y="347" font-size="19" fill="#191919">at least 1</text>
+<path d="M1041 335 l12 12 M1053 335 l-12 12" fill="none" stroke="#191919" stroke-width="3" stroke-linecap="round"/>
+<text x="1064" y="347" font-size="19" fill="#191919">no (fail)</text>
+</g>
+<line x1="40" x2="1160" y1="363" y2="363" stroke="#e4e4e4" stroke-width="1"/>
+<rect x="40" y="399" width="1120" height="104" rx="6" fill="#f6f6f6" stroke="#191919" stroke-width="2"/>
+<text x="64" y="441" font-size="28" fill="#191919" font-weight="700" class="result">Result: clean</text>
+<text x="265.2" y="441" font-size="20" fill="#191919">enough clear images, no burn scar large enough, no fire detection counted</text>
+<text x="64" y="479" font-size="16" fill="#4d4d4d">Burned: a scar and a matching fire detection. Clean: enough images, no scar, no fire detection counted. Anything else: unclear.</text>
+<text x="40" y="547" font-size="20" fill="#191919" font-weight="700">Data-quality warnings (2)</text>
+<rect x="42" y="569" width="10" height="10" fill="#191919"/>
+<text x="66" y="581" font-size="17" fill="#191919" class="warning">The longest stretch without a clear image is 23 days, 2025-05-08 to 2025-05-31 (from the last clear image to the end of the season).</text>
+<text x="66" y="605" font-size="17" fill="#191919" class="warning">Longest gap between two clear images: 15 days. From the start of the season to the first clear image: 2 days. From the last clear image</text>
+<text x="66" y="629" font-size="17" fill="#191919" class="warning">to the end of the season: 23 days. 1 stretch is longer than 15 days. A burn in such a stretch could go unseen.</text>
+<rect x="42" y="653" width="10" height="10" fill="#191919"/>
+<text x="66" y="665" font-size="17" fill="#191919" class="warning">The plot is a 400 m square around one point, not a surveyed field boundary. Land that belongs to someone else may lie inside the square.</text>
+<line x1="40" x2="1160" y1="711" y2="711" stroke="#e4e4e4" stroke-width="1"/>
+<text x="40" y="729" font-size="16" fill="#4d4d4d">Sources: NASA FIRMS VIIRS S-NPP 2025 Thailand; NASA FIRMS VIIRS NOAA-20 2025 Thailand; NASA FIRMS MODIS 2025 Thailand; Copernicus</text>
+<text x="40" y="751" font-size="16" fill="#4d4d4d">Sentinel-2 L2A scene list, from Element 84 Earth Search v1; Copernicus Sentinel-2 L2A band files on AWS (sentinel-cogs). Season 2025-01-01 to</text>
+<text x="40" y="773" font-size="16" fill="#4d4d4d">2025-05-31. Invented village, real satellite data.</text>
+
+</svg>

@@ -1,0 +1,11 @@
+{
+  "id": "plot-c",
+  "name": "Plot C (invented)",
+  "area": "Chiang Mai province",
+  "lon": 98.366,
+  "lat": 18.318,
+  "seasonStart": "2025-01-01",
+  "seasonEnd": "2025-05-31",
+  "public": true,
+  "chosenBy": "evidence-lab scan, sample cell f01: first cell in sample order with result 'unclear' and at least 6 used images"
+}

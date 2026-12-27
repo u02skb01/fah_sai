@@ -1,0 +1,57 @@
+{
+  "schema": "fahsai.figures-index/1",
+  "generated_at": "2026-12-26T19:17:01Z",
+  "fixture": false,
+  "source_file": "analysis.json",
+  "source_analysis_sha256": "0x907c88b646a227e7149b78af8d4ed688b059a0d355ca22de2b687cf71e702d5f",
+  "note": "Each figure is a self-contained SVG for a plain <img> tag. Design width 1200 px.",
+  "figures": [
+    {
+      "file": "timeseries.svg",
+      "title": "Public example, burned (no village; picked as a clear case): burn ratio over the season",
+      "what_it_shows": "Burn ratio of every clear image (median with the p10 to p90 range), images left out for cloud as ticks, fire-detection dates, the before/after pair the rule used, and the rule's 'ends at or below' line. No line crosses a gap longer than 15 days.",
+      "source_analysis_sha256": "0x907c88b646a227e7149b78af8d4ed688b059a0d355ca22de2b687cf71e702d5f",
+      "generated_at": "2026-12-26T19:17:01Z",
+      "fixture": false,
+      "bytes": 25248
+    },
+    {
+      "file": "fire-footprint.svg",
+      "title": "Public example, burned (no village; picked as a clear case): fire-detection pixels and the plot, to scale",
+      "what_it_shows": "The plot square with each fire detection's satellite pixel at its real size and offset. A fire detection marks a satellite pixel this size, not a field.",
+      "source_analysis_sha256": "0x907c88b646a227e7149b78af8d4ed688b059a0d355ca22de2b687cf71e702d5f",
+      "generated_at": "2026-12-26T19:17:01Z",
+      "fixture": false,
+      "bytes": 20428
+    },
+    {
+      "file": "change-histogram.svg",
+      "title": "Public example, burned (no village; picked as a clear case): change in burn ratio inside the plot",
+      "what_it_shows": "Number of plot pixels in each range of burn-ratio change between the before and after images, with the rule's threshold and the share that meets the rule.",
+      "source_analysis_sha256": "0x907c88b646a227e7149b78af8d4ed688b059a0d355ca22de2b687cf71e702d5f",
+      "generated_at": "2026-12-26T19:17:01Z",
+      "fixture": false,
+      "bytes": 6527
+    },
+    {
+      "file": "evidence-panel.svg",
+      "title": "Public example, burned (no village; picked as a clear case): before and after pictures",
+      "what_it_shows": "Before and after pictures in true colour, false colour (infrared) and burn ratio, plus the change picture, with their colour scales. The pictures are embedded unchanged.",
+      "pictures_embedded": 7,
+      "not_shown": [],
+      "source_analysis_sha256": "0x907c88b646a227e7149b78af8d4ed688b059a0d355ca22de2b687cf71e702d5f",
+      "generated_at": "2026-12-26T19:17:01Z",
+      "fixture": false,
+      "bytes": 225592
+    },
+    {
+      "file": "rule-trace.svg",
+      "title": "Public example, burned (no village; picked as a clear case): the rule, test by test",
+      "what_it_shows": "Each test of the rule with the value found, the value needed and whether it was met, the result in words, and every data-quality warning in full.",
+      "source_analysis_sha256": "0x907c88b646a227e7149b78af8d4ed688b059a0d355ca22de2b687cf71e702d5f",
+      "generated_at": "2026-12-26T19:17:01Z",
+      "fixture": false,
+      "bytes": 6963
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "mode": "simulated",
+  "devices": [
+    {
+      "path": "tcp://127.0.0.1:54837",
+      "transport": "tcp",
+      "state": "ready",
+      "role": "sensor",
+      "board": "uno_r4",
+      "display": false,
+      "sim": true,
+      "fixture": true,
+      "fw": "capture-sim 1",
+      "sensor": "M702-UART",
+      "boot": "51a70001",
+      "is_source": true,
+      "receives_display_lines": false,
+      "connected_s": 19,
+      "last_line_age_ms": 719,
+      "last_valid_reading_age_ms": 719,
+      "hello_error": null,
+      "last_text": null,
+      "counters": {
+        "lines": 13,
+        "non_json": 0,
+        "json_errors": 0,
+        "hello": 1,
+        "readings_valid": 10,
+        "readings_rejected": 1,
+        "device_errors": 1,
+        "d_lines": 0
+      }
+    },
+    {
+      "path": "tcp://127.0.0.1:54838",
+      "transport": "tcp",
+      "state": "ready",
+      "role": "display",
+      "board": "wio_terminal",
+      "display": true,
+      "sim": true,
+      "fixture": true,
+      "fw": "capture-sim 1",
+      "sensor": "M702-UART",
+      "boot": "51a70002",
+      "is_source": false,
+      "receives_display_lines": true,
+      "connected_s": 19,
+      "last_line_age_ms": 18846,
+      "last_valid_reading_age_ms": null,
+      "hello_error": null,
+      "last_text": null,
+      "counters": {
+        "lines": 1,
+        "non_json": 0,
+        "json_errors": 0,
+        "hello": 1,
+        "readings_valid": 0,
+        "readings_rejected": 0,
+        "device_errors": 0,
+        "d_lines": 19
+      }
+    }
+  ],
+  "ports": [
+    {
+      "path": "tcp://127.0.0.1:54837",
+      "forced": true,
+      "state": "open",
+      "error": null,
+      "retry_in_ms": null
+    },
+    {
+      "path": "tcp://127.0.0.1:54838",
+      "forced": true,
+      "state": "open",
+      "error": null,
+      "retry_in_ms": null
+    }
+  ]
+}

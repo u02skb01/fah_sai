@@ -1,0 +1,87 @@
+{
+  "notice": "Early prototype. Real satellite data, invented village. This does not describe any real farmer.",
+  "plot": {
+    "id": "village-a",
+    "name": "Village A (invented)",
+    "area": "Chiang Mai province",
+    "seasonStart": "2025-01-01",
+    "seasonEnd": "2025-05-31",
+    "plotHash": "0xee25bf0874fe37cd9e19b9dc10559290fabfb2e14ece909e52a82b338118bf12"
+  },
+  "result": "clean",
+  "firePoints": [],
+  "burnScar": {
+    "sharePct": 0.3,
+    "before": "2025-03-12",
+    "after": "2025-03-14",
+    "found": false
+  },
+  "imagesUsed": [
+    "2025-01-01",
+    "2025-01-03",
+    "2025-01-06",
+    "2025-01-11",
+    "2025-01-13",
+    "2025-01-16",
+    "2025-01-18",
+    "2025-01-21",
+    "2025-01-23",
+    "2025-01-26",
+    "2025-01-31",
+    "2025-02-02",
+    "2025-02-05",
+    "2025-02-07",
+    "2025-02-10",
+    "2025-02-12",
+    "2025-02-15",
+    "2025-02-17",
+    "2025-02-22",
+    "2025-02-27",
+    "2025-03-02",
+    "2025-03-04",
+    "2025-03-07",
+    "2025-03-12",
+    "2025-03-14",
+    "2025-03-17",
+    "2025-03-22",
+    "2025-03-24",
+    "2025-03-27",
+    "2025-03-29",
+    "2025-04-01",
+    "2025-04-06",
+    "2025-04-10",
+    "2025-04-21",
+    "2025-04-23",
+    "2025-04-26",
+    "2025-05-03",
+    "2025-05-06",
+    "2025-05-08"
+  ],
+  "images": [
+    {
+      "file": "before.png",
+      "date": "2025-03-12",
+      "sha256": "0xca19dc4df5b9bb7b932e870d055f13c501ef5d3efb6f84d34bf9a3f346021618"
+    },
+    {
+      "file": "after.png",
+      "date": "2025-03-14",
+      "sha256": "0x9e3b802c35c9d7e06579cb16d5d754fb9eb488f21cd63d6dcb48a091eca46fe7"
+    }
+  ],
+  "rules": {
+    "halfWidthM": 200,
+    "fireRadiusM": 390,
+    "scarDrop": 0.27,
+    "scarMaxAfter": 0.1,
+    "scarShare": 0.2,
+    "minClearShare": 0.8,
+    "minImages": 6,
+    "maxGapDays": 35,
+    "matchDays": 20
+  },
+  "sources": [
+    "NASA FIRMS VIIRS S-NPP",
+    "Copernicus Sentinel-2 L2A via Earth Search"
+  ]
+}

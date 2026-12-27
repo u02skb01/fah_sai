@@ -1,0 +1,124 @@
+{
+  "mode": "simulated",
+  "fixture": true,
+  "minutes": 5,
+  "step_s": 10,
+  "from": "2026-12-26T14:19:43.956Z",
+  "to": "2026-12-26T14:24:43.956Z",
+  "count": 3,
+  "records": [
+    {
+      "schema": "fahsai.telemetry/1",
+      "fixture": true,
+      "source": {
+        "kind": "dev_fixture",
+        "board": "uno_r4",
+        "sensor": "M702-UART",
+        "fw": "capture-sim 1",
+        "boot": "51a70001"
+      },
+      "site": {
+        "id": "simulated",
+        "label": "SIMULATED, not a measurement (captured sample)",
+        "indoor": true
+      },
+      "host_ts": "2026-12-26T14:24:29.228Z",
+      "seq": 2,
+      "up_ms": 116000,
+      "raw": "3c020208000c0078000e0013190234003c",
+      "measured": {
+        "pm25_ugm3": 14,
+        "pm10_ugm3": 19,
+        "temp_c": 25.2,
+        "rh_pct": 52
+      },
+      "indicative": {
+        "tvoc_ugm3": 120
+      },
+      "estimated": {
+        "eco2_ppm": 520,
+        "ech2o_ugm3": 12
+      },
+      "quality": {
+        "ok": true,
+        "flags": [
+          "warmup"
+        ]
+      }
+    },
+    {
+      "schema": "fahsai.telemetry/1",
+      "fixture": true,
+      "source": {
+        "kind": "dev_fixture",
+        "board": "uno_r4",
+        "sensor": "M702-UART",
+        "fw": "capture-sim 1",
+        "boot": "51a70001"
+      },
+      "site": {
+        "id": "simulated",
+        "label": "SIMULATED, not a measurement (captured sample)",
+        "indoor": true
+      },
+      "host_ts": "2026-12-26T14:24:39.238Z",
+      "seq": 7,
+      "up_ms": 126000,
+      "raw": "3c02023a001100aa0018001d19073900c3",
+      "measured": {
+        "pm25_ugm3": 24,
+        "pm10_ugm3": 29,
+        "temp_c": 25.7,
+        "rh_pct": 57
+      },
+      "indicative": {
+        "tvoc_ugm3": 170
+      },
+      "estimated": {
+        "eco2_ppm": 570,
+        "ech2o_ugm3": 17
+      },
+      "quality": {
+        "ok": true,
+        "flags": []
+      }
+    },
+    {
+      "schema": "fahsai.telemetry/1",
+      "fixture": true,
+      "source": {
+        "kind": "dev_fixture",
+        "board": "uno_r4",
+        "sensor": "M702-UART",
+        "fw": "capture-sim 1",
+        "boot": "51a70001"
+      },
+      "site": {
+        "id": "simulated",
+        "label": "SIMULATED, not a measurement (captured sample)",
+        "indoor": true
+      },
+      "host_ts": "2026-12-26T14:24:43.242Z",
+      "seq": 9,
+      "up_ms": 130000,
+      "raw": "3c02024e001300be001c002119093b00f9",
+      "measured": {
+        "pm25_ugm3": 28,
+        "pm10_ugm3": 33,
+        "temp_c": 25.9,
+        "rh_pct": 59
+      },
+      "indicative": {
+        "tvoc_ugm3": 190
+      },
+      "estimated": {
+        "eco2_ppm": 590,
+        "ech2o_ugm3": 19
+      },
+      "quality": {
+        "ok": true,
+        "flags": []
+      }
+    }
+  ]
+}

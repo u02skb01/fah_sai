@@ -1,0 +1,20 @@
+retry: 2000
+
+event: status
+data: {"ok":true,"mode":"simulated","fixture":true,"state":"no_data","serial":"connected","port":"tcp://127.0.0.1:54837","transport":"tcp","source":{"board":"uno_r4","fw":"capture-sim 1","boot":"51a70001","sim":true,"fixture":true},"last_frame_age_ms":null,"displays":1,"devices":2,"site":{"id":"simulated","label":"SIMULATED, not a measurement (captured sample)","indoor":true},"started_at":"2026-12-26T14:24:24.525Z","uptime_s":1,"problems":[],"counters":{"lines_in":2,"non_json_lines":0,"json_errors":0,"oversize_lines":0,"unknown_type":0,"hello":2,"bad_hello":0,"records_valid":0,"records_rejected":0,"rejected":{},"records_ignored_not_source":0,"device_errors":{},"d_lines_sent":0,"devices_attached":2,"devices_detached":0,"boots_seen":0,"source_changes":1,"frac_gt9":0,"pauses":0,"internal_errors":0,"logged":0,"log_write_errors":0,"restored":0,"restore_skipped":0}}
+
+event: reading
+data: {"schema":"fahsai.telemetry/1","fixture":true,"source":{"kind":"dev_fixture","board":"uno_r4","sensor":"M702-UART","fw":"capture-sim 1","boot":"51a70001"},"site":{"id":"simulated","label":"SIMULATED, not a measurement (captured sample)","indoor":true},"host_ts":"2026-12-26T14:24:25.224Z","seq":0,"up_ms":112000,"raw":"3c0201f4000a0064000a000f1900320005","measured":{"pm25_ugm3":10,"pm10_ugm3":15,"temp_c":25,"rh_pct":50},"indicative":{"tvoc_ugm3":100},"estimated":{"eco2_ppm":500,"ech2o_ugm3":10},"quality":{"ok":true,"flags":["warmup"]}}
+
+event: status
+data: {"ok":true,"mode":"simulated","fixture":true,"state":"live","serial":"connected","port":"tcp://127.0.0.1:54837","transport":"tcp","source":{"board":"uno_r4","fw":"capture-sim 1","boot":"51a70001","sim":true,"fixture":true},"last_frame_age_ms":8,"displays":1,"devices":2,"site":{"id":"simulated","label":"SIMULATED, not a measurement (captured sample)","indoor":true},"started_at":"2026-12-26T14:24:24.525Z","uptime_s":1,"problems":[],"counters":{"lines_in":3,"non_json_lines":0,"json_errors":0,"oversize_lines":0,"unknown_type":0,"hello":2,"bad_hello":0,"records_valid":1,"records_rejected":0,"rejected":{},"records_ignored_not_source":0,"device_errors":{},"d_lines_sent":0,"devices_attached":2,"devices_detached":0,"boots_seen":0,"source_changes":1,"frac_gt9":0,"pauses":0,"internal_errors":0,"logged":1,"log_write_errors":0,"restored":0,"restore_skipped":0}}
+
+event: reading
+data: {"schema":"fahsai.telemetry/1","fixture":true,"source":{"kind":"dev_fixture","board":"uno_r4","sensor":"M702-UART","fw":"capture-sim 1","boot":"51a70001"},"site":{"id":"simulated","label":"SIMULATED, not a measurement (captured sample)","indoor":true},"host_ts":"2026-12-26T14:24:27.227Z","seq":1,"up_ms":114000,"raw":"3c0201fe000b006e000c00111901330020","measured":{"pm25_ugm3":12,"pm10_ugm3":17,"temp_c":25.1,"rh_pct":51},"indicative":{"tvoc_ugm3":110},"estimated":{"eco2_ppm":510,"ech2o_ugm3":11},"quality":{"ok":true,"flags":["warmup"]}}
+
+event: problem
+data: {"host_ts":"2026-12-26T14:24:27.230Z","device":"tcp://127.0.0.1:54837","board":"uno_r4","fixture":true,"kind":"rejected","reason":"field_mismatch","detail":"pm25: line 7, raw 12"}
+
+event: reading
+data: {"schema":"fahsai.telemetry/1","fixture":true,"source":{"kind":"dev_fixture","board":"uno_r4","sensor":"M702-UART","fw":"capture-sim 1","boot":"51a70001"},"site":{"id":"simulated","label":"SIMULATED, not a measurement (captured sample)","indoor":true},"host_ts":"2026-12-26T14:24:29.228Z","seq":2,"up_ms":116000,"raw":"3c020208000c0078000e0013190234003c","measured":{"pm25_ugm3":14,"pm10_ugm3":19,"temp_c":25.2,"rh_pct":52},"indicative":{"tvoc_ugm3":120},"estimated":{"eco2_ppm":520,"ech2o_ugm3":12},"quality":{"ok":true,"flags":["warmup"]}}
+

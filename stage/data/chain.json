@@ -1,0 +1,1486 @@
+{
+  "schema": "fahsai.stage-chain/1",
+  "fixture": false,
+  "fetched_at": "2026-12-26T18:52:52Z",
+  "chain_id": 421614,
+  "network": "Arbitrum Sepolia (test network)",
+  "explorer": "https://sepolia.arbiscan.io",
+  "contracts": {
+    "escrow": "0x3026982b5c236d6894A14659d6FDda6BA727297c",
+    "certificate": "0xEF1a192900F1434D68028DCb567B72D3a9D3fBBF",
+    "market": "0xbAB95Ae51B1Bd485ef75b1eF0FD12c1d98C99492",
+    "usdc": "0x75faf114eafb1BDbe2F0316DF893fd58CE46AA4d"
+  },
+  "roles": {
+    "0x3b129Ea9264C27356610eA1DeA94aE6DFE1f1442": "verifier",
+    "0xfBc5593fD787c2fF27d2230F8fCE9387b7B4C446": "funder",
+    "0xe9eE6E22B5d928f1473C2AB51b102E74f4AAaA8D": "village",
+    "0x4b59e8c7fE7F35928d264d29360a5AF852682683": "juror (team test wallet)"
+  },
+  "checks": {
+    "all_transactions_succeeded": true,
+    "transaction_count": 23,
+    "evidence_hash_matches": {
+      "village-a": true,
+      "village-b": true
+    },
+    "chain_id_is_421614": true,
+    "repo_ids_match_chain": true,
+    "upfront_equals_bps_share": {
+      "village-a": true,
+      "village-b": true
+    },
+    "amounts_add_up": {
+      "village-a": true,
+      "village-b": true
+    },
+    "roles_match_contract": true,
+    "logs_not_decoded": 1
+  },
+  "agreements": {
+    "village-a": {
+      "id": 1,
+      "status": "Paid",
+      "amount_usdc": 10,
+      "upfront_usdc": 3,
+      "remainder_usdc": 7,
+      "remainder_went_to": "village",
+      "report": "clean",
+      "certificate_id": 1,
+      "certificate_owner_role": "funder",
+      "certificate_retired": false,
+      "evidence_hash_onchain": "0x42525f143da150d3981db5901776595974a77c3b0a1823449f965cdc6c028eb3",
+      "evidence_file_sha256": "0x42525f143da150d3981db5901776595974a77c3b0a1823449f965cdc6c028eb3",
+      "evidence_uri_onchain": "https://raw.githubusercontent.com/u02skb01/fah_sai/main/evidence/village-a/evidence.json",
+      "plan": "Biochar",
+      "season": {
+        "start_utc": "2025-01-01T00:00:00Z",
+        "end_utc": "2025-05-31T00:00:00Z"
+      },
+      "steps": [
+        {
+          "key": "fund",
+          "label": "Funder locks 10 test USDC",
+          "tx": "0xcb139fc885e8426878e415b6352e2ca1154dbc6633fdd69e95ef8e6c6c03946a",
+          "link": "https://sepolia.arbiscan.io/tx/0xcb139fc885e8426878e415b6352e2ca1154dbc6633fdd69e95ef8e6c6c03946a",
+          "block": 341205079,
+          "time_utc": "2026-12-26T11:53:49Z",
+          "time_ict": "26 Dec 2026, 18:53:49",
+          "from_role": "funder",
+          "usdc": [
+            {
+              "amount": 10,
+              "from": "funder",
+              "to": "escrow"
+            }
+          ]
+        },
+        {
+          "key": "sign",
+          "label": "Village signs and receives 3 test USDC up front",
+          "tx": "0xfc3f477dd67eaa6c60f8ab9e3811073edebffcfd6a9dd9e1b2cef045e95be707",
+          "link": "https://sepolia.arbiscan.io/tx/0xfc3f477dd67eaa6c60f8ab9e3811073edebffcfd6a9dd9e1b2cef045e95be707",
+          "block": 341205102,
+          "time_utc": "2026-12-26T11:53:55Z",
+          "time_ict": "26 Dec 2026, 18:53:55",
+          "from_role": "village",
+          "usdc": [
+            {
+              "amount": 3,
+              "from": "escrow",
+              "to": "village"
+            }
+          ]
+        },
+        {
+          "key": "report",
+          "label": "Verifier reports clean",
+          "tx": "0xc7137e913432159f33a2db046cc0c01138561a9beac19ce01c13ebbaba2a7e3a",
+          "link": "https://sepolia.arbiscan.io/tx/0xc7137e913432159f33a2db046cc0c01138561a9beac19ce01c13ebbaba2a7e3a",
+          "block": 341205121,
+          "time_utc": "2026-12-26T11:54:02Z",
+          "time_ict": "26 Dec 2026, 18:54:02",
+          "from_role": "verifier",
+          "usdc": []
+        },
+        {
+          "key": "settle",
+          "label": "7 test USDC released to the village; certificate 1 issued",
+          "tx": "0xfe4e3945f6d9e24999025e32fa4d6dede86687cf2a03b7311fd5a0a72985593c",
+          "link": "https://sepolia.arbiscan.io/tx/0xfe4e3945f6d9e24999025e32fa4d6dede86687cf2a03b7311fd5a0a72985593c",
+          "block": 341206202,
+          "time_utc": "2026-12-26T11:59:10Z",
+          "time_ict": "26 Dec 2026, 18:59:10",
+          "from_role": "verifier",
+          "usdc": [
+            {
+              "amount": 7,
+              "from": "escrow",
+              "to": "village"
+            }
+          ]
+        }
+      ]
+    },
+    "village-b": {
+      "id": 2,
+      "status": "Refunded",
+      "amount_usdc": 10,
+      "upfront_usdc": 3,
+      "remainder_usdc": 7,
+      "remainder_went_to": "funder",
+      "report": "burned",
+      "certificate_id": null,
+      "evidence_hash_onchain": "0xf3234a9dabf363d85713481eea3f04f13b1b8be3a8c348ad90043bd9d192c5b7",
+      "evidence_file_sha256": "0xf3234a9dabf363d85713481eea3f04f13b1b8be3a8c348ad90043bd9d192c5b7",
+      "evidence_uri_onchain": "https://raw.githubusercontent.com/u02skb01/fah_sai/main/evidence/village-b/evidence.json",
+      "plan": "Biochar",
+      "season": {
+        "start_utc": "2025-01-01T00:00:00Z",
+        "end_utc": "2025-05-31T00:00:00Z"
+      },
+      "steps": [
+        {
+          "key": "fund",
+          "label": "Funder locks 10 test USDC",
+          "tx": "0x5fc5eccf5c708abd36f9a84ca080411caf81f2132fa44aaa34df8cff539bc561",
+          "link": "https://sepolia.arbiscan.io/tx/0x5fc5eccf5c708abd36f9a84ca080411caf81f2132fa44aaa34df8cff539bc561",
+          "block": 341206270,
+          "time_utc": "2026-12-26T11:59:32Z",
+          "time_ict": "26 Dec 2026, 18:59:32",
+          "from_role": "funder",
+          "usdc": [
+            {
+              "amount": 10,
+              "from": "funder",
+              "to": "escrow"
+            }
+          ]
+        },
+        {
+          "key": "sign",
+          "label": "Village signs and receives 3 test USDC up front",
+          "tx": "0xf423ae7491249f434bd4f2ccd1407a62fbe4ea01ab99b46cf9a27e74f1a377e4",
+          "link": "https://sepolia.arbiscan.io/tx/0xf423ae7491249f434bd4f2ccd1407a62fbe4ea01ab99b46cf9a27e74f1a377e4",
+          "block": 341206293,
+          "time_utc": "2026-12-26T11:59:39Z",
+          "time_ict": "26 Dec 2026, 18:59:39",
+          "from_role": "village",
+          "usdc": [
+            {
+              "amount": 3,
+              "from": "escrow",
+              "to": "village"
+            }
+          ]
+        },
+        {
+          "key": "report",
+          "label": "Verifier reports burned",
+          "tx": "0xc2286c8cab6b63db7ce840322a2e040271e6bcbdc336e9c5cbde79fdd448f893",
+          "link": "https://sepolia.arbiscan.io/tx/0xc2286c8cab6b63db7ce840322a2e040271e6bcbdc336e9c5cbde79fdd448f893",
+          "block": 341206319,
+          "time_utc": "2026-12-26T11:59:46Z",
+          "time_ict": "26 Dec 2026, 18:59:46",
+          "from_role": "verifier",
+          "usdc": []
+        },
+        {
+          "key": "challenge",
+          "label": "Village challenges the report; Kleros case 25 opens",
+          "tx": "0x107408b71a552479b01a1c10cb14bc914867440d7d4c365dca3b128ec6953a37",
+          "link": "https://sepolia.arbiscan.io/tx/0x107408b71a552479b01a1c10cb14bc914867440d7d4c365dca3b128ec6953a37",
+          "block": 341206345,
+          "time_utc": "2026-12-26T11:59:53Z",
+          "time_ict": "26 Dec 2026, 18:59:53",
+          "from_role": "village",
+          "usdc": []
+        },
+        {
+          "key": "settle",
+          "label": "Kleros ruling carried out: 7 test USDC back to the funder",
+          "tx": "0x5080cf373e97cc3eed2deaa02c450fc52a3876c77515fb242b57d33cb84582d3",
+          "link": "https://sepolia.arbiscan.io/tx/0x5080cf373e97cc3eed2deaa02c450fc52a3876c77515fb242b57d33cb84582d3",
+          "block": 341209141,
+          "time_utc": "2026-12-26T12:12:30Z",
+          "time_ict": "26 Dec 2026, 19:12:30",
+          "from_role": "juror (team test wallet)",
+          "usdc": [
+            {
+              "amount": 7,
+              "from": "escrow",
+              "to": "funder"
+            }
+          ]
+        }
+      ],
+      "dispute": {
+        "kleros_case": 25,
+        "court_id": 1,
+        "court_note": "Kleros development court on a test network",
+        "url": "https://dev--kleros-v2-testnet.netlify.app/#/cases/25",
+        "opened": {
+          "tx": "0x107408b71a552479b01a1c10cb14bc914867440d7d4c365dca3b128ec6953a37",
+          "time_ict": "26 Dec 2026, 18:59:53",
+          "link": "https://sepolia.arbiscan.io/tx/0x107408b71a552479b01a1c10cb14bc914867440d7d4c365dca3b128ec6953a37",
+          "block": 341206345,
+          "time_utc": "2026-12-26T11:59:53Z"
+        },
+        "jurors": [
+          {
+            "seat": 1,
+            "address": "0x4b59e8c7fE7F35928d264d29360a5AF852682683",
+            "role": "juror (team test wallet)",
+            "choice": 2,
+            "choice_label": "Burned",
+            "voted": true
+          },
+          {
+            "seat": 2,
+            "address": "0x4b59e8c7fE7F35928d264d29360a5AF852682683",
+            "role": "juror (team test wallet)",
+            "choice": 2,
+            "choice_label": "Burned",
+            "voted": true
+          },
+          {
+            "seat": 3,
+            "address": "0x4b59e8c7fE7F35928d264d29360a5AF852682683",
+            "role": "juror (team test wallet)",
+            "choice": 2,
+            "choice_label": "Burned",
+            "voted": true
+          }
+        ],
+        "votes_for_burned": 3,
+        "votes_total": 3,
+        "all_seats_one_wallet": true,
+        "ruling": 2,
+        "ruling_label": "Burned",
+        "executed": {
+          "tx": "0x5080cf373e97cc3eed2deaa02c450fc52a3876c77515fb242b57d33cb84582d3",
+          "link": "https://sepolia.arbiscan.io/tx/0x5080cf373e97cc3eed2deaa02c450fc52a3876c77515fb242b57d33cb84582d3",
+          "block": 341209141,
+          "time_utc": "2026-12-26T12:12:30Z",
+          "time_ict": "26 Dec 2026, 19:12:30",
+          "usdc": [
+            {
+              "amount": 7,
+              "from": "escrow",
+              "to": "funder"
+            }
+          ]
+        },
+        "minutes_from_challenge_to_ruling": 12.6,
+        "evidence_submissions": [
+          {
+            "label": "Evidence file link",
+            "time_ict": "26 Dec 2026, 19:00:00",
+            "after_ruling": false,
+            "time_utc": "2026-12-26T12:00:00Z",
+            "tx": "0x15c64e8511ed655179dedd0cab9292c4c2761dd636f3b113f69de0661fc548b0",
+            "link": "https://sepolia.arbiscan.io/tx/0x15c64e8511ed655179dedd0cab9292c4c2761dd636f3b113f69de0661fc548b0",
+            "block": 341206364,
+            "from_role": "verifier",
+            "for_kleros_case": 25,
+            "repo_label": "village-b: evidence sent to Kleros",
+            "minutes_after_ruling": -12.5,
+            "seconds_after_ruling": -750,
+            "sent": {
+              "name": "Satellite evidence",
+              "description": "Fire points and before and after images",
+              "fileURI": "https://raw.githubusercontent.com/u02skb01/fah_sai/main/evidence/village-b/evidence.json",
+              "fileTypeExtension": null
+            }
+          },
+          {
+            "label": "AI note",
+            "time_ict": "26 Dec 2026, 19:17:07",
+            "after_ruling": true,
+            "time_utc": "2026-12-26T12:17:07Z",
+            "tx": "0xb64721939c12729b864746d1f9e5a60832cbe369e6ba343ee0ef61b8bdf073b0",
+            "link": "https://sepolia.arbiscan.io/tx/0xb64721939c12729b864746d1f9e5a60832cbe369e6ba343ee0ef61b8bdf073b0",
+            "block": 341210203,
+            "from_role": "verifier",
+            "for_kleros_case": 25,
+            "repo_label": "village-b: AI note sent to Kleros",
+            "minutes_after_ruling": 4.6,
+            "seconds_after_ruling": 277,
+            "sent": {
+              "name": "AI explanation (not proof)",
+              "description": "**AI-generated explanation (gemma3:4b, run locally). Not proof and not a decision.**\n\nSeason checked: 2025-01-01 to 2025-05-31. Satellite fire points within 390 m of the plot centre: 2025-03-12. The largest burn scar between two images (2025-03-04 and 2025-03-14): 93.5% of the plot. This is at or above the 20% threshold. The fire point of 2025-03-12 falls between those two images. Usable cloud-free images: 20. At least 6 are needed. Result from the fixed rules: burned.\n\nFacts given to the model:\n\n- Season checked: 2025-01-01 to 2025-05-31.\n- Satellite fire points within 390 m of the plot centre: 2025-03-12.\n- Largest burn scar between two images (2025-03-04 and 2025-03-14): 93.5% of the plot. This is at or above the 20% threshold.\n- The fire point of 2025-03-12 falls between those two images.\n- Usable cloud-free images: 20. At least 6 are needed.\n- Result from the fixed rules: burned.\n",
+              "fileURI": null,
+              "fileTypeExtension": null
+            }
+          },
+          {
+            "label": "Before and after pictures",
+            "time_ict": "26 Dec 2026, 19:22:07",
+            "after_ruling": true,
+            "time_utc": "2026-12-26T12:22:07Z",
+            "tx": "0x6fd2e346a92f953ab88ecb803b21afbcc944f84c212375336a49d46e2803aff1",
+            "link": "https://sepolia.arbiscan.io/tx/0x6fd2e346a92f953ab88ecb803b21afbcc944f84c212375336a49d46e2803aff1",
+            "block": 341211375,
+            "from_role": "verifier",
+            "for_kleros_case": 25,
+            "repo_label": "village-b: images sent to Kleros",
+            "minutes_after_ruling": 9.6,
+            "seconds_after_ruling": 577,
+            "sent": {
+              "name": "Satellite images, before and after",
+              "description": "The yellow square is the registered plot.\n\n**Before, 2025-03-04**\n\n![Before, 2025-03-04](https://raw.githubusercontent.com/u02skb01/fah_sai/main/evidence/village-b/before.png)\n\n[Open the before, 2025-03-04 image](https://raw.githubusercontent.com/u02skb01/fah_sai/main/evidence/village-b/before.png)\n\n**After, 2025-03-14**\n\n![After, 2025-03-14](https://raw.githubusercontent.com/u02skb01/fah_sai/main/evidence/village-b/after.png)\n\n[Open the after, 2025-03-14 image](https://raw.githubusercontent.com/u02skb01/fah_sai/main/evidence/village-b/after.png)",
+              "fileURI": null,
+              "fileTypeExtension": null
+            }
+          }
+        ],
+        "seconds_from_challenge_to_ruling": 757,
+        "seats": 3,
+        "rounds": 1,
+        "ruling_tied": false,
+        "ruling_overridden": false,
+        "kleros_state": {
+          "period": "execution",
+          "ruled": true,
+          "executed": true,
+          "arbitrated": "escrow"
+        },
+        "court_hidden_votes": true,
+        "fees_for_jurors_wei": "300000000000",
+        "arbitrator_as_named_in_repo": "Kleros V2 devnet on Arbitrum Sepolia",
+        "vote_justification": "The images show a burn scar between two dates with a fire point in between.",
+        "ai_note_check": {
+          "repo_file": "evidence/village-b/ai-note.md",
+          "repo_file_sha256": "0x8721bd8d90f4e4ce4880b1af7a62ffa11058c22b1166f1f6a6b7d8f8d8c1c470",
+          "repo_file_equals_text_sent_to_case": false,
+          "note": "The repo's AI note file is a different text from the one sent to the case. The text sent is in evidence_submissions."
+        },
+        "timeline": [
+          {
+            "repo_label": "village-b: village challenges, Kleros case opened",
+            "tx": "0x107408b71a552479b01a1c10cb14bc914867440d7d4c365dca3b128ec6953a37",
+            "time_ict": "26 Dec 2026, 18:59:53",
+            "time_utc": "2026-12-26T11:59:53Z",
+            "from_role": "village",
+            "to": "escrow"
+          },
+          {
+            "repo_label": "village-b: evidence sent to Kleros",
+            "tx": "0x15c64e8511ed655179dedd0cab9292c4c2761dd636f3b113f69de0661fc548b0",
+            "time_ict": "26 Dec 2026, 19:00:00",
+            "time_utc": "2026-12-26T12:00:00Z",
+            "from_role": "verifier",
+            "to": "Kleros EvidenceModule"
+          },
+          {
+            "repo_label": "kleros: draw jurors",
+            "tx": "0x07dbfb64a8bede2585672b2582115cb72d02f8f39bcdfe123dc223c83ccc0fbc",
+            "time_ict": "26 Dec 2026, 19:00:41",
+            "time_utc": "2026-12-26T12:00:41Z",
+            "from_role": "juror (team test wallet)",
+            "to": "Kleros KlerosCore"
+          },
+          {
+            "repo_label": "kleros: evidence period finished",
+            "tx": "0xb3aed1e3231960330783ca198300d0caad552ae7889dcace1eb5f5ab3972eb6d",
+            "time_ict": "26 Dec 2026, 19:01:59",
+            "time_utc": "2026-12-26T12:01:59Z",
+            "from_role": "juror (team test wallet)",
+            "to": "Kleros KlerosCore"
+          },
+          {
+            "repo_label": "juror: secret vote committed",
+            "tx": "0xb22d494e706a05bdfc54382afc65f2b0dd2f75d0b49301d9c47c74ed6cdf80ed",
+            "time_ict": "26 Dec 2026, 19:02:06",
+            "time_utc": "2026-12-26T12:02:06Z",
+            "from_role": "juror (team test wallet)",
+            "to": "Kleros DisputeKitClassic"
+          },
+          {
+            "repo_label": "kleros: commit period finished",
+            "tx": "0x993bf321a8427d6d6ffc5029bb01dfbb1e786c56e6d2c87d4f25a5f885b63183",
+            "time_ict": "26 Dec 2026, 19:02:13",
+            "time_utc": "2026-12-26T12:02:13Z",
+            "from_role": "juror (team test wallet)",
+            "to": "Kleros KlerosCore"
+          },
+          {
+            "repo_label": "juror: vote revealed",
+            "tx": "0x7cc23b3e4199de77d925696c1d06f62f4071d23f48e06099b42d3ad22cdd0cb1",
+            "time_ict": "26 Dec 2026, 19:02:20",
+            "time_utc": "2026-12-26T12:02:20Z",
+            "from_role": "juror (team test wallet)",
+            "to": "Kleros DisputeKitClassic"
+          },
+          {
+            "repo_label": "kleros: vote period finished",
+            "tx": "0x3ab1c353201a8d3b2ef0987f51be0f1b770978b32797620c80a268e5b84d4943",
+            "time_ict": "26 Dec 2026, 19:02:22",
+            "time_utc": "2026-12-26T12:02:22Z",
+            "from_role": "juror (team test wallet)",
+            "to": "Kleros KlerosCore"
+          },
+          {
+            "repo_label": "kleros: appeal period finished",
+            "tx": "0x0481086ae55f911baefcdd47fdab67110325eea5f58436e353630d6fe6c463b2",
+            "time_ict": "26 Dec 2026, 19:12:28",
+            "time_utc": "2026-12-26T12:12:28Z",
+            "from_role": "juror (team test wallet)",
+            "to": "Kleros KlerosCore"
+          },
+          {
+            "repo_label": "kleros: ruling carried out by the escrow",
+            "tx": "0x5080cf373e97cc3eed2deaa02c450fc52a3876c77515fb242b57d33cb84582d3",
+            "time_ict": "26 Dec 2026, 19:12:30",
+            "time_utc": "2026-12-26T12:12:30Z",
+            "from_role": "juror (team test wallet)",
+            "to": "Kleros KlerosCore"
+          },
+          {
+            "repo_label": "village-b: AI note sent to Kleros",
+            "tx": "0xb64721939c12729b864746d1f9e5a60832cbe369e6ba343ee0ef61b8bdf073b0",
+            "time_ict": "26 Dec 2026, 19:17:07",
+            "time_utc": "2026-12-26T12:17:07Z",
+            "from_role": "verifier",
+            "to": "Kleros EvidenceModule"
+          },
+          {
+            "repo_label": "village-b: images sent to Kleros",
+            "tx": "0x6fd2e346a92f953ab88ecb803b21afbcc944f84c212375336a49d46e2803aff1",
+            "time_ict": "26 Dec 2026, 19:22:07",
+            "time_utc": "2026-12-26T12:22:07Z",
+            "from_role": "verifier",
+            "to": "Kleros EvidenceModule"
+          }
+        ]
+      }
+    }
+  },
+  "not_in_repo": [
+    {
+      "what": "Agreement 3 on the same escrow, funded and signed, season 2027, active",
+      "txs": [
+        "0x047ad39a407602b6be41cea101ca4c2cf189109b2d4f478a237e05cc932e1353",
+        "0x7d470795fd42e2a64cf45d3a31a2fd5f2ffedfb4012f18bda9976e3290422358"
+      ],
+      "agreement_id": 3,
+      "status": "Active",
+      "amount_usdc": 10,
+      "remaining_usdc": 7,
+      "funder_role": "funder",
+      "village_role": "village",
+      "season": {
+        "start_utc": "2027-01-01T00:00:00Z",
+        "end_utc": "2027-05-31T00:00:00Z"
+      },
+      "evidence_hash": null,
+      "same_plot_hash_as_agreements": [
+        1
+      ],
+      "details": [
+        {
+          "tx": "0x047ad39a407602b6be41cea101ca4c2cf189109b2d4f478a237e05cc932e1353",
+          "link": "https://sepolia.arbiscan.io/tx/0x047ad39a407602b6be41cea101ca4c2cf189109b2d4f478a237e05cc932e1353",
+          "block": 341218467,
+          "time_utc": "2026-12-26T12:52:27Z",
+          "time_ict": "26 Dec 2026, 19:52:27",
+          "ok": true,
+          "from_role": "funder",
+          "events": [
+            {
+              "contract": "escrow",
+              "name": "Funded",
+              "args": {
+                "id": "3",
+                "funder": "funder",
+                "village": "village",
+                "amount": "10000000",
+                "plotURI": "https://raw.githubusercontent.com/u02skb01/fah_sai/main/evidence/village-a/evidence.json"
+              }
+            }
+          ],
+          "usdc": [
+            {
+              "amount": 10,
+              "from": "funder",
+              "to": "escrow",
+              "raw": "10000000"
+            }
+          ]
+        },
+        {
+          "tx": "0x7d470795fd42e2a64cf45d3a31a2fd5f2ffedfb4012f18bda9976e3290422358",
+          "link": "https://sepolia.arbiscan.io/tx/0x7d470795fd42e2a64cf45d3a31a2fd5f2ffedfb4012f18bda9976e3290422358",
+          "block": 341218491,
+          "time_utc": "2026-12-26T12:52:33Z",
+          "time_ict": "26 Dec 2026, 19:52:33",
+          "ok": true,
+          "from_role": "village",
+          "events": [
+            {
+              "contract": "escrow",
+              "name": "Signed",
+              "args": {
+                "id": "3",
+                "upfront": "3000000",
+                "plan": "4",
+                "guideHash": "0xf5bfab67f7ab1558c0776f6f26b97d87f0084f1fc0d476882396ef84d39521f7"
+              }
+            }
+          ],
+          "usdc": [
+            {
+              "amount": 3,
+              "from": "escrow",
+              "to": "village",
+              "raw": "3000000"
+            }
+          ]
+        }
+      ],
+      "note": "Found by reading the escrow's logs from its deployment block. A USDC approval made before funding leaves no log on the escrow and is not listed."
+    }
+  ],
+  "market": {
+    "certificate_1_listed": false,
+    "note": "Sale and retirement were never run on the public test network",
+    "event_counts": {
+      "listed": 0,
+      "sold": 0,
+      "unlisted": 0,
+      "retired": 0,
+      "issued": 1
+    },
+    "checked_from_block": 341204977,
+    "checked_to_block": 341300446
+  },
+  "reads": {
+    "at_block": 341300446,
+    "upfront_bps": 3000,
+    "next_id": 4,
+    "agreements_on_escrow": 3,
+    "ruling_burned": 2,
+    "ruling_not_burned": 1,
+    "challenge_window_s": 300,
+    "verifier_role": "verifier",
+    "arbitrator": "Kleros KlerosCore",
+    "agreements": {
+      "1": {
+        "id": 1,
+        "status": "Paid",
+        "status_code": 5,
+        "funder": "0xfBc5593fD787c2fF27d2230F8fCE9387b7B4C446",
+        "funder_role": "funder",
+        "village": "0xe9eE6E22B5d928f1473C2AB51b102E74f4AAaA8D",
+        "village_role": "village",
+        "amount_usdc": 10,
+        "remaining_usdc": 0,
+        "plot_hash": "0xee25bf0874fe37cd9e19b9dc10559290fabfb2e14ece909e52a82b338118bf12",
+        "season_start_utc": "2025-01-01T00:00:00Z",
+        "season_end_utc": "2025-05-31T00:00:00Z",
+        "signed_at_utc": "2026-12-26T11:53:55Z",
+        "signed_at_ict": "26 Dec 2026, 18:53:55",
+        "challenge_deadline_utc": "2026-12-26T11:59:02Z",
+        "plan": "Biochar",
+        "reported_clean": true,
+        "evidence_hash": "0x42525f143da150d3981db5901776595974a77c3b0a1823449f965cdc6c028eb3",
+        "evidence_uri": "https://raw.githubusercontent.com/u02skb01/fah_sai/main/evidence/village-a/evidence.json",
+        "dispute_id": "0",
+        "certificate_id": "1"
+      },
+      "2": {
+        "id": 2,
+        "status": "Refunded",
+        "status_code": 6,
+        "funder": "0xfBc5593fD787c2fF27d2230F8fCE9387b7B4C446",
+        "funder_role": "funder",
+        "village": "0xe9eE6E22B5d928f1473C2AB51b102E74f4AAaA8D",
+        "village_role": "village",
+        "amount_usdc": 10,
+        "remaining_usdc": 0,
+        "plot_hash": "0xcbfc232f15f4d4a084a408ebce9afac9a10080a560b0c3f7da06b193f7b56c8f",
+        "season_start_utc": "2025-01-01T00:00:00Z",
+        "season_end_utc": "2025-05-31T00:00:00Z",
+        "signed_at_utc": "2026-12-26T11:59:39Z",
+        "signed_at_ict": "26 Dec 2026, 18:59:39",
+        "challenge_deadline_utc": "2026-12-26T12:04:46Z",
+        "plan": "Biochar",
+        "reported_clean": false,
+        "evidence_hash": "0xf3234a9dabf363d85713481eea3f04f13b1b8be3a8c348ad90043bd9d192c5b7",
+        "evidence_uri": "https://raw.githubusercontent.com/u02skb01/fah_sai/main/evidence/village-b/evidence.json",
+        "dispute_id": "25",
+        "certificate_id": "0"
+      },
+      "3": {
+        "id": 3,
+        "status": "Active",
+        "status_code": 2,
+        "funder": "0xfBc5593fD787c2fF27d2230F8fCE9387b7B4C446",
+        "funder_role": "funder",
+        "village": "0xe9eE6E22B5d928f1473C2AB51b102E74f4AAaA8D",
+        "village_role": "village",
+        "amount_usdc": 10,
+        "remaining_usdc": 7,
+        "plot_hash": "0xee25bf0874fe37cd9e19b9dc10559290fabfb2e14ece909e52a82b338118bf12",
+        "season_start_utc": "2027-01-01T00:00:00Z",
+        "season_end_utc": "2027-05-31T00:00:00Z",
+        "signed_at_utc": "2026-12-26T12:52:33Z",
+        "signed_at_ict": "26 Dec 2026, 19:52:33",
+        "challenge_deadline_utc": null,
+        "plan": "Biochar",
+        "reported_clean": false,
+        "evidence_hash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "evidence_uri": "",
+        "dispute_id": "0",
+        "certificate_id": "0"
+      }
+    },
+    "certificates": {
+      "1": {
+        "id": 1,
+        "owner": "0xfBc5593fD787c2fF27d2230F8fCE9387b7B4C446",
+        "owner_role": "funder",
+        "record": {
+          "agreement_id": 1,
+          "plot_hash": "0xee25bf0874fe37cd9e19b9dc10559290fabfb2e14ece909e52a82b338118bf12",
+          "season_start_utc": "2025-01-01T00:00:00Z",
+          "season_end_utc": "2025-05-31T00:00:00Z",
+          "evidence_hash": "0x42525f143da150d3981db5901776595974a77c3b0a1823449f965cdc6c028eb3",
+          "evidence_uri": "https://raw.githubusercontent.com/u02skb01/fah_sai/main/evidence/village-a/evidence.json",
+          "retired_by": null,
+          "retired_for": null
+        },
+        "retired": false,
+        "market_listing": {
+          "listed": false,
+          "seller": null,
+          "price_usdc": 0
+        }
+      }
+    }
+  },
+  "kleros_contracts": {
+    "core": "0x244e65F833Be5Ab13c20a00EBc40940BD3514d4C",
+    "dispute_kit": "0x109C193ceD10bdC09b60A1D9A547726fc8271979",
+    "evidence_module": "0x2242cE6Ca0F101979FD658B3a04Bf67966Ccc95f"
+  },
+  "transactions": [
+    {
+      "n": 0,
+      "repo_label": "Deploy FahSaiEscrow",
+      "tx": "0x9ea8bc4664b2a927c833e9396eddd54f6addf933882dee1109f0fa7e9ce92fc1",
+      "link": "https://sepolia.arbiscan.io/tx/0x9ea8bc4664b2a927c833e9396eddd54f6addf933882dee1109f0fa7e9ce92fc1",
+      "block": 341204977,
+      "index_in_block": 2,
+      "time_utc": "2026-12-26T11:53:18Z",
+      "time_ict": "26 Dec 2026, 18:53:18",
+      "ok": true,
+      "from": "0x3b129Ea9264C27356610eA1DeA94aE6DFE1f1442",
+      "from_role": "verifier",
+      "to": null,
+      "to_name": "contract creation",
+      "events": [],
+      "usdc": [],
+      "logs_not_decoded": [
+        {
+          "contract": "Kleros DisputeTemplateRegistry",
+          "topic0": "0x00f7cd7255d1073b4e136dd477c38ea0020c051ab17110cc5bfab0c840ff9924"
+        }
+      ]
+    },
+    {
+      "n": 1,
+      "repo_label": "Deploy CertificateMarket",
+      "tx": "0xc09048488bcc2204df8d15511e111b019f8b6f7236012d160ef75deb75d83006",
+      "link": "https://sepolia.arbiscan.io/tx/0xc09048488bcc2204df8d15511e111b019f8b6f7236012d160ef75deb75d83006",
+      "block": 341205001,
+      "index_in_block": 2,
+      "time_utc": "2026-12-26T11:53:25Z",
+      "time_ict": "26 Dec 2026, 18:53:25",
+      "ok": true,
+      "from": "0x3b129Ea9264C27356610eA1DeA94aE6DFE1f1442",
+      "from_role": "verifier",
+      "to": null,
+      "to_name": "contract creation",
+      "events": [],
+      "usdc": [],
+      "logs_not_decoded": []
+    },
+    {
+      "n": 2,
+      "repo_label": "village-a: funder approves 10 USDC",
+      "tx": "0x71c186c963bfa50a84548ae552996d291f58e8361d11edaa580ec660af8c6566",
+      "link": "https://sepolia.arbiscan.io/tx/0x71c186c963bfa50a84548ae552996d291f58e8361d11edaa580ec660af8c6566",
+      "block": 341205057,
+      "index_in_block": 1,
+      "time_utc": "2026-12-26T11:53:42Z",
+      "time_ict": "26 Dec 2026, 18:53:42",
+      "ok": true,
+      "from": "0xfBc5593fD787c2fF27d2230F8fCE9387b7B4C446",
+      "from_role": "funder",
+      "to": "0x75faf114eafb1BDbe2F0316DF893fd58CE46AA4d",
+      "to_name": "usdc",
+      "events": [
+        {
+          "contract": "usdc",
+          "name": "Approval",
+          "args": {
+            "owner": "funder",
+            "spender": "escrow",
+            "value": 10
+          }
+        }
+      ],
+      "usdc": [],
+      "logs_not_decoded": []
+    },
+    {
+      "n": 3,
+      "repo_label": "village-a: funder locks 10 USDC",
+      "tx": "0xcb139fc885e8426878e415b6352e2ca1154dbc6633fdd69e95ef8e6c6c03946a",
+      "link": "https://sepolia.arbiscan.io/tx/0xcb139fc885e8426878e415b6352e2ca1154dbc6633fdd69e95ef8e6c6c03946a",
+      "block": 341205079,
+      "index_in_block": 1,
+      "time_utc": "2026-12-26T11:53:49Z",
+      "time_ict": "26 Dec 2026, 18:53:49",
+      "ok": true,
+      "from": "0xfBc5593fD787c2fF27d2230F8fCE9387b7B4C446",
+      "from_role": "funder",
+      "to": "0x3026982b5c236d6894A14659d6FDda6BA727297c",
+      "to_name": "escrow",
+      "events": [
+        {
+          "contract": "escrow",
+          "name": "Funded",
+          "args": {
+            "id": "1",
+            "funder": "funder",
+            "village": "village",
+            "amount": "10000000",
+            "plotURI": "https://raw.githubusercontent.com/u02skb01/fah_sai/main/evidence/village-a/evidence.json"
+          }
+        }
+      ],
+      "usdc": [
+        {
+          "amount": 10,
+          "from": "funder",
+          "to": "escrow",
+          "raw": "10000000"
+        }
+      ],
+      "logs_not_decoded": []
+    },
+    {
+      "n": 4,
+      "repo_label": "village-a: village picks a residue plan, gets 3 USDC",
+      "tx": "0xfc3f477dd67eaa6c60f8ab9e3811073edebffcfd6a9dd9e1b2cef045e95be707",
+      "link": "https://sepolia.arbiscan.io/tx/0xfc3f477dd67eaa6c60f8ab9e3811073edebffcfd6a9dd9e1b2cef045e95be707",
+      "block": 341205102,
+      "index_in_block": 3,
+      "time_utc": "2026-12-26T11:53:55Z",
+      "time_ict": "26 Dec 2026, 18:53:55",
+      "ok": true,
+      "from": "0xe9eE6E22B5d928f1473C2AB51b102E74f4AAaA8D",
+      "from_role": "village",
+      "to": "0x3026982b5c236d6894A14659d6FDda6BA727297c",
+      "to_name": "escrow",
+      "events": [
+        {
+          "contract": "escrow",
+          "name": "Signed",
+          "args": {
+            "id": "1",
+            "upfront": "3000000",
+            "plan": "4",
+            "guideHash": "0xf5bfab67f7ab1558c0776f6f26b97d87f0084f1fc0d476882396ef84d39521f7"
+          }
+        }
+      ],
+      "usdc": [
+        {
+          "amount": 3,
+          "from": "escrow",
+          "to": "village",
+          "raw": "3000000"
+        }
+      ],
+      "logs_not_decoded": []
+    },
+    {
+      "n": 5,
+      "repo_label": "village-a: verifier reports clean",
+      "tx": "0xc7137e913432159f33a2db046cc0c01138561a9beac19ce01c13ebbaba2a7e3a",
+      "link": "https://sepolia.arbiscan.io/tx/0xc7137e913432159f33a2db046cc0c01138561a9beac19ce01c13ebbaba2a7e3a",
+      "block": 341205121,
+      "index_in_block": 1,
+      "time_utc": "2026-12-26T11:54:02Z",
+      "time_ict": "26 Dec 2026, 18:54:02",
+      "ok": true,
+      "from": "0x3b129Ea9264C27356610eA1DeA94aE6DFE1f1442",
+      "from_role": "verifier",
+      "to": "0x3026982b5c236d6894A14659d6FDda6BA727297c",
+      "to_name": "escrow",
+      "events": [
+        {
+          "contract": "escrow",
+          "name": "Reported",
+          "args": {
+            "id": "1",
+            "clean": true,
+            "evidenceHash": "0x42525f143da150d3981db5901776595974a77c3b0a1823449f965cdc6c028eb3",
+            "evidenceURI": "https://raw.githubusercontent.com/u02skb01/fah_sai/main/evidence/village-a/evidence.json",
+            "challengeDeadline": "1798286342"
+          }
+        }
+      ],
+      "usdc": [],
+      "logs_not_decoded": []
+    },
+    {
+      "n": 6,
+      "repo_label": "village-a: 7 USDC released, certificate issued",
+      "tx": "0xfe4e3945f6d9e24999025e32fa4d6dede86687cf2a03b7311fd5a0a72985593c",
+      "link": "https://sepolia.arbiscan.io/tx/0xfe4e3945f6d9e24999025e32fa4d6dede86687cf2a03b7311fd5a0a72985593c",
+      "block": 341206202,
+      "index_in_block": 3,
+      "time_utc": "2026-12-26T11:59:10Z",
+      "time_ict": "26 Dec 2026, 18:59:10",
+      "ok": true,
+      "from": "0x3b129Ea9264C27356610eA1DeA94aE6DFE1f1442",
+      "from_role": "verifier",
+      "to": "0x3026982b5c236d6894A14659d6FDda6BA727297c",
+      "to_name": "escrow",
+      "events": [
+        {
+          "contract": "certificate",
+          "name": "Transfer",
+          "args": {
+            "from": "zero address",
+            "to": "funder",
+            "tokenId": "1"
+          }
+        },
+        {
+          "contract": "certificate",
+          "name": "Issued",
+          "args": {
+            "tokenId": "1",
+            "agreementId": "1",
+            "funder": "funder"
+          }
+        },
+        {
+          "contract": "escrow",
+          "name": "Settled",
+          "args": {
+            "id": "1",
+            "villagePaid": true,
+            "amount": "7000000",
+            "certificateId": "1"
+          }
+        }
+      ],
+      "usdc": [
+        {
+          "amount": 7,
+          "from": "escrow",
+          "to": "village",
+          "raw": "7000000"
+        }
+      ],
+      "logs_not_decoded": []
+    },
+    {
+      "n": 7,
+      "repo_label": "village-b: funder approves 10 USDC",
+      "tx": "0x9cb277a16d56d414cfc18703eaf252b4076913ed33a510409a76ac5c9f280242",
+      "link": "https://sepolia.arbiscan.io/tx/0x9cb277a16d56d414cfc18703eaf252b4076913ed33a510409a76ac5c9f280242",
+      "block": 341206252,
+      "index_in_block": 1,
+      "time_utc": "2026-12-26T11:59:25Z",
+      "time_ict": "26 Dec 2026, 18:59:25",
+      "ok": true,
+      "from": "0xfBc5593fD787c2fF27d2230F8fCE9387b7B4C446",
+      "from_role": "funder",
+      "to": "0x75faf114eafb1BDbe2F0316DF893fd58CE46AA4d",
+      "to_name": "usdc",
+      "events": [
+        {
+          "contract": "usdc",
+          "name": "Approval",
+          "args": {
+            "owner": "funder",
+            "spender": "escrow",
+            "value": 10
+          }
+        }
+      ],
+      "usdc": [],
+      "logs_not_decoded": []
+    },
+    {
+      "n": 8,
+      "repo_label": "village-b: funder locks 10 USDC",
+      "tx": "0x5fc5eccf5c708abd36f9a84ca080411caf81f2132fa44aaa34df8cff539bc561",
+      "link": "https://sepolia.arbiscan.io/tx/0x5fc5eccf5c708abd36f9a84ca080411caf81f2132fa44aaa34df8cff539bc561",
+      "block": 341206270,
+      "index_in_block": 2,
+      "time_utc": "2026-12-26T11:59:32Z",
+      "time_ict": "26 Dec 2026, 18:59:32",
+      "ok": true,
+      "from": "0xfBc5593fD787c2fF27d2230F8fCE9387b7B4C446",
+      "from_role": "funder",
+      "to": "0x3026982b5c236d6894A14659d6FDda6BA727297c",
+      "to_name": "escrow",
+      "events": [
+        {
+          "contract": "escrow",
+          "name": "Funded",
+          "args": {
+            "id": "2",
+            "funder": "funder",
+            "village": "village",
+            "amount": "10000000",
+            "plotURI": "https://raw.githubusercontent.com/u02skb01/fah_sai/main/evidence/village-b/evidence.json"
+          }
+        }
+      ],
+      "usdc": [
+        {
+          "amount": 10,
+          "from": "funder",
+          "to": "escrow",
+          "raw": "10000000"
+        }
+      ],
+      "logs_not_decoded": []
+    },
+    {
+      "n": 9,
+      "repo_label": "village-b: village picks a residue plan, gets 3 USDC",
+      "tx": "0xf423ae7491249f434bd4f2ccd1407a62fbe4ea01ab99b46cf9a27e74f1a377e4",
+      "link": "https://sepolia.arbiscan.io/tx/0xf423ae7491249f434bd4f2ccd1407a62fbe4ea01ab99b46cf9a27e74f1a377e4",
+      "block": 341206293,
+      "index_in_block": 1,
+      "time_utc": "2026-12-26T11:59:39Z",
+      "time_ict": "26 Dec 2026, 18:59:39",
+      "ok": true,
+      "from": "0xe9eE6E22B5d928f1473C2AB51b102E74f4AAaA8D",
+      "from_role": "village",
+      "to": "0x3026982b5c236d6894A14659d6FDda6BA727297c",
+      "to_name": "escrow",
+      "events": [
+        {
+          "contract": "escrow",
+          "name": "Signed",
+          "args": {
+            "id": "2",
+            "upfront": "3000000",
+            "plan": "4",
+            "guideHash": "0xf5bfab67f7ab1558c0776f6f26b97d87f0084f1fc0d476882396ef84d39521f7"
+          }
+        }
+      ],
+      "usdc": [
+        {
+          "amount": 3,
+          "from": "escrow",
+          "to": "village",
+          "raw": "3000000"
+        }
+      ],
+      "logs_not_decoded": []
+    },
+    {
+      "n": 10,
+      "repo_label": "village-b: verifier reports burned",
+      "tx": "0xc2286c8cab6b63db7ce840322a2e040271e6bcbdc336e9c5cbde79fdd448f893",
+      "link": "https://sepolia.arbiscan.io/tx/0xc2286c8cab6b63db7ce840322a2e040271e6bcbdc336e9c5cbde79fdd448f893",
+      "block": 341206319,
+      "index_in_block": 1,
+      "time_utc": "2026-12-26T11:59:46Z",
+      "time_ict": "26 Dec 2026, 18:59:46",
+      "ok": true,
+      "from": "0x3b129Ea9264C27356610eA1DeA94aE6DFE1f1442",
+      "from_role": "verifier",
+      "to": "0x3026982b5c236d6894A14659d6FDda6BA727297c",
+      "to_name": "escrow",
+      "events": [
+        {
+          "contract": "escrow",
+          "name": "Reported",
+          "args": {
+            "id": "2",
+            "clean": false,
+            "evidenceHash": "0xf3234a9dabf363d85713481eea3f04f13b1b8be3a8c348ad90043bd9d192c5b7",
+            "evidenceURI": "https://raw.githubusercontent.com/u02skb01/fah_sai/main/evidence/village-b/evidence.json",
+            "challengeDeadline": "1798286686"
+          }
+        }
+      ],
+      "usdc": [],
+      "logs_not_decoded": []
+    },
+    {
+      "n": 11,
+      "repo_label": "village-b: village challenges, Kleros case opened",
+      "tx": "0x107408b71a552479b01a1c10cb14bc914867440d7d4c365dca3b128ec6953a37",
+      "link": "https://sepolia.arbiscan.io/tx/0x107408b71a552479b01a1c10cb14bc914867440d7d4c365dca3b128ec6953a37",
+      "block": 341206345,
+      "index_in_block": 1,
+      "time_utc": "2026-12-26T11:59:53Z",
+      "time_ict": "26 Dec 2026, 18:59:53",
+      "ok": true,
+      "from": "0xe9eE6E22B5d928f1473C2AB51b102E74f4AAaA8D",
+      "from_role": "village",
+      "to": "0x3026982b5c236d6894A14659d6FDda6BA727297c",
+      "to_name": "escrow",
+      "events": [
+        {
+          "contract": "Kleros DisputeKitClassic",
+          "name": "DisputeCreation",
+          "args": {
+            "_coreDisputeID": "25",
+            "_numberOfChoices": "2",
+            "_extraData": "0x000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000030000000000000000000000000000000000000000000000000000000000000001"
+          }
+        },
+        {
+          "contract": "Kleros KlerosCore",
+          "name": "DisputeCreation",
+          "args": {
+            "_disputeID": "25",
+            "_arbitrable": "escrow"
+          }
+        },
+        {
+          "contract": "escrow",
+          "name": "DisputeRequest",
+          "args": {
+            "_arbitrator": "Kleros KlerosCore",
+            "_arbitratorDisputeID": "25",
+            "_templateId": "23"
+          }
+        },
+        {
+          "contract": "escrow",
+          "name": "Challenged",
+          "args": {
+            "id": "2",
+            "by": "village",
+            "disputeID": "25"
+          }
+        }
+      ],
+      "usdc": [],
+      "logs_not_decoded": []
+    },
+    {
+      "n": 12,
+      "repo_label": "village-b: evidence sent to Kleros",
+      "tx": "0x15c64e8511ed655179dedd0cab9292c4c2761dd636f3b113f69de0661fc548b0",
+      "link": "https://sepolia.arbiscan.io/tx/0x15c64e8511ed655179dedd0cab9292c4c2761dd636f3b113f69de0661fc548b0",
+      "block": 341206364,
+      "index_in_block": 1,
+      "time_utc": "2026-12-26T12:00:00Z",
+      "time_ict": "26 Dec 2026, 19:00:00",
+      "ok": true,
+      "from": "0x3b129Ea9264C27356610eA1DeA94aE6DFE1f1442",
+      "from_role": "verifier",
+      "to": "0x2242cE6Ca0F101979FD658B3a04Bf67966Ccc95f",
+      "to_name": "Kleros EvidenceModule",
+      "events": [
+        {
+          "contract": "Kleros EvidenceModule",
+          "name": "Evidence",
+          "args": {
+            "_externalDisputeID": "25",
+            "_party": "verifier",
+            "_evidence": "{\"name\":\"Satellite evidence\",\"description\":\"Fire points and before and after images\",\"fileURI\":\"https://raw.githubusercontent.com/u02skb01/fah_sai/main/evidence/village-b/evidence.json\"}"
+          }
+        }
+      ],
+      "usdc": [],
+      "logs_not_decoded": []
+    },
+    {
+      "n": 13,
+      "repo_label": "kleros: draw jurors",
+      "tx": "0x07dbfb64a8bede2585672b2582115cb72d02f8f39bcdfe123dc223c83ccc0fbc",
+      "link": "https://sepolia.arbiscan.io/tx/0x07dbfb64a8bede2585672b2582115cb72d02f8f39bcdfe123dc223c83ccc0fbc",
+      "block": 341206508,
+      "index_in_block": 17,
+      "time_utc": "2026-12-26T12:00:41Z",
+      "time_ict": "26 Dec 2026, 19:00:41",
+      "ok": true,
+      "from": "0x4b59e8c7fE7F35928d264d29360a5AF852682683",
+      "from_role": "juror (team test wallet)",
+      "to": "0x244e65F833Be5Ab13c20a00EBc40940BD3514d4C",
+      "to_name": "Kleros KlerosCore",
+      "events": [
+        {
+          "contract": "Kleros SortitionModule",
+          "name": "StakeLocked",
+          "args": {
+            "_address": "juror (team test wallet)",
+            "_relativeAmount": "750000000000000000",
+            "_unlock": false
+          }
+        },
+        {
+          "contract": "Kleros KlerosCore",
+          "name": "Draw",
+          "args": {
+            "_address": "juror (team test wallet)",
+            "_disputeID": "25",
+            "_roundID": "0",
+            "_voteID": "0"
+          }
+        },
+        {
+          "contract": "Kleros SortitionModule",
+          "name": "StakeLocked",
+          "args": {
+            "_address": "juror (team test wallet)",
+            "_relativeAmount": "750000000000000000",
+            "_unlock": false
+          }
+        },
+        {
+          "contract": "Kleros KlerosCore",
+          "name": "Draw",
+          "args": {
+            "_address": "juror (team test wallet)",
+            "_disputeID": "25",
+            "_roundID": "0",
+            "_voteID": "1"
+          }
+        },
+        {
+          "contract": "Kleros SortitionModule",
+          "name": "StakeLocked",
+          "args": {
+            "_address": "juror (team test wallet)",
+            "_relativeAmount": "750000000000000000",
+            "_unlock": false
+          }
+        },
+        {
+          "contract": "Kleros KlerosCore",
+          "name": "Draw",
+          "args": {
+            "_address": "juror (team test wallet)",
+            "_disputeID": "25",
+            "_roundID": "0",
+            "_voteID": "2"
+          }
+        }
+      ],
+      "usdc": [],
+      "logs_not_decoded": []
+    },
+    {
+      "n": 14,
+      "repo_label": "kleros: evidence period finished",
+      "tx": "0xb3aed1e3231960330783ca198300d0caad552ae7889dcace1eb5f5ab3972eb6d",
+      "link": "https://sepolia.arbiscan.io/tx/0xb3aed1e3231960330783ca198300d0caad552ae7889dcace1eb5f5ab3972eb6d",
+      "block": 341206792,
+      "index_in_block": 2,
+      "time_utc": "2026-12-26T12:01:59Z",
+      "time_ict": "26 Dec 2026, 19:01:59",
+      "ok": true,
+      "from": "0x4b59e8c7fE7F35928d264d29360a5AF852682683",
+      "from_role": "juror (team test wallet)",
+      "to": "0x244e65F833Be5Ab13c20a00EBc40940BD3514d4C",
+      "to_name": "Kleros KlerosCore",
+      "events": [
+        {
+          "contract": "Kleros KlerosCore",
+          "name": "NewPeriod",
+          "args": {
+            "_disputeID": "25",
+            "_period": "1"
+          }
+        }
+      ],
+      "usdc": [],
+      "logs_not_decoded": []
+    },
+    {
+      "n": 15,
+      "repo_label": "juror: secret vote committed",
+      "tx": "0xb22d494e706a05bdfc54382afc65f2b0dd2f75d0b49301d9c47c74ed6cdf80ed",
+      "link": "https://sepolia.arbiscan.io/tx/0xb22d494e706a05bdfc54382afc65f2b0dd2f75d0b49301d9c47c74ed6cdf80ed",
+      "block": 341206820,
+      "index_in_block": 5,
+      "time_utc": "2026-12-26T12:02:06Z",
+      "time_ict": "26 Dec 2026, 19:02:06",
+      "ok": true,
+      "from": "0x4b59e8c7fE7F35928d264d29360a5AF852682683",
+      "from_role": "juror (team test wallet)",
+      "to": "0x109C193ceD10bdC09b60A1D9A547726fc8271979",
+      "to_name": "Kleros DisputeKitClassic",
+      "events": [
+        {
+          "contract": "Kleros DisputeKitClassic",
+          "name": "CommitCast",
+          "args": {
+            "_coreDisputeID": "25",
+            "_juror": "juror (team test wallet)",
+            "_voteIDs": [
+              "0",
+              "1",
+              "2"
+            ],
+            "_commit": "0x448d3fcf271ea0ab6014bf9c99b4f9d58d650c2521da21ccbee7207d3e927dba"
+          }
+        }
+      ],
+      "usdc": [],
+      "logs_not_decoded": []
+    },
+    {
+      "n": 16,
+      "repo_label": "kleros: commit period finished",
+      "tx": "0x993bf321a8427d6d6ffc5029bb01dfbb1e786c56e6d2c87d4f25a5f885b63183",
+      "link": "https://sepolia.arbiscan.io/tx/0x993bf321a8427d6d6ffc5029bb01dfbb1e786c56e6d2c87d4f25a5f885b63183",
+      "block": 341206847,
+      "index_in_block": 3,
+      "time_utc": "2026-12-26T12:02:13Z",
+      "time_ict": "26 Dec 2026, 19:02:13",
+      "ok": true,
+      "from": "0x4b59e8c7fE7F35928d264d29360a5AF852682683",
+      "from_role": "juror (team test wallet)",
+      "to": "0x244e65F833Be5Ab13c20a00EBc40940BD3514d4C",
+      "to_name": "Kleros KlerosCore",
+      "events": [
+        {
+          "contract": "Kleros KlerosCore",
+          "name": "NewPeriod",
+          "args": {
+            "_disputeID": "25",
+            "_period": "2"
+          }
+        }
+      ],
+      "usdc": [],
+      "logs_not_decoded": []
+    },
+    {
+      "n": 17,
+      "repo_label": "juror: vote revealed",
+      "tx": "0x7cc23b3e4199de77d925696c1d06f62f4071d23f48e06099b42d3ad22cdd0cb1",
+      "link": "https://sepolia.arbiscan.io/tx/0x7cc23b3e4199de77d925696c1d06f62f4071d23f48e06099b42d3ad22cdd0cb1",
+      "block": 341206874,
+      "index_in_block": 4,
+      "time_utc": "2026-12-26T12:02:20Z",
+      "time_ict": "26 Dec 2026, 19:02:20",
+      "ok": true,
+      "from": "0x4b59e8c7fE7F35928d264d29360a5AF852682683",
+      "from_role": "juror (team test wallet)",
+      "to": "0x109C193ceD10bdC09b60A1D9A547726fc8271979",
+      "to_name": "Kleros DisputeKitClassic",
+      "events": [
+        {
+          "contract": "Kleros DisputeKitClassic",
+          "name": "VoteCast",
+          "args": {
+            "_coreDisputeID": "25",
+            "_juror": "juror (team test wallet)",
+            "_voteIDs": [
+              "0",
+              "1",
+              "2"
+            ],
+            "_choice": "2",
+            "_justification": "The images show a burn scar between two dates with a fire point in between."
+          }
+        }
+      ],
+      "usdc": [],
+      "logs_not_decoded": []
+    },
+    {
+      "n": 18,
+      "repo_label": "kleros: vote period finished",
+      "tx": "0x3ab1c353201a8d3b2ef0987f51be0f1b770978b32797620c80a268e5b84d4943",
+      "link": "https://sepolia.arbiscan.io/tx/0x3ab1c353201a8d3b2ef0987f51be0f1b770978b32797620c80a268e5b84d4943",
+      "block": 341206884,
+      "index_in_block": 5,
+      "time_utc": "2026-12-26T12:02:22Z",
+      "time_ict": "26 Dec 2026, 19:02:22",
+      "ok": true,
+      "from": "0x4b59e8c7fE7F35928d264d29360a5AF852682683",
+      "from_role": "juror (team test wallet)",
+      "to": "0x244e65F833Be5Ab13c20a00EBc40940BD3514d4C",
+      "to_name": "Kleros KlerosCore",
+      "events": [
+        {
+          "contract": "Kleros KlerosCore",
+          "name": "AppealPossible",
+          "args": {
+            "_disputeID": "25",
+            "_arbitrable": "escrow"
+          }
+        },
+        {
+          "contract": "Kleros KlerosCore",
+          "name": "NewPeriod",
+          "args": {
+            "_disputeID": "25",
+            "_period": "3"
+          }
+        }
+      ],
+      "usdc": [],
+      "logs_not_decoded": []
+    },
+    {
+      "n": 19,
+      "repo_label": "kleros: appeal period finished",
+      "tx": "0x0481086ae55f911baefcdd47fdab67110325eea5f58436e353630d6fe6c463b2",
+      "link": "https://sepolia.arbiscan.io/tx/0x0481086ae55f911baefcdd47fdab67110325eea5f58436e353630d6fe6c463b2",
+      "block": 341209131,
+      "index_in_block": 13,
+      "time_utc": "2026-12-26T12:12:28Z",
+      "time_ict": "26 Dec 2026, 19:12:28",
+      "ok": true,
+      "from": "0x4b59e8c7fE7F35928d264d29360a5AF852682683",
+      "from_role": "juror (team test wallet)",
+      "to": "0x244e65F833Be5Ab13c20a00EBc40940BD3514d4C",
+      "to_name": "Kleros KlerosCore",
+      "events": [
+        {
+          "contract": "Kleros KlerosCore",
+          "name": "NewPeriod",
+          "args": {
+            "_disputeID": "25",
+            "_period": "4"
+          }
+        }
+      ],
+      "usdc": [],
+      "logs_not_decoded": []
+    },
+    {
+      "n": 20,
+      "repo_label": "kleros: ruling carried out by the escrow",
+      "tx": "0x5080cf373e97cc3eed2deaa02c450fc52a3876c77515fb242b57d33cb84582d3",
+      "link": "https://sepolia.arbiscan.io/tx/0x5080cf373e97cc3eed2deaa02c450fc52a3876c77515fb242b57d33cb84582d3",
+      "block": 341209141,
+      "index_in_block": 3,
+      "time_utc": "2026-12-26T12:12:30Z",
+      "time_ict": "26 Dec 2026, 19:12:30",
+      "ok": true,
+      "from": "0x4b59e8c7fE7F35928d264d29360a5AF852682683",
+      "from_role": "juror (team test wallet)",
+      "to": "0x244e65F833Be5Ab13c20a00EBc40940BD3514d4C",
+      "to_name": "Kleros KlerosCore",
+      "events": [
+        {
+          "contract": "Kleros KlerosCore",
+          "name": "Ruling",
+          "args": {
+            "_arbitrable": "escrow",
+            "_disputeID": "25",
+            "_ruling": "2"
+          }
+        },
+        {
+          "contract": "escrow",
+          "name": "Ruling",
+          "args": {
+            "_arbitrator": "Kleros KlerosCore",
+            "_disputeID": "25",
+            "_ruling": "2"
+          }
+        },
+        {
+          "contract": "escrow",
+          "name": "Settled",
+          "args": {
+            "id": "2",
+            "villagePaid": false,
+            "amount": "7000000",
+            "certificateId": "0"
+          }
+        }
+      ],
+      "usdc": [
+        {
+          "amount": 7,
+          "from": "escrow",
+          "to": "funder",
+          "raw": "7000000"
+        }
+      ],
+      "logs_not_decoded": []
+    },
+    {
+      "n": 21,
+      "repo_label": "village-b: AI note sent to Kleros",
+      "tx": "0xb64721939c12729b864746d1f9e5a60832cbe369e6ba343ee0ef61b8bdf073b0",
+      "link": "https://sepolia.arbiscan.io/tx/0xb64721939c12729b864746d1f9e5a60832cbe369e6ba343ee0ef61b8bdf073b0",
+      "block": 341210203,
+      "index_in_block": 41,
+      "time_utc": "2026-12-26T12:17:07Z",
+      "time_ict": "26 Dec 2026, 19:17:07",
+      "ok": true,
+      "from": "0x3b129Ea9264C27356610eA1DeA94aE6DFE1f1442",
+      "from_role": "verifier",
+      "to": "0x2242cE6Ca0F101979FD658B3a04Bf67966Ccc95f",
+      "to_name": "Kleros EvidenceModule",
+      "events": [
+        {
+          "contract": "Kleros EvidenceModule",
+          "name": "Evidence",
+          "args": {
+            "_externalDisputeID": "25",
+            "_party": "verifier",
+            "_evidence": "{\"name\":\"AI explanation (not proof)\",\"description\":\"**AI-generated explanation (gemma3:4b, run locally). Not proof and not a decision.**\\n\\nSeason checked: 2025-01-01 to 2025-05-31. Satellite fire points within 390 m of the plot centre: 2025-03-12. The largest burn scar between two images (2025-03-04 and 2025-03-14): 93.5% of the plot. This is at or above the 20% threshold. The fire point of 2025-03-12 falls between those two images. Usable cloud-free images: 20. At least 6 are needed. Result from the fixed rules: burned.\\n\\nFacts given to the model:\\n\\n- Season checked: 2025-01-01 to 2025-05-31.\\n- Satellite fire points within 390 m of the plot centre: 2025-03-12.\\n- Largest burn scar between two images (2025-03-04 and 2025-03-14): 93.5% of the plot. This is at or above the 20% threshold.\\n- The fire point of 2025-03-12 falls between those two images.\\n- Usable cloud-free images: 20. At least 6 are needed.\\n- Result from the fixed rules: burned.\\n\"}"
+          }
+        }
+      ],
+      "usdc": [],
+      "logs_not_decoded": []
+    },
+    {
+      "n": 22,
+      "repo_label": "village-b: images sent to Kleros",
+      "tx": "0x6fd2e346a92f953ab88ecb803b21afbcc944f84c212375336a49d46e2803aff1",
+      "link": "https://sepolia.arbiscan.io/tx/0x6fd2e346a92f953ab88ecb803b21afbcc944f84c212375336a49d46e2803aff1",
+      "block": 341211375,
+      "index_in_block": 5,
+      "time_utc": "2026-12-26T12:22:07Z",
+      "time_ict": "26 Dec 2026, 19:22:07",
+      "ok": true,
+      "from": "0x3b129Ea9264C27356610eA1DeA94aE6DFE1f1442",
+      "from_role": "verifier",
+      "to": "0x2242cE6Ca0F101979FD658B3a04Bf67966Ccc95f",
+      "to_name": "Kleros EvidenceModule",
+      "events": [
+        {
+          "contract": "Kleros EvidenceModule",
+          "name": "Evidence",
+          "args": {
+            "_externalDisputeID": "25",
+            "_party": "verifier",
+            "_evidence": "{\"name\":\"Satellite images, before and after\",\"description\":\"The yellow square is the registered plot.\\n\\n**Before, 2025-03-04**\\n\\n![Before, 2025-03-04](https://raw.githubusercontent.com/u02skb01/fah_sai/main/evidence/village-b/before.png)\\n\\n[Open the before, 2025-03-04 image](https://raw.githubusercontent.com/u02skb01/fah_sai/main/evidence/village-b/before.png)\\n\\n**After, 2025-03-14**\\n\\n![After, 2025-03-14](https://raw.githubusercontent.com/u02skb01/fah_sai/main/evidence/village-b/after.png)\\n\\n[Open the after, 2025-03-14 image](https://raw.githubusercontent.com/u02skb01/fah_sai/main/evidence/village-b/after.png)\"}"
+          }
+        }
+      ],
+      "usdc": [],
+      "logs_not_decoded": []
+    }
+  ],
+  "source": {
+    "rpc": "https://sepolia-rollup.arbitrum.io/rpc",
+    "repo_commit": "26b50b7",
+    "deployment_file": "deployments/arbitrumSepolia.json",
+    "method": "read-only JSON-RPC; no key, no transaction",
+    "rpc_calls": 80,
+    "rpc_retries": 0,
+    "kleros_events_note": "The repo's Kleros file lists functions only. Kleros event and argument names are from the Kleros v2 contract sources; a log is decoded only when its topic equals the signature hash, otherwise it is counted in checks.logs_not_decoded."
+  }
+}

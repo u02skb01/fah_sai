@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Fah Sai: stage</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/stage.css">
+<script type="module" src="js/main.js"></script>
+</head>
+<body data-scene="1" data-sensor="recorded">
+<div class="viewport">
+  <div class="stage" id="stage">
+
+    <div class="devbar" id="devbar" hidden></div>
+
+    <header class="top">
+      <p class="scene-no" id="scene-no" aria-hidden="true">1</p>
+      <h1 class="scene-title" id="scene-title" data-testid="scene-title">The station</h1>
+      <p class="brand">Fah Sai</p>
+      <div class="progress" id="progress" data-testid="progress" role="img" aria-label="Scene 1 of 4">
+        <span class="seg"><i></i></span><span class="seg"><i></i></span><span class="seg"><i></i></span><span class="seg"><i></i></span>
+        <span class="progress-count" id="progress-count">1 / 4</span>
+      </div>
+    </header>
+
+    <main class="scenes">
+
+      <!-- 1. The station -->
+      <section class="scene s1" id="scene-1" aria-label="The station">
+        <div class="s1-main">
+          <p class="kicker"><strong>PM2.5</strong> fine particles in the air</p>
+          <p class="pm">
+            <span class="pm-value" id="pm-value" data-testid="sensor-pm25">–</span>
+            <span class="pm-unit" id="pm-unit">µg/m³</span>
+          </p>
+          <div class="status-row">
+            <p class="status" id="sensor-status" data-testid="sensor-status">
+              <span class="status-chip"><span class="status-mark" aria-hidden="true"></span> <span class="status-label" id="status-label"></span></span>
+              <span class="status-note" id="status-note"></span>
+            </p>
+            <p class="sample-time" id="sensor-time" data-testid="sensor-time"></p>
+          </div>
+          <figure class="trend">
+            <figcaption id="trend-caption"></figcaption>
+            <svg id="trend" role="img" aria-label="PM2.5 over half an hour" preserveAspectRatio="xMidYMid meet"></svg>
+          </figure>
+        </div>
+        <aside class="s1-side">
+          <div class="station-pic" id="station-pic">
+            <svg class="station-diagram" viewBox="0 0 600 330" role="img" aria-label="Sensor, board and laptop">
+              <g class="dg-line">
+                <rect x="16" y="78" width="150" height="128" rx="12"/>
+                <circle cx="91" cy="142" r="36"/>
+                <circle cx="91" cy="142" r="10"/>
+                <path d="M166 142 H222"/>
+                <rect x="222" y="86" width="158" height="112" rx="10"/>
+                <rect x="250" y="118" width="54" height="48" rx="4"/>
+                <path d="M240 100 H362 M240 184 H362" stroke-dasharray="4 10"/>
+                <path d="M324 130 H352 M324 154 H352"/>
+                <path d="M380 142 H436"/>
+                <rect x="444" y="72" width="140" height="100" rx="8"/>
+                <path d="M424 206 H604 L590 184 H438 Z" transform="translate(-14 0)"/>
+              </g>
+              <g class="dg-node">
+                <circle cx="166" cy="142" r="7"/><circle cx="222" cy="142" r="7"/>
+                <circle cx="380" cy="142" r="7"/><circle cx="436" cy="142" r="7"/>
+              </g>
+              <g class="dg-label">
+                <text x="91" y="264" text-anchor="middle">Sensor</text>
+                <text x="301" y="264" text-anchor="middle">Board</text>
+                <text x="500" y="264" text-anchor="middle">This laptop</text>
+              </g>
+            </svg>
+          </div>
+          <p class="site" id="site-label"></p>
+          <dl class="secondary">
+            <div><dt id="temp-label">Temperature</dt><dd id="temp">–</dd></div>
+            <div><dt id="rh-label">Humidity</dt><dd id="rh">–</dd></div>
+          </dl>
+          <p class="quiet">A sensor in this room. It shows the air here, not who burned.</p>
+        </aside>
+      </section>
+
+      <!-- 2. What the satellite sees -->
+      <section class="scene s2" id="scene-2" aria-label="What the satellite sees"></section>
+
+      <!-- 3. Two villages, two outcomes -->
+      <section class="scene s3" id="scene-3" aria-label="Two villages, two outcomes"></section>
+
+      <!-- 4. The receipt -->
+      <section class="scene s4" id="scene-4" aria-label="The receipt"></section>
+
+    </main>
+
+    <aside class="details" id="details" data-testid="details" aria-label="Details" hidden>
+      <header class="details-head">
+        <h2 id="details-title">Details</h2>
+        <p class="details-keys" id="details-keys">D closes</p>
+      </header>
+      <div class="details-body" id="details-body" tabindex="-1"></div>
+    </aside>
+
+    <footer class="bottom">
+      <p class="disclosure" data-testid="disclosure">Prototype on a test network · test money · invented villages · real satellite data</p>
+      <p class="keys" id="keys-hint" aria-hidden="true">D details</p>
+      <p class="capture-tag" id="capture-tag" hidden>RECORDED DEMONSTRATION</p>
+    </footer>
+
+    <div class="boot" id="boot">
+      <p class="boot-title">Fah Sai</p>
+      <p>Loading the stage…</p>
+      <p class="boot-help">If this stays, start it with <code>./run-demo.sh</code> in the <code>stage</code> folder. The page needs its local server.</p>
+    </div>
+
+  </div>
+</div>
+</body>
+</html>

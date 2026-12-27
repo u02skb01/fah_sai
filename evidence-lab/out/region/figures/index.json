@@ -1,0 +1,29 @@
+{
+  "schema": "fahsai.figures-index/1",
+  "generated_at": "2026-12-26T19:18:37Z",
+  "fixture": false,
+  "source_file": "region.json",
+  "source_analysis_sha256": "0xa83a451f7ffa741dd1892f285c3a02f97b64bb89b9cfbe43051b6fceddd027a0",
+  "note": "Each figure is a self-contained SVG for a plain <img> tag. Design width 1200 px.",
+  "figures": [
+    {
+      "file": "region-map.svg",
+      "title": "Mae Chaem area, Chiang Mai province: fire detections on one satellite picture",
+      "what_it_shows": "Every fire detection of the period at its position on one Sentinel-2 picture of 2025-02-02. Each detection marks a satellite pixel of roughly 375 m or more; the picture is one date and shows no fires.",
+      "basemap_embedded_as": "900 px wide, jpeg (quality 82, via sips), area-averaged from basemap.png",
+      "source_analysis_sha256": "0xa83a451f7ffa741dd1892f285c3a02f97b64bb89b9cfbe43051b6fceddd027a0",
+      "generated_at": "2026-12-26T19:18:37Z",
+      "fixture": false,
+      "bytes": 648688
+    },
+    {
+      "file": "fires-per-week.svg",
+      "title": "Mae Chaem area, Chiang Mai province: fire detections per week",
+      "what_it_shows": "Fire detections in the area in each week of the period, as bars, with the total.",
+      "source_analysis_sha256": "0xa83a451f7ffa741dd1892f285c3a02f97b64bb89b9cfbe43051b6fceddd027a0",
+      "generated_at": "2026-12-26T19:18:37Z",
+      "fixture": false,
+      "bytes": 8133
+    }
+  ]
+}

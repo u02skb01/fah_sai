@@ -1,0 +1,16 @@
+{
+  "id": "public-burned",
+  "name": "Public example, burned (no village; picked as a clear case)",
+  "area": "Chiang Mai province",
+  "lon": 98.38333,
+  "lat": 18.30375,
+  "seasonStart": "2025-01-01",
+  "seasonEnd": "2025-05-31",
+  "public": true,
+  "pickedAsClearExample": true,
+  "chosenBy": "evidence-lab scan. Not part of the sample: no sampled cell came out 'burned'. Fire points in the box were tried from the strongest down (radiative power), and the first whose surrounding 400 m plot the rule calls 'burned' was taken: the fire point of 2025-02-22, 21.95 MW, number 5 of 270 tried in that order.",
+  "notes": [
+    "This plot was picked on purpose as a clear case and is centred on one of the strongest fire points in the area. It says nothing about how often the rule is right.",
+    "ESA WorldCover 2021 classes the plot as 84% tree cover, 16% grassland. Less than half of it is cropland, so the pictures do not show burning of crop residue on a field."
+  ]
+}

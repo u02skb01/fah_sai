@@ -1,0 +1,23 @@
+{
+  "name": "fahsai-station-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Laptop service between the Fah Sai air station (M702-UART on a microcontroller) and the local dashboard.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/",
+    "mock": "node tools/mock.js",
+    "replay": "node tools/replay.js",
+    "derived-check": "node tools/derived_check.js",
+    "make-sample": "node tools/make_sample.js",
+    "capture-samples": "node tools/capture_samples.js",
+    "review-request": "node tools/review_request.js"
+  },
+  "dependencies": {
+    "serialport": "^12.0.0"
+  }
+}

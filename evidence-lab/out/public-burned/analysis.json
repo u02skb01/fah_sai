@@ -1,0 +1,1846 @@
+{
+  "schema": "fahsai.analysis/1",
+  "fixture": false,
+  "generated_at": "2026-12-26T14:25:32Z",
+  "generator": {
+    "package": "evidence-lab",
+    "version": "0.1.0",
+    "git": "uncommitted (base 1b1f6f8)",
+    "node": "v26.5.1"
+  },
+  "plot": {
+    "id": "public-burned",
+    "name": "Public example, burned (no village; picked as a clear case)",
+    "participants": "invented",
+    "season": {
+      "start": "2025-01-01",
+      "end": "2025-05-31"
+    },
+    "size_m": 400,
+    "location": {
+      "public": true,
+      "lon": 98.38333,
+      "lat": 18.30375,
+      "utm_zone": 47,
+      "box_utm": [
+        434620,
+        2023700,
+        435020,
+        2024100
+      ],
+      "bbox_lonlat": [
+        98.381343,
+        18.301919,
+        98.38514,
+        18.305546
+      ]
+    }
+  },
+  "onchain_evidence": null,
+  "rule": {
+    "constants": {
+      "halfWidthM": 200,
+      "fireRadiusM": 390,
+      "scarDrop": 0.27,
+      "scarMaxAfter": 0.1,
+      "scarShare": 0.2,
+      "minClearShare": 0.8,
+      "minImages": 6,
+      "maxGapDays": 35,
+      "matchDays": 20
+    },
+    "fire_test": "square_max_offset",
+    "result": "burned",
+    "trace": [
+      {
+        "test": "enough_images",
+        "value": 39,
+        "threshold": 6,
+        "pass": true
+      },
+      {
+        "test": "scar_share",
+        "value": 0.945,
+        "threshold": 0.2,
+        "pass": true
+      },
+      {
+        "test": "fire_point_match",
+        "value": 1,
+        "threshold": 1,
+        "pass": true
+      },
+      {
+        "test": "fire_points_in_radius",
+        "value": 1,
+        "threshold": 1,
+        "pass": true
+      }
+    ],
+    "unclear_reason": null
+  },
+  "scenes": [
+    {
+      "id": "S2A_47QMA_20250101_0_L2A",
+      "date": "2025-01-01",
+      "cloud_cover_pct": 28.32,
+      "clear_share": 1,
+      "used": true,
+      "excluded_reason": null,
+      "nbr": {
+        "mean": 0.5124,
+        "median": 0.5272,
+        "p10": 0.4292,
+        "p90": 0.5786
+      }
+    },
+    {
+      "id": "S2B_47QMA_20250103_0_L2A",
+      "date": "2025-01-03",
+      "cloud_cover_pct": 10.34,
+      "clear_share": 1,
+      "used": true,
+      "excluded_reason": null,
+      "nbr": {
+        "mean": 0.4724,
+        "median": 0.4859,
+        "p10": 0.3885,
+        "p90": 0.5488
+      }
+    },
+    {
+      "id": "S2B_47QMA_20250106_0_L2A",
+      "date": "2025-01-06",
+      "cloud_cover_pct": 5.19,
+      "clear_share": 1,
+      "used": true,
+      "excluded_reason": null,
+      "nbr": {
+        "mean": 0.468,
+        "median": 0.4863,
+        "p10": 0.3705,
+        "p90": 0.5466
+      }
+    },
+    {
+      "id": "S2A_47QMA_20250111_0_L2A",
+      "date": "2025-01-11",
+      "cloud_cover_pct": 7.05,
+      "clear_share": 1,
+      "used": true,
+      "excluded_reason": null,
+      "nbr": {
+        "mean": 0.4531,
+        "median": 0.4693,
+        "p10": 0.354,
+        "p90": 0.5361
+      }
+    },
+    {
+      "id": "S2B_47QMA_20250113_0_L2A",
+      "date": "2025-01-13",
+      "cloud_cover_pct": 0.16,
+      "clear_share": 1,
+      "used": true,
+      "excluded_reason": null,
+      "nbr": {
+        "mean": 0.4206,
+        "median": 0.4372,
+        "p10": 0.3029,
+        "p90": 0.5128
+      }
+    },
+    {
+      "id": "S2B_47QMA_20250116_0_L2A",
+      "date": "2025-01-16",
+      "cloud_cover_pct": 0,
+      "clear_share": 1,
+      "used": true,
+      "excluded_reason": null,
+      "nbr": {
+        "mean": 0.4159,
+        "median": 0.4352,
+        "p10": 0.2921,
+        "p90": 0.5111
+      }
+    },
+    {
+      "id": "S2A_47QMA_20250118_0_L2A",
+      "date": "2025-01-18",
+      "cloud_cover_pct": 0.71,
+      "clear_share": 1,
+      "used": true,
+      "excluded_reason": null,
+      "nbr": {
+        "mean": 0.3954,
+        "median": 0.4096,
+        "p10": 0.2766,
+        "p90": 0.4954
+      }
+    },
+    {
+      "id": "S2A_47QMA_20250121_0_L2A",
+      "date": "2025-01-21",
+      "cloud_cover_pct": 0,
+      "clear_share": 1,
+      "used": true,
+      "excluded_reason": null,
+      "nbr": {
+        "mean": 0.3904,
+        "median": 0.4036,
+        "p10": 0.2696,
+        "p90": 0.4949
+      }
+    },
+    {
+      "id": "S2B_47QMA_20250123_0_L2A",
+      "date": "2025-01-23",
+      "cloud_cover_pct": 11.34,
+      "clear_share": 1,
+      "used": true,
+      "excluded_reason": null,
+      "nbr": {
+        "mean": 0.3281,
+        "median": 0.3376,
+        "p10": 0.2089,
+        "p90": 0.4439
+      }
+    },
+    {
+      "id": "S2B_47QMA_20250126_0_L2A",
+      "date": "2025-01-26",
+      "cloud_cover_pct": 0,
+      "clear_share": 1,
+      "used": true,
+      "excluded_reason": null,
+      "nbr": {
+        "mean": 0.2867,
+        "median": 0.29,
+        "p10": 0.184,
+        "p90": 0.4012
+      }
+    },
+    {
+      "id": "S2C_47QMA_20250131_0_L2A",
+      "date": "2025-01-31",
+      "cloud_cover_pct": 4.86,
+      "clear_share": 1,
+      "used": true,
+      "excluded_reason": null,
+      "nbr": {
+        "mean": 0.2351,
+        "median": 0.2339,
+        "p10": 0.1566,
+        "p90": 0.3347
+      }
+    },
+    {
+      "id": "S2B_47QMA_20250202_0_L2A",
+      "date": "2025-02-02",
+      "cloud_cover_pct": 0,
+      "clear_share": 1,
+      "used": true,
+      "excluded_reason": null,
+      "nbr": {
+        "mean": 0.1869,
+        "median": 0.1802,
+        "p10": 0.1095,
+        "p90": 0.2936
+      }
+    },
+    {
+      "id": "S2B_47QMA_20250205_0_L2A",
+      "date": "2025-02-05",
+      "cloud_cover_pct": 11.65,
+      "clear_share": 0.835,
+      "used": true,
+      "excluded_reason": null,
+      "nbr": {
+        "mean": 0.3069,
+        "median": 0.3093,
+        "p10": 0.2516,
+        "p90": 0.3676
+      }
+    },
+    {
+      "id": "S2C_47QMA_20250207_0_L2A",
+      "date": "2025-02-07",
+      "cloud_cover_pct": 0.29,
+      "clear_share": 1,
+      "used": true,
+      "excluded_reason": null,
+      "nbr": {
+        "mean": 0.3172,
+        "median": 0.3049,
+        "p10": 0.1763,
+        "p90": 0.4996
+      }
+    },
+    {
+      "id": "S2C_47QMA_20250210_0_L2A",
+      "date": "2025-02-10",
+      "cloud_cover_pct": 26.34,
+      "clear_share": 1,
+      "used": true,
+      "excluded_reason": null,
+      "nbr": {
+        "mean": 0.3629,
+        "median": 0.3411,
+        "p10": 0.1984,
+        "p90": 0.5609
+      }
+    },
+    {
+      "id": "S2B_47QMA_20250212_0_L2A",
+      "date": "2025-02-12",
+      "cloud_cover_pct": 0,
+      "clear_share": 1,
+      "used": true,
+      "excluded_reason": null,
+      "nbr": {
+        "mean": 0.129,
+        "median": 0.1258,
+        "p10": 0.0753,
+        "p90": 0.1969
+      }
+    },
+    {
+      "id": "S2B_47QMA_20250215_0_L2A",
+      "date": "2025-02-15",
+      "cloud_cover_pct": 0,
+      "clear_share": 1,
+      "used": true,
+      "excluded_reason": null,
+      "nbr": {
+        "mean": 0.2485,
+        "median": 0.2345,
+        "p10": 0.1316,
+        "p90": 0.4005
+      }
+    },
+    {
+      "id": "S2C_47QMA_20250217_0_L2A",
+      "date": "2025-02-17",
+      "cloud_cover_pct": 0,
+      "clear_share": 1,
+      "used": true,
+      "excluded_reason": null,
+      "nbr": {
+        "mean": 0.2045,
+        "median": 0.1957,
+        "p10": 0.1215,
+        "p90": 0.3136
+      }
+    },
+    {
+      "id": "S2B_47QMA_20250222_0_L2A",
+      "date": "2025-02-22",
+      "cloud_cover_pct": 2.47,
+      "clear_share": 1,
+      "used": true,
+      "excluded_reason": null,
+      "nbr": {
+        "mean": 0.1335,
+        "median": 0.1419,
+        "p10": 0.0656,
+        "p90": 0.2223
+      }
+    },
+    {
+      "id": "S2C_47QMA_20250227_0_L2A",
+      "date": "2025-02-27",
+      "cloud_cover_pct": 12.27,
+      "clear_share": 1,
+      "used": true,
+      "excluded_reason": null,
+      "nbr": {
+        "mean": -0.3396,
+        "median": -0.3538,
+        "p10": -0.435,
+        "p90": -0.224
+      }
+    },
+    {
+      "id": "S2C_47QMA_20250302_0_L2A",
+      "date": "2025-03-02",
+      "cloud_cover_pct": 0,
+      "clear_share": 1,
+      "used": true,
+      "excluded_reason": null,
+      "nbr": {
+        "mean": -0.4284,
+        "median": -0.4354,
+        "p10": -0.5765,
+        "p90": -0.2766
+      }
+    },
+    {
+      "id": "S2B_47QMA_20250304_0_L2A",
+      "date": "2025-03-04",
+      "cloud_cover_pct": 0,
+      "clear_share": 1,
+      "used": true,
+      "excluded_reason": null,
+      "nbr": {
+        "mean": -0.3383,
+        "median": -0.3454,
+        "p10": -0.4318,
+        "p90": -0.2321
+      }
+    },
+    {
+      "id": "S2B_47QMA_20250307_0_L2A",
+      "date": "2025-03-07",
+      "cloud_cover_pct": 0,
+      "clear_share": 1,
+      "used": true,
+      "excluded_reason": null,
+      "nbr": {
+        "mean": -0.3153,
+        "median": -0.3252,
+        "p10": -0.4605,
+        "p90": -0.164
+      }
+    },
+    {
+      "id": "S2C_47QMA_20250312_0_L2A",
+      "date": "2025-03-12",
+      "cloud_cover_pct": 24.69,
+      "clear_share": 0.575,
+      "used": false,
+      "excluded_reason": "cloud_in_plot",
+      "nbr": {
+        "mean": 0.042,
+        "median": 0.0413,
+        "p10": -0.0358,
+        "p90": 0.1246
+      }
+    },
+    {
+      "id": "S2B_47QMA_20250314_0_L2A",
+      "date": "2025-03-14",
+      "cloud_cover_pct": 0.01,
+      "clear_share": 1,
+      "used": true,
+      "excluded_reason": null,
+      "nbr": {
+        "mean": 0.0401,
+        "median": 0.0428,
+        "p10": -0.0778,
+        "p90": 0.1397
+      }
+    },
+    {
+      "id": "S2B_47QMA_20250317_0_L2A",
+      "date": "2025-03-17",
+      "cloud_cover_pct": 0.18,
+      "clear_share": 0.9975,
+      "used": true,
+      "excluded_reason": null,
+      "nbr": {
+        "mean": 0.1412,
+        "median": 0.1385,
+        "p10": 0.0081,
+        "p90": 0.2678
+      }
+    },
+    {
+      "id": "S2C_47QMA_20250322_0_L2A",
+      "date": "2025-03-22",
+      "cloud_cover_pct": 0.97,
+      "clear_share": 1,
+      "used": true,
+      "excluded_reason": null,
+      "nbr": {
+        "mean": 0.2156,
+        "median": 0.2118,
+        "p10": 0.0886,
+        "p90": 0.3421
+      }
+    },
+    {
+      "id": "S2B_47QMA_20250324_0_L2A",
+      "date": "2025-03-24",
+      "cloud_cover_pct": 0.61,
+      "clear_share": 1,
+      "used": true,
+      "excluded_reason": null,
+      "nbr": {
+        "mean": 0.1707,
+        "median": 0.1636,
+        "p10": 0.0184,
+        "p90": 0.3323
+      }
+    },
+    {
+      "id": "S2B_47QMA_20250327_0_L2A",
+      "date": "2025-03-27",
+      "cloud_cover_pct": 0.85,
+      "clear_share": 1,
+      "used": true,
+      "excluded_reason": null,
+      "nbr": {
+        "mean": 0.1879,
+        "median": 0.1785,
+        "p10": 0.0371,
+        "p90": 0.3567
+      }
+    },
+    {
+      "id": "S2C_47QMA_20250329_1_L2A",
+      "date": "2025-03-29",
+      "cloud_cover_pct": 0.07,
+      "clear_share": 1,
+      "used": true,
+      "excluded_reason": null,
+      "nbr": {
+        "mean": 0.2028,
+        "median": 0.1974,
+        "p10": 0.0479,
+        "p90": 0.3669
+      }
+    },
+    {
+      "id": "S2C_47QMA_20250401_0_L2A",
+      "date": "2025-04-01",
+      "cloud_cover_pct": 19.12,
+      "clear_share": 1,
+      "used": true,
+      "excluded_reason": null,
+      "nbr": {
+        "mean": 0.2121,
+        "median": 0.2043,
+        "p10": 0.0829,
+        "p90": 0.3528
+      }
+    },
+    {
+      "id": "S2B_47QMA_20250406_0_L2A",
+      "date": "2025-04-06",
+      "cloud_cover_pct": 29.12,
+      "clear_share": 1,
+      "used": true,
+      "excluded_reason": null,
+      "nbr": {
+        "mean": 0.23,
+        "median": 0.2199,
+        "p10": 0.1519,
+        "p90": 0.3351
+      }
+    },
+    {
+      "id": "S2C_47QMA_20250408_0_L2A",
+      "date": "2025-04-08",
+      "cloud_cover_pct": 24.99,
+      "clear_share": 1,
+      "used": true,
+      "excluded_reason": null,
+      "nbr": {
+        "mean": 0.2461,
+        "median": 0.2485,
+        "p10": 0.0987,
+        "p90": 0.3902
+      }
+    },
+    {
+      "id": "S2A_47QMA_20250410_0_L2A",
+      "date": "2025-04-10",
+      "cloud_cover_pct": 3.51,
+      "clear_share": 1,
+      "used": true,
+      "excluded_reason": null,
+      "nbr": {
+        "mean": 0.2419,
+        "median": 0.2418,
+        "p10": 0.0949,
+        "p90": 0.3769
+      }
+    },
+    {
+      "id": "S2C_47QMA_20250418_0_L2A",
+      "date": "2025-04-18",
+      "cloud_cover_pct": 18.64,
+      "clear_share": 1,
+      "used": true,
+      "excluded_reason": null,
+      "nbr": {
+        "mean": 0.3287,
+        "median": 0.3285,
+        "p10": 0.2437,
+        "p90": 0.4127
+      }
+    },
+    {
+      "id": "S2C_47QMA_20250421_0_L2A",
+      "date": "2025-04-21",
+      "cloud_cover_pct": 10.2,
+      "clear_share": 1,
+      "used": true,
+      "excluded_reason": null,
+      "nbr": {
+        "mean": 0.3681,
+        "median": 0.3731,
+        "p10": 0.287,
+        "p90": 0.4351
+      }
+    },
+    {
+      "id": "S2B_47QMA_20250423_0_L2A",
+      "date": "2025-04-23",
+      "cloud_cover_pct": 1.2,
+      "clear_share": 1,
+      "used": true,
+      "excluded_reason": null,
+      "nbr": {
+        "mean": 0.3193,
+        "median": 0.3267,
+        "p10": 0.2258,
+        "p90": 0.401
+      }
+    },
+    {
+      "id": "S2B_47QMA_20250426_0_L2A",
+      "date": "2025-04-26",
+      "cloud_cover_pct": 11.54,
+      "clear_share": 1,
+      "used": true,
+      "excluded_reason": null,
+      "nbr": {
+        "mean": 0.3606,
+        "median": 0.3693,
+        "p10": 0.2783,
+        "p90": 0.4365
+      }
+    },
+    {
+      "id": "S2B_47QMA_20250503_0_L2A",
+      "date": "2025-05-03",
+      "cloud_cover_pct": 32.43,
+      "clear_share": 0,
+      "used": false,
+      "excluded_reason": "cloud_in_plot",
+      "nbr": null
+    },
+    {
+      "id": "S2B_47QMA_20250506_0_L2A",
+      "date": "2025-05-06",
+      "cloud_cover_pct": 8.72,
+      "clear_share": 1,
+      "used": true,
+      "excluded_reason": null,
+      "nbr": {
+        "mean": 0.3516,
+        "median": 0.358,
+        "p10": 0.2621,
+        "p90": 0.432
+      }
+    },
+    {
+      "id": "S2C_47QMA_20250508_0_L2A",
+      "date": "2025-05-08",
+      "cloud_cover_pct": 32.56,
+      "clear_share": 0.95,
+      "used": true,
+      "excluded_reason": null,
+      "nbr": {
+        "mean": 0.261,
+        "median": 0.2588,
+        "p10": 0.1945,
+        "p90": 0.3306
+      }
+    }
+  ],
+  "pair": {
+    "before": "2025-02-22",
+    "after": "2025-02-27",
+    "gap_days": 5,
+    "dnbr": {
+      "mean": 0.473,
+      "median": 0.5023,
+      "share_rule": 0.945,
+      "rule_pixels": 378,
+      "compared_pixels": 400,
+      "histogram": {
+        "edges": [
+          -2,
+          -0.2,
+          -0.1,
+          0,
+          0.1,
+          0.27,
+          0.44,
+          0.66,
+          2
+        ],
+        "counts": [
+          5,
+          0,
+          1,
+          4,
+          12,
+          84,
+          288,
+          6
+        ]
+      }
+    }
+  },
+  "pair_series": [
+    {
+      "before": "2025-01-01",
+      "after": "2025-01-03",
+      "gap_days": 2,
+      "tested": true,
+      "share_rule": 0
+    },
+    {
+      "before": "2025-01-03",
+      "after": "2025-01-06",
+      "gap_days": 3,
+      "tested": true,
+      "share_rule": 0
+    },
+    {
+      "before": "2025-01-06",
+      "after": "2025-01-11",
+      "gap_days": 5,
+      "tested": true,
+      "share_rule": 0
+    },
+    {
+      "before": "2025-01-11",
+      "after": "2025-01-13",
+      "gap_days": 2,
+      "tested": true,
+      "share_rule": 0
+    },
+    {
+      "before": "2025-01-13",
+      "after": "2025-01-16",
+      "gap_days": 3,
+      "tested": true,
+      "share_rule": 0
+    },
+    {
+      "before": "2025-01-16",
+      "after": "2025-01-18",
+      "gap_days": 2,
+      "tested": true,
+      "share_rule": 0
+    },
+    {
+      "before": "2025-01-18",
+      "after": "2025-01-21",
+      "gap_days": 3,
+      "tested": true,
+      "share_rule": 0
+    },
+    {
+      "before": "2025-01-21",
+      "after": "2025-01-23",
+      "gap_days": 2,
+      "tested": true,
+      "share_rule": 0
+    },
+    {
+      "before": "2025-01-23",
+      "after": "2025-01-26",
+      "gap_days": 3,
+      "tested": true,
+      "share_rule": 0
+    },
+    {
+      "before": "2025-01-26",
+      "after": "2025-01-31",
+      "gap_days": 5,
+      "tested": true,
+      "share_rule": 0
+    },
+    {
+      "before": "2025-01-31",
+      "after": "2025-02-02",
+      "gap_days": 2,
+      "tested": true,
+      "share_rule": 0
+    },
+    {
+      "before": "2025-02-02",
+      "after": "2025-02-05",
+      "gap_days": 3,
+      "tested": true,
+      "share_rule": 0
+    },
+    {
+      "before": "2025-02-05",
+      "after": "2025-02-07",
+      "gap_days": 2,
+      "tested": true,
+      "share_rule": 0
+    },
+    {
+      "before": "2025-02-07",
+      "after": "2025-02-10",
+      "gap_days": 3,
+      "tested": true,
+      "share_rule": 0
+    },
+    {
+      "before": "2025-02-10",
+      "after": "2025-02-12",
+      "gap_days": 2,
+      "tested": true,
+      "share_rule": 0.05
+    },
+    {
+      "before": "2025-02-12",
+      "after": "2025-02-15",
+      "gap_days": 3,
+      "tested": true,
+      "share_rule": 0
+    },
+    {
+      "before": "2025-02-15",
+      "after": "2025-02-17",
+      "gap_days": 2,
+      "tested": true,
+      "share_rule": 0
+    },
+    {
+      "before": "2025-02-17",
+      "after": "2025-02-22",
+      "gap_days": 5,
+      "tested": true,
+      "share_rule": 0.0225
+    },
+    {
+      "before": "2025-02-22",
+      "after": "2025-02-27",
+      "gap_days": 5,
+      "tested": true,
+      "share_rule": 0.945
+    },
+    {
+      "before": "2025-02-27",
+      "after": "2025-03-02",
+      "gap_days": 3,
+      "tested": true,
+      "share_rule": 0.03
+    },
+    {
+      "before": "2025-03-02",
+      "after": "2025-03-04",
+      "gap_days": 2,
+      "tested": true,
+      "share_rule": 0
+    },
+    {
+      "before": "2025-03-04",
+      "after": "2025-03-07",
+      "gap_days": 3,
+      "tested": true,
+      "share_rule": 0
+    },
+    {
+      "before": "2025-03-07",
+      "after": "2025-03-14",
+      "gap_days": 7,
+      "tested": true,
+      "share_rule": 0
+    },
+    {
+      "before": "2025-03-14",
+      "after": "2025-03-17",
+      "gap_days": 3,
+      "tested": true,
+      "share_rule": 0
+    },
+    {
+      "before": "2025-03-17",
+      "after": "2025-03-22",
+      "gap_days": 5,
+      "tested": true,
+      "share_rule": 0
+    },
+    {
+      "before": "2025-03-22",
+      "after": "2025-03-24",
+      "gap_days": 2,
+      "tested": true,
+      "share_rule": 0
+    },
+    {
+      "before": "2025-03-24",
+      "after": "2025-03-27",
+      "gap_days": 3,
+      "tested": true,
+      "share_rule": 0
+    },
+    {
+      "before": "2025-03-27",
+      "after": "2025-03-29",
+      "gap_days": 2,
+      "tested": true,
+      "share_rule": 0
+    },
+    {
+      "before": "2025-03-29",
+      "after": "2025-04-01",
+      "gap_days": 3,
+      "tested": true,
+      "share_rule": 0
+    },
+    {
+      "before": "2025-04-01",
+      "after": "2025-04-06",
+      "gap_days": 5,
+      "tested": true,
+      "share_rule": 0
+    },
+    {
+      "before": "2025-04-06",
+      "after": "2025-04-08",
+      "gap_days": 2,
+      "tested": true,
+      "share_rule": 0
+    },
+    {
+      "before": "2025-04-08",
+      "after": "2025-04-10",
+      "gap_days": 2,
+      "tested": true,
+      "share_rule": 0
+    },
+    {
+      "before": "2025-04-10",
+      "after": "2025-04-18",
+      "gap_days": 8,
+      "tested": true,
+      "share_rule": 0
+    },
+    {
+      "before": "2025-04-18",
+      "after": "2025-04-21",
+      "gap_days": 3,
+      "tested": true,
+      "share_rule": 0
+    },
+    {
+      "before": "2025-04-21",
+      "after": "2025-04-23",
+      "gap_days": 2,
+      "tested": true,
+      "share_rule": 0
+    },
+    {
+      "before": "2025-04-23",
+      "after": "2025-04-26",
+      "gap_days": 3,
+      "tested": true,
+      "share_rule": 0
+    },
+    {
+      "before": "2025-04-26",
+      "after": "2025-05-06",
+      "gap_days": 10,
+      "tested": true,
+      "share_rule": 0
+    },
+    {
+      "before": "2025-05-06",
+      "after": "2025-05-08",
+      "gap_days": 2,
+      "tested": true,
+      "share_rule": 0
+    }
+  ],
+  "fire_points": [
+    {
+      "source": "VIIRS S-NPP",
+      "used_by_rule": true,
+      "matched_to_scar": true,
+      "date": "2025-02-22",
+      "time_utc": "0624",
+      "confidence": "n",
+      "frp_mw": 21.95,
+      "scan_km": 0.5,
+      "track_km": 0.41,
+      "offset_m": {
+        "east": 9,
+        "north": 2
+      },
+      "distance_m": 9,
+      "rule_offset_m": 9.4
+    },
+    {
+      "source": "VIIRS S-NPP",
+      "used_by_rule": false,
+      "matched_to_scar": false,
+      "date": "2025-02-21",
+      "time_utc": "1914",
+      "confidence": "n",
+      "frp_mw": 1.18,
+      "scan_km": 0.44,
+      "track_km": 0.38,
+      "offset_m": {
+        "east": -550,
+        "north": 578
+      },
+      "distance_m": 798,
+      "rule_offset_m": 578.1
+    },
+    {
+      "source": "VIIRS S-NPP",
+      "used_by_rule": false,
+      "matched_to_scar": false,
+      "date": "2025-02-21",
+      "time_utc": "1914",
+      "confidence": "n",
+      "frp_mw": 1.18,
+      "scan_km": 0.44,
+      "track_km": 0.38,
+      "offset_m": {
+        "east": -107,
+        "north": 498
+      },
+      "distance_m": 509,
+      "rule_offset_m": 498
+    },
+    {
+      "source": "VIIRS S-NPP",
+      "used_by_rule": false,
+      "matched_to_scar": false,
+      "date": "2025-02-22",
+      "time_utc": "0624",
+      "confidence": "n",
+      "frp_mw": 3.84,
+      "scan_km": 0.5,
+      "track_km": 0.41,
+      "offset_m": {
+        "east": -35,
+        "north": 418
+      },
+      "distance_m": 419,
+      "rule_offset_m": 418.1
+    },
+    {
+      "source": "VIIRS S-NPP",
+      "used_by_rule": false,
+      "matched_to_scar": false,
+      "date": "2025-02-22",
+      "time_utc": "1855",
+      "confidence": "n",
+      "frp_mw": 1.38,
+      "scan_km": 0.41,
+      "track_km": 0.37,
+      "offset_m": {
+        "east": 538,
+        "north": -188
+      },
+      "distance_m": 570,
+      "rule_offset_m": 538.2
+    },
+    {
+      "source": "VIIRS S-NPP",
+      "used_by_rule": false,
+      "matched_to_scar": false,
+      "date": "2025-02-22",
+      "time_utc": "1855",
+      "confidence": "n",
+      "frp_mw": 1.38,
+      "scan_km": 0.41,
+      "track_km": 0.37,
+      "offset_m": {
+        "east": 950,
+        "north": -252
+      },
+      "distance_m": 983,
+      "rule_offset_m": 950.2
+    },
+    {
+      "source": "VIIRS S-NPP",
+      "used_by_rule": false,
+      "matched_to_scar": false,
+      "date": "2025-02-22",
+      "time_utc": "1855",
+      "confidence": "n",
+      "frp_mw": 2.58,
+      "scan_km": 0.41,
+      "track_km": 0.37,
+      "offset_m": {
+        "east": -364,
+        "north": -434
+      },
+      "distance_m": 566,
+      "rule_offset_m": 433.8
+    },
+    {
+      "source": "VIIRS S-NPP",
+      "used_by_rule": false,
+      "matched_to_scar": false,
+      "date": "2025-02-22",
+      "time_utc": "1855",
+      "confidence": "n",
+      "frp_mw": 1.38,
+      "scan_km": 0.41,
+      "track_km": 0.37,
+      "offset_m": {
+        "east": 465,
+        "north": -565
+      },
+      "distance_m": 732,
+      "rule_offset_m": 565
+    },
+    {
+      "source": "VIIRS S-NPP",
+      "used_by_rule": false,
+      "matched_to_scar": false,
+      "date": "2025-03-19",
+      "time_utc": "0655",
+      "confidence": "n",
+      "frp_mw": 5.41,
+      "scan_km": 0.49,
+      "track_km": 0.4,
+      "offset_m": {
+        "east": -1095,
+        "north": 46
+      },
+      "distance_m": 1096,
+      "rule_offset_m": 1094.9
+    },
+    {
+      "source": "VIIRS S-NPP",
+      "used_by_rule": false,
+      "matched_to_scar": false,
+      "date": "2025-03-19",
+      "time_utc": "1926",
+      "confidence": "n",
+      "frp_mw": 1.08,
+      "scan_km": 0.41,
+      "track_km": 0.45,
+      "offset_m": {
+        "east": -758,
+        "north": -1250
+      },
+      "distance_m": 1462,
+      "rule_offset_m": 1250.2
+    },
+    {
+      "source": "VIIRS S-NPP",
+      "used_by_rule": false,
+      "matched_to_scar": false,
+      "date": "2025-03-20",
+      "time_utc": "0636",
+      "confidence": "l",
+      "frp_mw": 1.5,
+      "scan_km": 0.39,
+      "track_km": 0.36,
+      "offset_m": {
+        "east": -610,
+        "north": 810
+      },
+      "distance_m": 1014,
+      "rule_offset_m": 809.5
+    },
+    {
+      "source": "VIIRS S-NPP",
+      "used_by_rule": false,
+      "matched_to_scar": false,
+      "date": "2025-03-20",
+      "time_utc": "0636",
+      "confidence": "n",
+      "frp_mw": 2.21,
+      "scan_km": 0.39,
+      "track_km": 0.36,
+      "offset_m": {
+        "east": -663,
+        "north": 1179
+      },
+      "distance_m": 1353,
+      "rule_offset_m": 1179.3
+    },
+    {
+      "source": "VIIRS S-NPP",
+      "used_by_rule": false,
+      "matched_to_scar": false,
+      "date": "2025-04-26",
+      "time_utc": "0643",
+      "confidence": "l",
+      "frp_mw": 1.21,
+      "scan_km": 0.39,
+      "track_km": 0.36,
+      "offset_m": {
+        "east": 1450,
+        "north": -143
+      },
+      "distance_m": 1457,
+      "rule_offset_m": 1450.4
+    },
+    {
+      "source": "VIIRS NOAA-20",
+      "used_by_rule": false,
+      "matched_to_scar": false,
+      "date": "2025-02-18",
+      "time_utc": "1853",
+      "confidence": "n",
+      "frp_mw": 0.86,
+      "scan_km": 0.42,
+      "track_km": 0.37,
+      "offset_m": {
+        "east": 47,
+        "north": 1441
+      },
+      "distance_m": 1442,
+      "rule_offset_m": 1441.3
+    },
+    {
+      "source": "VIIRS NOAA-20",
+      "used_by_rule": false,
+      "matched_to_scar": false,
+      "date": "2025-02-19",
+      "time_utc": "1834",
+      "confidence": "n",
+      "frp_mw": 0.62,
+      "scan_km": 0.49,
+      "track_km": 0.49,
+      "offset_m": {
+        "east": 530,
+        "north": 1132
+      },
+      "distance_m": 1250,
+      "rule_offset_m": 1132.1
+    },
+    {
+      "source": "VIIRS NOAA-20",
+      "used_by_rule": false,
+      "matched_to_scar": false,
+      "date": "2025-02-19",
+      "time_utc": "1834",
+      "confidence": "n",
+      "frp_mw": 0.52,
+      "scan_km": 0.49,
+      "track_km": 0.49,
+      "offset_m": {
+        "east": 373,
+        "north": 1357
+      },
+      "distance_m": 1407,
+      "rule_offset_m": 1357.2
+    },
+    {
+      "source": "VIIRS NOAA-20",
+      "used_by_rule": false,
+      "matched_to_scar": false,
+      "date": "2025-02-21",
+      "time_utc": "1937",
+      "confidence": "n",
+      "frp_mw": 0.97,
+      "scan_km": 0.34,
+      "track_km": 0.56,
+      "offset_m": {
+        "east": -528,
+        "north": 351
+      },
+      "distance_m": 634,
+      "rule_offset_m": 528.4
+    },
+    {
+      "source": "VIIRS NOAA-20",
+      "used_by_rule": false,
+      "matched_to_scar": false,
+      "date": "2025-02-22",
+      "time_utc": "0647",
+      "confidence": "n",
+      "frp_mw": 4.45,
+      "scan_km": 0.42,
+      "track_km": 0.38,
+      "offset_m": {
+        "east": -72,
+        "north": 284
+      },
+      "distance_m": 293,
+      "rule_offset_m": 284.4
+    },
+    {
+      "source": "VIIRS NOAA-20",
+      "used_by_rule": false,
+      "matched_to_scar": false,
+      "date": "2025-02-22",
+      "time_utc": "1918",
+      "confidence": "n",
+      "frp_mw": 2.43,
+      "scan_km": 0.52,
+      "track_km": 0.41,
+      "offset_m": {
+        "east": 291,
+        "north": -245
+      },
+      "distance_m": 380,
+      "rule_offset_m": 290.7
+    },
+    {
+      "source": "VIIRS NOAA-20",
+      "used_by_rule": false,
+      "matched_to_scar": false,
+      "date": "2025-02-22",
+      "time_utc": "1918",
+      "confidence": "n",
+      "frp_mw": 2.43,
+      "scan_km": 0.52,
+      "track_km": 0.41,
+      "offset_m": {
+        "east": -210,
+        "north": -150
+      },
+      "distance_m": 258,
+      "rule_offset_m": 209.9
+    },
+    {
+      "source": "VIIRS NOAA-20",
+      "used_by_rule": false,
+      "matched_to_scar": false,
+      "date": "2025-03-18",
+      "time_utc": "1827",
+      "confidence": "n",
+      "frp_mw": 1.05,
+      "scan_km": 0.32,
+      "track_km": 0.55,
+      "offset_m": {
+        "east": -1268,
+        "north": -248
+      },
+      "distance_m": 1292,
+      "rule_offset_m": 1268.2
+    },
+    {
+      "source": "VIIRS NOAA-20",
+      "used_by_rule": false,
+      "matched_to_scar": false,
+      "date": "2025-03-18",
+      "time_utc": "1827",
+      "confidence": "n",
+      "frp_mw": 0.89,
+      "scan_km": 0.32,
+      "track_km": 0.55,
+      "offset_m": {
+        "east": -997,
+        "north": -281
+      },
+      "distance_m": 1036,
+      "rule_offset_m": 996.7
+    },
+    {
+      "source": "VIIRS NOAA-20",
+      "used_by_rule": false,
+      "matched_to_scar": false,
+      "date": "2025-03-18",
+      "time_utc": "1827",
+      "confidence": "n",
+      "frp_mw": 0.89,
+      "scan_km": 0.32,
+      "track_km": 0.55,
+      "offset_m": {
+        "east": -867,
+        "north": -860
+      },
+      "distance_m": 1221,
+      "rule_offset_m": 866.6
+    },
+    {
+      "source": "MODIS Aqua",
+      "used_by_rule": false,
+      "matched_to_scar": false,
+      "date": "2025-02-21",
+      "time_utc": "0753",
+      "confidence": "58",
+      "frp_mw": 11.1,
+      "scan_km": 1.1,
+      "track_km": 1,
+      "offset_m": {
+        "east": 1203,
+        "north": 645
+      },
+      "distance_m": 1365,
+      "rule_offset_m": 1202.6
+    },
+    {
+      "source": "MODIS Aqua",
+      "used_by_rule": false,
+      "matched_to_scar": false,
+      "date": "2025-02-21",
+      "time_utc": "0753",
+      "confidence": "64",
+      "frp_mw": 8.9,
+      "scan_km": 1.1,
+      "track_km": 1,
+      "offset_m": {
+        "east": 145,
+        "north": 505
+      },
+      "distance_m": 525,
+      "rule_offset_m": 504.9
+    },
+    {
+      "source": "MODIS Terra",
+      "used_by_rule": false,
+      "matched_to_scar": false,
+      "date": "2025-02-22",
+      "time_utc": "1448",
+      "confidence": "82",
+      "frp_mw": 9.1,
+      "scan_km": 1,
+      "track_km": 1,
+      "offset_m": {
+        "east": 78,
+        "north": -756
+      },
+      "distance_m": 760,
+      "rule_offset_m": 756.2
+    }
+  ],
+  "fire_point_pairs": [
+    {
+      "fire_dates": [
+        "2025-02-22"
+      ],
+      "before": "2025-02-22",
+      "after": "2025-02-27",
+      "gap_days": 5,
+      "tested_by_rule": true,
+      "share_rule": 0.945,
+      "rule_pixels": 378,
+      "compared_pixels": 400,
+      "same_as_rule_pair": true,
+      "images": []
+    }
+  ],
+  "quality": {
+    "scenes_found": 41,
+    "scenes_used": 39,
+    "excluded_cloud": 2,
+    "excluded_outside_tile": 0,
+    "excluded_read_error": 0,
+    "max_gap_days": 10,
+    "uncovered_at_season_start_days": 0,
+    "uncovered_at_season_end_days": 23,
+    "longest_uncovered_days": 23,
+    "longest_uncovered": {
+      "from": "2025-05-08",
+      "to": "2025-05-31",
+      "kind": "season_end"
+    },
+    "warning_thresholds": {
+      "long_gap_days": 15,
+      "few_clear_images": 10,
+      "scar_share_near_threshold": 0.1,
+      "clear_image_after_fire_days": 10
+    },
+    "warnings": [
+      {
+        "code": "fire_pixel_larger_than_plot",
+        "text": "The fire point of 2025-02-22 marks a satellite pixel of about 500 m by 410 m. The plot is 400 m across. The rule counts a fire point when its east and north offsets from the plot centre are both 390 m or less (a square, so up to about 550 m at a corner). The fire may have been next to the plot. Taken as a box around its centre, about 78% of that pixel lies on the plot."
+      },
+      {
+        "code": "long_gap",
+        "text": "The longest stretch without a clear image is 23 days, 2025-05-08 to 2025-05-31 (from the last clear image to the end of the season). Longest gap between two clear images: 10 days. From the start of the season to the first clear image: 0 days. From the last clear image to the end of the season: 23 days. 1 stretch is longer than 15 days. A burn in such a stretch could go unseen.",
+        "days": 23,
+        "kind": "season_end",
+        "count": 1
+      },
+      {
+        "code": "picked_as_clear_example",
+        "text": "This plot was picked as a clear example, so it says nothing about how often the rule is right. Source: the plot file."
+      },
+      {
+        "code": "plot_is_point_not_boundary",
+        "text": "The plot is a 400 m square around one point, not a surveyed field boundary. Land that belongs to someone else may lie inside the square."
+      }
+    ]
+  },
+  "images": [
+    {
+      "kind": "truecolor",
+      "date": "2025-02-22",
+      "date_b": null,
+      "file": "truecolor_2025-02-22.png",
+      "sha256": "0x00543c34a210dd86db3a204ecc2401e472320f1319d3ffef0da19558159ba66f",
+      "bands": "visual (red,green,blue, 8-bit)",
+      "pixel_m": 10,
+      "scale": 4,
+      "extent_m": 1200,
+      "plot_outline": true,
+      "legend": null,
+      "bbox_lonlat": [
+        98.377545,
+        18.298291,
+        98.388938,
+        18.309173
+      ]
+    },
+    {
+      "kind": "truecolor",
+      "date": "2025-02-27",
+      "date_b": null,
+      "file": "truecolor_2025-02-27.png",
+      "sha256": "0x843655cc1b6fae0851d7616a75d37c9545a8dce71c701fa48acef236aa7bbe4a",
+      "bands": "visual (red,green,blue, 8-bit)",
+      "pixel_m": 10,
+      "scale": 4,
+      "extent_m": 1200,
+      "plot_outline": true,
+      "legend": null,
+      "bbox_lonlat": [
+        98.377545,
+        18.298291,
+        98.388938,
+        18.309173
+      ]
+    },
+    {
+      "kind": "falsecolor",
+      "date": "2025-02-22",
+      "date_b": null,
+      "file": "falsecolor_2025-02-22.png",
+      "sha256": "0x5dce386c8357ab0d1bdff6d440091dbb1bb2b5fa35baa98ced39681782e6320e",
+      "bands": "swir22,nir08,red",
+      "pixel_m": 20,
+      "scale": 8,
+      "extent_m": 1200,
+      "plot_outline": true,
+      "legend": {
+        "type": "linear_stretch",
+        "unit": "surface reflectance, 0 to 1",
+        "fixed": true,
+        "channels": {
+          "red": {
+            "band": "swir22",
+            "min": 0,
+            "max": 0.4
+          },
+          "green": {
+            "band": "nir08",
+            "min": 0,
+            "max": 0.5
+          },
+          "blue": {
+            "band": "red",
+            "min": 0,
+            "max": 0.25
+          }
+        },
+        "note": "The same stretch is used for every date and every plot, so pictures can be compared."
+      },
+      "bbox_lonlat": [
+        98.377545,
+        18.298291,
+        98.388938,
+        18.309173
+      ]
+    },
+    {
+      "kind": "falsecolor",
+      "date": "2025-02-27",
+      "date_b": null,
+      "file": "falsecolor_2025-02-27.png",
+      "sha256": "0x35506404c8ca6ad5b74973353d33ca2625ac679e51dd7b52c003e7bf561873d1",
+      "bands": "swir22,nir08,red",
+      "pixel_m": 20,
+      "scale": 8,
+      "extent_m": 1200,
+      "plot_outline": true,
+      "legend": {
+        "type": "linear_stretch",
+        "unit": "surface reflectance, 0 to 1",
+        "fixed": true,
+        "channels": {
+          "red": {
+            "band": "swir22",
+            "min": 0,
+            "max": 0.4
+          },
+          "green": {
+            "band": "nir08",
+            "min": 0,
+            "max": 0.5
+          },
+          "blue": {
+            "band": "red",
+            "min": 0,
+            "max": 0.25
+          }
+        },
+        "note": "The same stretch is used for every date and every plot, so pictures can be compared."
+      },
+      "bbox_lonlat": [
+        98.377545,
+        18.298291,
+        98.388938,
+        18.309173
+      ]
+    },
+    {
+      "kind": "nbr",
+      "date": "2025-02-22",
+      "date_b": null,
+      "file": "nbr_2025-02-22.png",
+      "sha256": "0x57b9d8a90b728e67943e543ac6fa002da8004ae14d51eb0ecad62ea6b84586e2",
+      "bands": "nir08,swir22 (scl for the clear mask)",
+      "pixel_m": 20,
+      "scale": 8,
+      "extent_m": 1200,
+      "plot_outline": true,
+      "legend": {
+        "type": "ramp",
+        "name": "viridis",
+        "quantity": "Normalised Burn Ratio",
+        "min": -0.5,
+        "max": 0.9,
+        "stops": [
+          [
+            -0.5,
+            "#440154"
+          ],
+          [
+            -0.325,
+            "#482878"
+          ],
+          [
+            -0.15,
+            "#3e4989"
+          ],
+          [
+            0.025,
+            "#31688e"
+          ],
+          [
+            0.2,
+            "#26828e"
+          ],
+          [
+            0.375,
+            "#1f9e89"
+          ],
+          [
+            0.55,
+            "#35b779"
+          ],
+          [
+            0.725,
+            "#6ece58"
+          ],
+          [
+            0.9,
+            "#fde725"
+          ]
+        ],
+        "no_data": {
+          "color": "#808080",
+          "pattern": "striped",
+          "meaning": "cloud, shadow or no data: no value"
+        }
+      },
+      "bbox_lonlat": [
+        98.377545,
+        18.298291,
+        98.388938,
+        18.309173
+      ]
+    },
+    {
+      "kind": "nbr",
+      "date": "2025-02-27",
+      "date_b": null,
+      "file": "nbr_2025-02-27.png",
+      "sha256": "0x458c676e95cae01556fd864cfec8d33cf6420cf061ee400fa06cc18fe5890306",
+      "bands": "nir08,swir22 (scl for the clear mask)",
+      "pixel_m": 20,
+      "scale": 8,
+      "extent_m": 1200,
+      "plot_outline": true,
+      "legend": {
+        "type": "ramp",
+        "name": "viridis",
+        "quantity": "Normalised Burn Ratio",
+        "min": -0.5,
+        "max": 0.9,
+        "stops": [
+          [
+            -0.5,
+            "#440154"
+          ],
+          [
+            -0.325,
+            "#482878"
+          ],
+          [
+            -0.15,
+            "#3e4989"
+          ],
+          [
+            0.025,
+            "#31688e"
+          ],
+          [
+            0.2,
+            "#26828e"
+          ],
+          [
+            0.375,
+            "#1f9e89"
+          ],
+          [
+            0.55,
+            "#35b779"
+          ],
+          [
+            0.725,
+            "#6ece58"
+          ],
+          [
+            0.9,
+            "#fde725"
+          ]
+        ],
+        "no_data": {
+          "color": "#808080",
+          "pattern": "striped",
+          "meaning": "cloud, shadow or no data: no value"
+        }
+      },
+      "bbox_lonlat": [
+        98.377545,
+        18.298291,
+        98.388938,
+        18.309173
+      ]
+    },
+    {
+      "kind": "dnbr",
+      "date": "2025-02-22",
+      "date_b": "2025-02-27",
+      "file": "dnbr_2025-02-22_2025-02-27.png",
+      "sha256": "0x39599f5f01dec24f37bfa6038bf7bc9848cf172fd4db2d30618a280b1d5be62e",
+      "bands": "nir08,swir22 (scl for the clear mask), both dates",
+      "pixel_m": 20,
+      "scale": 8,
+      "extent_m": 1200,
+      "plot_outline": true,
+      "legend": {
+        "type": "diverging",
+        "name": "PuOr",
+        "quantity": "Burn ratio before minus burn ratio after",
+        "min": -0.6,
+        "max": 0.6,
+        "stops": [
+          [
+            -0.6,
+            "#2d004b"
+          ],
+          [
+            -0.48,
+            "#542788"
+          ],
+          [
+            -0.36,
+            "#8073ac"
+          ],
+          [
+            -0.24,
+            "#b2abd2"
+          ],
+          [
+            -0.12,
+            "#d8daeb"
+          ],
+          [
+            0,
+            "#f7f7f7"
+          ],
+          [
+            0.12,
+            "#fee0b6"
+          ],
+          [
+            0.24,
+            "#fdb863"
+          ],
+          [
+            0.36,
+            "#e08214"
+          ],
+          [
+            0.48,
+            "#b35806"
+          ],
+          [
+            0.6,
+            "#7f3b08"
+          ]
+        ],
+        "threshold": 0.27,
+        "threshold_note": "A pixel counts toward the scar share if the burn ratio fell by 0.27 or more and ended at 0.10 or lower. No severity classes are shown: published classes were set on forest fires, not crop residue.",
+        "no_data": {
+          "color": "#808080",
+          "pattern": "striped",
+          "meaning": "cloud, shadow or no data: no value"
+        }
+      },
+      "bbox_lonlat": [
+        98.377545,
+        18.298291,
+        98.388938,
+        18.309173
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "NASA FIRMS VIIRS S-NPP 2025 Thailand",
+      "url": "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-snpp/2025/viirs-snpp_2025_Thailand.csv",
+      "retrieved_at": "2026-12-26T13:41:06.333Z",
+      "sha256": "0x8230e32516b5d968a445386568393b57d13dffb5754030109f848f9e0774a41f"
+    },
+    {
+      "name": "NASA FIRMS VIIRS NOAA-20 2025 Thailand",
+      "url": "https://firms.modaps.eosdis.nasa.gov/data/country/viirs-jpss1/2025/viirs-jpss1_2025_Thailand.csv",
+      "retrieved_at": "2026-12-26T14:12:42.804Z",
+      "sha256": "0x4fca7483531bcf89dd3680278b1c09efa164541de4ef35aa2036dd110e65c98b",
+      "note": "Context only. The rule does not count these detections."
+    },
+    {
+      "name": "NASA FIRMS MODIS 2025 Thailand",
+      "url": "https://firms.modaps.eosdis.nasa.gov/data/country/modis/2025/modis_2025_Thailand.csv",
+      "retrieved_at": "2026-12-26T14:12:47.702Z",
+      "sha256": "0x3e71c9ebc0e5dbc95ec6f7d61b1dae1135085fc934c0bbc846d82984e9b2e758",
+      "note": "Context only. The rule does not count these detections."
+    },
+    {
+      "name": "Copernicus Sentinel-2 L2A scene list, from Element 84 Earth Search v1",
+      "url": "https://earth-search.aws.element84.com/v1/search",
+      "retrieved_at": "2026-12-26T14:03:56.213Z",
+      "sha256": "0xcf7a643041b644b8ff2c08137910982022f3e4794c8849ebc31b12fcb860e97f",
+      "note": "Scenes with less than 40% cloud over the whole scene, one per day. The hash is of the saved scene list."
+    },
+    {
+      "name": "Copernicus Sentinel-2 L2A band files on AWS (sentinel-cogs)",
+      "url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/",
+      "retrieved_at": "2026-12-26T14:03:56.213Z",
+      "sha256": "0x8f65c564ea645e367a189fbb49f0f18466bc28862addc9b8042a9f43f053f94c",
+      "note": "The hash is of the sorted list of hashes of the 133 band windows read for this plot."
+    }
+  ],
+  "limits": [
+    "The satellite data is from the 2025 season (2025-01-01 to 2025-05-31). It has nothing to do with the live air sensor at the venue.",
+    "The village and its participants are invented. The satellite data is real.",
+    "The plot is a 400 m square around one point, not a surveyed field boundary.",
+    "A fire point marks the centre of a satellite pixel about 375 m wide or more. It does not show which field burned.",
+    "The rule counts a fire point when its east and north offsets from the plot centre are both 390 m or less (a square, so up to about 550 m at a corner). A counted fire point can therefore lie outside the plot, and further away than 390 m in a straight line.",
+    "The rule can miss small or cool fires, and fires that happen under cloud or between satellite passes.",
+    "Ploughing, harvest, flooding and cloud shadow can lower the burn ratio and look like a burn scar.",
+    "Only scenes with less than 40% cloud over the whole scene are requested, one per day. Days without a clear image of the plot are not checked.",
+    "The cloud mask is the Sentinel-2 scene classification. It can miss thin cloud and cloud shadow.",
+    "The thresholds were set by the team for this prototype and have not been tested against ground truth. No accuracy figure exists.",
+    "This plot was picked on purpose as a clear case and is centred on one of the strongest fire points in the area. It says nothing about how often the rule is right.",
+    "ESA WorldCover 2021 classes the plot as 84% tree cover, 16% grassland. Less than half of it is cropland, so the pictures do not show burning of crop residue on a field.",
+    "Only VIIRS S-NPP fire points count under the rule. Fire points of NOAA-20 and MODIS are listed for context; a MODIS pixel is about 1 km wide or more."
+  ]
+}

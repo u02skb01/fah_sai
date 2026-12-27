@@ -1,0 +1,479 @@
+{
+  "compared_at": "2026-12-26T14:29:39Z",
+  "lab": "/path/to/fahsai-build/wt-evidence/evidence-lab",
+  "testcopy": "/tmp/fahsai-scratch/testcopy",
+  "our_source_sha256": {
+    "src/rule.js": "0x5851d9eea52dea1a65609e5836b19bb9aeda815cfeca34c1a2cc2e25dc88f1b6",
+    "src/analyse.js": "0x2a98e2a7a7ecdf8d28ca1f85eaf41b1056f8cd5d266760907750edfc88c4c2ca",
+    "src/cache.js": "0xd9b3ce857f3e5301d071804122846158295d0693ce72ab4566ef806b533957fa",
+    "src/scan.js": "0xd5b289ebb2e4ce24e6aa5b709794c615588df53593c0a7c91bf7ea3ed52367ec"
+  },
+  "his_source_sha256": {
+    "verifier/check.js": "0x4ca018349086db39cf7ba9ddb246c2519067daaca8946604acfdaa702a4a532c",
+    "verifier/lib.js": "0xe8ea4f84ed4001149e71fef3f9988e54c0fe0ad2f96d531e4a98a96ff388fa33"
+  },
+  "rows": [
+    {
+      "id": "plot-c",
+      "kind": "plot",
+      "his_result": "unclear",
+      "ours_result": "unclear",
+      "ours_reason": "fire_no_scar",
+      "ours_file": "out/plot-c/analysis.json",
+      "ours_generated_at": "2026-12-26T14:25:32Z",
+      "ours_generator": {
+        "package": "evidence-lab",
+        "version": "0.1.0",
+        "git": "uncommitted (base 1b1f6f8)",
+        "node": "v26.5.1"
+      },
+      "ours_sha256": "0xc7549a72804b9e5c7f596f24a30a57b3906f2cc264d8795f92820875f6c27b06",
+      "his_sha256": "0xe5da686a6580af348f0c03f782324a79b064a4bff2ac7bd4dbbbb8a7289bd7db",
+      "pictures": [
+        {
+          "file": "before.png",
+          "date": "2025-03-04",
+          "compared": true,
+          "his_sha256_in_evidence_is_file_sha256": true,
+          "file_bytes_equal": true,
+          "size": [
+            480,
+            480
+          ],
+          "pixels_equal": true
+        },
+        {
+          "file": "after.png",
+          "date": "2025-03-07",
+          "compared": true,
+          "his_sha256_in_evidence_is_file_sha256": true,
+          "file_bytes_equal": true,
+          "size": [
+            480,
+            480
+          ],
+          "pixels_equal": true
+        }
+      ],
+      "fields_compared": [
+        "result",
+        "firePoints (date, time, confidence, frp; in order)",
+        "burnScar (sharePct, before, after, found)",
+        "burnScar.sharePct vs our rounded share_rule",
+        "imagesUsed (dates, in order)",
+        "rules (constants, with key order)",
+        "picture dates (before, after)",
+        "plot (id, name, season)",
+        "plotHash vs sha256 of our plot file",
+        "unclear reason (ours) vs reason implied by his file",
+        "picture before.png pixels equal to our truecolor_2025-03-04.png",
+        "picture after.png pixels equal to our truecolor_2025-03-07.png"
+      ],
+      "match": true,
+      "differences": []
+    },
+    {
+      "id": "public-clean",
+      "kind": "plot",
+      "his_result": "clean",
+      "ours_result": "clean",
+      "ours_reason": null,
+      "ours_file": "out/public-clean/analysis.json",
+      "ours_generated_at": "2026-12-26T14:25:33Z",
+      "ours_generator": {
+        "package": "evidence-lab",
+        "version": "0.1.0",
+        "git": "uncommitted (base 1b1f6f8)",
+        "node": "v26.5.1"
+      },
+      "ours_sha256": "0x0962a7c4505df7deb93829db65e33c8962c087c59e7429b1b6c475b7cb07b75a",
+      "his_sha256": "0x4e4be2e823087f5195d3d573784979c273de5ce0ee1268fc68bd3fc157221e36",
+      "pictures": [
+        {
+          "file": "before.png",
+          "date": "2025-02-07",
+          "compared": true,
+          "his_sha256_in_evidence_is_file_sha256": true,
+          "file_bytes_equal": true,
+          "size": [
+            480,
+            480
+          ],
+          "pixels_equal": true
+        },
+        {
+          "file": "after.png",
+          "date": "2025-02-12",
+          "compared": true,
+          "his_sha256_in_evidence_is_file_sha256": true,
+          "file_bytes_equal": true,
+          "size": [
+            480,
+            480
+          ],
+          "pixels_equal": true
+        }
+      ],
+      "fields_compared": [
+        "result",
+        "firePoints (date, time, confidence, frp; in order)",
+        "burnScar (sharePct, before, after, found)",
+        "burnScar.sharePct vs our rounded share_rule",
+        "imagesUsed (dates, in order)",
+        "rules (constants, with key order)",
+        "picture dates (before, after)",
+        "plot (id, name, season)",
+        "plotHash vs sha256 of our plot file",
+        "unclear reason (ours) vs reason implied by his file",
+        "picture before.png pixels equal to our truecolor_2025-02-07.png",
+        "picture after.png pixels equal to our truecolor_2025-02-12.png"
+      ],
+      "match": true,
+      "differences": []
+    },
+    {
+      "id": "public-burned",
+      "kind": "plot",
+      "his_result": "burned",
+      "ours_result": "burned",
+      "ours_reason": null,
+      "ours_file": "out/public-burned/analysis.json",
+      "ours_generated_at": "2026-12-26T14:25:32Z",
+      "ours_generator": {
+        "package": "evidence-lab",
+        "version": "0.1.0",
+        "git": "uncommitted (base 1b1f6f8)",
+        "node": "v26.5.1"
+      },
+      "ours_sha256": "0x907c88b646a227e7149b78af8d4ed688b059a0d355ca22de2b687cf71e702d5f",
+      "his_sha256": "0x4c1d1269f5800567de5849437292e2ddfb10a394e3f6374de083ae75c5615270",
+      "pictures": [
+        {
+          "file": "before.png",
+          "date": "2025-02-22",
+          "compared": true,
+          "his_sha256_in_evidence_is_file_sha256": true,
+          "file_bytes_equal": true,
+          "size": [
+            480,
+            480
+          ],
+          "pixels_equal": true
+        },
+        {
+          "file": "after.png",
+          "date": "2025-02-27",
+          "compared": true,
+          "his_sha256_in_evidence_is_file_sha256": true,
+          "file_bytes_equal": true,
+          "size": [
+            480,
+            480
+          ],
+          "pixels_equal": true
+        }
+      ],
+      "fields_compared": [
+        "result",
+        "firePoints (date, time, confidence, frp; in order)",
+        "burnScar (sharePct, before, after, found)",
+        "burnScar.sharePct vs our rounded share_rule",
+        "imagesUsed (dates, in order)",
+        "rules (constants, with key order)",
+        "picture dates (before, after)",
+        "plot (id, name, season)",
+        "plotHash vs sha256 of our plot file",
+        "unclear reason (ours) vs reason implied by his file",
+        "picture before.png pixels equal to our truecolor_2025-02-22.png",
+        "picture after.png pixels equal to our truecolor_2025-02-27.png"
+      ],
+      "match": true,
+      "differences": []
+    },
+    {
+      "id": "scan-f01",
+      "kind": "scan cell",
+      "his_result": "unclear",
+      "ours_result": "unclear",
+      "ours_reason": "fire_no_scar",
+      "ours_file": "out/scan/scan-summary.json",
+      "ours_generated_at": "2026-12-26T14:25:30Z",
+      "ours_sha256": "0xf6540bc0e67fc4ea47022fa3cf6d3f2277127291e8d59bb2bd3be930859ac078",
+      "his_sha256": "0x82a4485199d48dc126be4e4fdd1b83855d9fcba91442dff0588322f952b42502",
+      "lon": 98.366,
+      "lat": 18.318,
+      "his_fire_points": [
+        {
+          "date": "2025-03-29",
+          "time": "1938",
+          "confidence": "n",
+          "frp": 0.56
+        },
+        {
+          "date": "2025-03-29",
+          "time": "1938",
+          "confidence": "n",
+          "frp": 0.56
+        }
+      ],
+      "his_scar": {
+        "sharePct": 10,
+        "before": "2025-03-04",
+        "after": "2025-03-07",
+        "found": false
+      },
+      "his_images_used": 37,
+      "fields_compared": [
+        "result",
+        "unclear reason (scan) vs reason implied by his file",
+        "number of fire points in radius",
+        "burnScar.sharePct",
+        "burnScar before, after",
+        "burnScar.found vs largest_scar_share >= scarShare",
+        "number of images used",
+        "imagesUsed (dates, in order; ours from cache/scan)",
+        "rules (constants, with key order)",
+        "picture dates (before, after)"
+      ],
+      "match": true,
+      "differences": []
+    },
+    {
+      "id": "scan-f02",
+      "kind": "scan cell",
+      "his_result": "unclear",
+      "ours_result": "unclear",
+      "ours_reason": "fire_no_scar",
+      "ours_file": "out/scan/scan-summary.json",
+      "ours_generated_at": "2026-12-26T14:25:30Z",
+      "ours_sha256": "0xf6540bc0e67fc4ea47022fa3cf6d3f2277127291e8d59bb2bd3be930859ac078",
+      "his_sha256": "0x43c103afef84304fe95967196f4988422d3fc2046e5274efe86099da1f494ccb",
+      "lon": 98.322,
+      "lat": 18.346,
+      "his_fire_points": [
+        {
+          "date": "2025-04-22",
+          "time": "0618",
+          "confidence": "n",
+          "frp": 4.22
+        }
+      ],
+      "his_scar": {
+        "sharePct": 0.3,
+        "before": "2025-05-03",
+        "after": "2025-05-06",
+        "found": false
+      },
+      "his_images_used": 38,
+      "fields_compared": [
+        "result",
+        "unclear reason (scan) vs reason implied by his file",
+        "number of fire points in radius",
+        "burnScar.sharePct",
+        "burnScar before, after",
+        "burnScar.found vs largest_scar_share >= scarShare",
+        "number of images used",
+        "imagesUsed (dates, in order; ours from cache/scan)",
+        "rules (constants, with key order)",
+        "picture dates (before, after)"
+      ],
+      "match": true,
+      "differences": []
+    },
+    {
+      "id": "scan-f03",
+      "kind": "scan cell",
+      "his_result": "unclear",
+      "ours_result": "unclear",
+      "ours_reason": "fire_no_scar",
+      "ours_file": "out/scan/scan-summary.json",
+      "ours_generated_at": "2026-12-26T14:25:30Z",
+      "ours_sha256": "0xf6540bc0e67fc4ea47022fa3cf6d3f2277127291e8d59bb2bd3be930859ac078",
+      "his_sha256": "0xcb4455c962a2b6d0e581fadc2a49e8fdcc0ef493d5fffa640017b52ec0a62ec5",
+      "lon": 98.326,
+      "lat": 18.35,
+      "his_fire_points": [
+        {
+          "date": "2025-04-22",
+          "time": "0618",
+          "confidence": "l",
+          "frp": 4.22
+        },
+        {
+          "date": "2025-04-22",
+          "time": "0618",
+          "confidence": "n",
+          "frp": 4.22
+        }
+      ],
+      "his_scar": {
+        "sharePct": 4.8,
+        "before": "2025-02-27",
+        "after": "2025-03-02",
+        "found": false
+      },
+      "his_images_used": 36,
+      "fields_compared": [
+        "result",
+        "unclear reason (scan) vs reason implied by his file",
+        "number of fire points in radius",
+        "burnScar.sharePct",
+        "burnScar before, after",
+        "burnScar.found vs largest_scar_share >= scarShare",
+        "number of images used",
+        "imagesUsed (dates, in order; ours from cache/scan)",
+        "rules (constants, with key order)",
+        "picture dates (before, after)"
+      ],
+      "match": true,
+      "differences": []
+    },
+    {
+      "id": "scan-n01",
+      "kind": "scan cell",
+      "his_result": "clean",
+      "ours_result": "clean",
+      "ours_reason": null,
+      "ours_file": "out/scan/scan-summary.json",
+      "ours_generated_at": "2026-12-26T14:25:30Z",
+      "ours_sha256": "0xf6540bc0e67fc4ea47022fa3cf6d3f2277127291e8d59bb2bd3be930859ac078",
+      "his_sha256": "0x3a43b965eaa5d4a30177fa194bcc97a340a611dca925bd4099d147a513c6472f",
+      "lon": 98.478,
+      "lat": 18.314,
+      "his_fire_points": [],
+      "his_scar": {
+        "sharePct": 0.3,
+        "before": "2025-02-07",
+        "after": "2025-02-12",
+        "found": false
+      },
+      "his_images_used": 19,
+      "fields_compared": [
+        "result",
+        "unclear reason (scan) vs reason implied by his file",
+        "number of fire points in radius",
+        "burnScar.sharePct",
+        "burnScar before, after",
+        "burnScar.found vs largest_scar_share >= scarShare",
+        "number of images used",
+        "imagesUsed (dates, in order; ours from cache/scan)",
+        "rules (constants, with key order)",
+        "picture dates (before, after)"
+      ],
+      "match": true,
+      "differences": []
+    },
+    {
+      "id": "scan-n02",
+      "kind": "scan cell",
+      "his_result": "clean",
+      "ours_result": "clean",
+      "ours_reason": null,
+      "ours_file": "out/scan/scan-summary.json",
+      "ours_generated_at": "2026-12-26T14:25:30Z",
+      "ours_sha256": "0xf6540bc0e67fc4ea47022fa3cf6d3f2277127291e8d59bb2bd3be930859ac078",
+      "his_sha256": "0x447484a03fcef0ba650cb600ce82faa4bd95a8df27c165582b6c437c902bf47a",
+      "lon": 98.37,
+      "lat": 18.33,
+      "his_fire_points": [],
+      "his_scar": {
+        "sharePct": 12.3,
+        "before": "2025-02-05",
+        "after": "2025-02-07",
+        "found": false
+      },
+      "his_images_used": 35,
+      "fields_compared": [
+        "result",
+        "unclear reason (scan) vs reason implied by his file",
+        "number of fire points in radius",
+        "burnScar.sharePct",
+        "burnScar before, after",
+        "burnScar.found vs largest_scar_share >= scarShare",
+        "number of images used",
+        "imagesUsed (dates, in order; ours from cache/scan)",
+        "rules (constants, with key order)",
+        "picture dates (before, after)"
+      ],
+      "match": true,
+      "differences": []
+    },
+    {
+      "id": "scan-f08",
+      "kind": "scan cell",
+      "his_result": "unclear",
+      "ours_result": "unclear",
+      "ours_reason": "fire_no_scar",
+      "ours_file": "out/scan/scan-summary.json",
+      "ours_generated_at": "2026-12-26T14:25:30Z",
+      "ours_sha256": "0xf6540bc0e67fc4ea47022fa3cf6d3f2277127291e8d59bb2bd3be930859ac078",
+      "his_sha256": "0xc4f8027ec4d17dd08f7c99904844393c2ca879c0b8bd1e182c9cd261b4fb5b15",
+      "lon": 98.342,
+      "lat": 18.706,
+      "his_fire_points": [
+        {
+          "date": "2025-04-04",
+          "time": "0655",
+          "confidence": "l",
+          "frp": 8.74
+        }
+      ],
+      "his_scar": {
+        "sharePct": 3.8,
+        "before": "2025-04-01",
+        "after": "2025-04-06",
+        "found": false
+      },
+      "his_images_used": 40,
+      "fields_compared": [
+        "result",
+        "unclear reason (scan) vs reason implied by his file",
+        "number of fire points in radius",
+        "burnScar.sharePct",
+        "burnScar before, after",
+        "burnScar.found vs largest_scar_share >= scarShare",
+        "number of images used",
+        "imagesUsed (dates, in order; ours from cache/scan)",
+        "rules (constants, with key order)",
+        "picture dates (before, after)"
+      ],
+      "match": true,
+      "differences": []
+    },
+    {
+      "id": "scan-n05",
+      "kind": "scan cell",
+      "his_result": "clean",
+      "ours_result": "clean",
+      "ours_reason": null,
+      "ours_file": "out/scan/scan-summary.json",
+      "ours_generated_at": "2026-12-26T14:25:30Z",
+      "ours_sha256": "0xf6540bc0e67fc4ea47022fa3cf6d3f2277127291e8d59bb2bd3be930859ac078",
+      "his_sha256": "0x2c85052cb9c9a7599ac0905fc9e47f94c620ee3dd19372b1583a55b22d0ce36d",
+      "lon": 98.378,
+      "lat": 18.358,
+      "his_fire_points": [],
+      "his_scar": {
+        "sharePct": 7.8,
+        "before": "2025-02-10",
+        "after": "2025-02-12",
+        "found": false
+      },
+      "his_images_used": 37,
+      "fields_compared": [
+        "result",
+        "unclear reason (scan) vs reason implied by his file",
+        "number of fire points in radius",
+        "burnScar.sharePct",
+        "burnScar before, after",
+        "burnScar.found vs largest_scar_share >= scarShare",
+        "number of images used",
+        "imagesUsed (dates, in order; ours from cache/scan)",
+        "rules (constants, with key order)",
+        "picture dates (before, after)"
+      ],
+      "match": true,
+      "differences": []
+    }
+  ]
+}
