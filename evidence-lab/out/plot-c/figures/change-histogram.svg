@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="772" viewBox="0 0 1200 772" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>Plot C (invented): 10.0% of the plot meets the scar rule; the rule needs 20.0%</title>
+<desc>Number of plot pixels in each range of burn-ratio change between the before and after images, with the rule's threshold marked.</desc>
+<rect width="1200" height="772" fill="#ffffff"/>
+<text x="40" y="48" font-size="28" fill="#191919" font-weight="700">Plot C (invented): 10.0% of the plot meets the scar rule; the rule needs 20.0%</text>
+<text x="40" y="78" font-size="18" fill="#4d4d4d">Change in burn ratio (NBR) inside the plot between 4 Mar 2025 (before) and 7 Mar 2025 (after): number of pixels in each range.</text>
+<line x1="96" x2="1130" y1="462" y2="462" stroke="#e4e4e4" stroke-width="1"/>
+<text x="86" y="468" font-size="16" fill="#4d4d4d" text-anchor="end">0</text>
+<line x1="96" x2="1130" y1="402" y2="402" stroke="#e4e4e4" stroke-width="1"/>
+<text x="86" y="408" font-size="16" fill="#4d4d4d" text-anchor="end">50</text>
+<line x1="96" x2="1130" y1="342" y2="342" stroke="#e4e4e4" stroke-width="1"/>
+<text x="86" y="348" font-size="16" fill="#4d4d4d" text-anchor="end">100</text>
+<line x1="96" x2="1130" y1="282" y2="282" stroke="#e4e4e4" stroke-width="1"/>
+<text x="86" y="288" font-size="16" fill="#4d4d4d" text-anchor="end">150</text>
+<line x1="96" x2="1130" y1="222" y2="222" stroke="#e4e4e4" stroke-width="1"/>
+<text x="86" y="228" font-size="16" fill="#4d4d4d" text-anchor="end">200</text>
+<line x1="96" x2="1130" y1="162" y2="162" stroke="#e4e4e4" stroke-width="1"/>
+<text x="86" y="168" font-size="16" fill="#4d4d4d" text-anchor="end">250</text>
+<text x="30" y="312" font-size="16" fill="#4d4d4d" text-anchor="middle" transform="rotate(-90 30 312)">Pixels</text>
+<text x="160.6" y="454" font-size="16" fill="#191919" text-anchor="middle">0</text>
+<text x="160.6" y="488" font-size="16" fill="#191919" text-anchor="middle">below −0.2</text>
+<path class="hist-bar" data-count="4" data-from="-0.2" data-to="-0.1" d="M241.3 462 V461.2 q0 -4 4 -4 H334.5 q4 0 4 4 V462 z" fill="#b4bcc6"/>
+<text x="289.9" y="449.2" font-size="16" fill="#191919" text-anchor="middle">4</text>
+<text x="289.9" y="488" font-size="16" fill="#191919" text-anchor="middle">−0.2 to −0.1</text>
+<path class="hist-bar" data-count="94" data-from="-0.1" data-to="0" d="M370.5 462 V353.2 q0 -4 4 -4 H463.8 q4 0 4 4 V462 z" fill="#b4bcc6"/>
+<text x="419.1" y="341.2" font-size="16" fill="#191919" text-anchor="middle">94</text>
+<text x="419.1" y="488" font-size="16" fill="#191919" text-anchor="middle">−0.1 to 0</text>
+<path class="hist-bar" data-count="224" data-from="0" data-to="0.1" d="M499.8 462 V197.2 q0 -4 4 -4 H593 q4 0 4 4 V462 z" fill="#b4bcc6"/>
+<text x="548.4" y="185.2" font-size="16" fill="#191919" text-anchor="middle">224</text>
+<text x="548.4" y="488" font-size="16" fill="#191919" text-anchor="middle">0 to 0.1</text>
+<path class="hist-bar" data-count="38" data-from="0.1" data-to="0.27" d="M629 462 V420.4 q0 -4 4 -4 H722.3 q4 0 4 4 V462 z" fill="#b4bcc6"/>
+<text x="677.6" y="408.4" font-size="16" fill="#191919" text-anchor="middle">38</text>
+<text x="677.6" y="488" font-size="16" fill="#191919" text-anchor="middle">0.1 to 0.27</text>
+<path class="hist-bar" data-count="14" data-from="0.27" data-to="0.44" d="M758.3 462 V449.2 q0 -4 4 -4 H851.5 q4 0 4 4 V462 z" fill="#257de0"/>
+<text x="806.9" y="437.2" font-size="16" fill="#191919" text-anchor="middle" font-weight="700">14</text>
+<text x="806.9" y="488" font-size="16" fill="#191919" text-anchor="middle">0.27 to 0.44</text>
+<path class="hist-bar" data-count="10" data-from="0.44" data-to="0.66" d="M887.5 462 V454 q0 -4 4 -4 H980.8 q4 0 4 4 V462 z" fill="#257de0"/>
+<text x="936.1" y="442" font-size="16" fill="#191919" text-anchor="middle" font-weight="700">10</text>
+<text x="936.1" y="488" font-size="16" fill="#191919" text-anchor="middle">0.44 to 0.66</text>
+<path class="hist-bar" data-count="16" data-from="0.66" data-to="2" d="M1016.8 462 V446.8 q0 -4 4 -4 H1110 q4 0 4 4 V462 z" fill="#257de0"/>
+<text x="1065.4" y="434.8" font-size="16" fill="#191919" text-anchor="middle" font-weight="700">16</text>
+<text x="1065.4" y="488" font-size="16" fill="#191919" text-anchor="middle">0.66 or more</text>
+<line x1="96" x2="1130" y1="462" y2="462" stroke="#9a9a9a" stroke-width="1.5"/>
+<line class="threshold" data-value="0.27" x1="742.3" x2="742.3" y1="128" y2="496" stroke="#191919" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="752.3" y="142" font-size="16" fill="#191919" font-weight="700">First test of the rule: fell by 0.27 or more (blue bars)</text>
+<text x="613" y="520" font-size="16" fill="#4d4d4d" text-anchor="middle">Fall in burn ratio from the before image to the after image (before minus after). Below 0 means it rose.</text>
+<rect x="40" y="532" width="1120" height="104" rx="6" fill="#f6f6f6"/>
+<text x="60" y="560" font-size="18" fill="#191919" class="hist-words">40 of 400 compared pixels (10.0%) fell by 0.27 or more (blue bars).</text>
+<text x="60" y="588" font-size="18" fill="#191919" font-weight="700" class="hist-words">Second test: the pixel must also end at or below 0.10. 40 of 400 pixels (10.0%) meet both tests.</text>
+<text x="60" y="616" font-size="18" fill="#191919" class="hist-words">The rule needs at least 20.0% of the plot, so this pair does not count as a burn scar.</text>
+<text x="40" y="662" font-size="16" fill="#4d4d4d">The ranges are not equally wide; each bar is labelled with its range.</text>
+<line x1="40" x2="1160" y1="682" y2="682" stroke="#e4e4e4" stroke-width="1"/>
+<text x="40" y="700" font-size="16" fill="#4d4d4d">Sources: NASA FIRMS VIIRS S-NPP 2025 Thailand; NASA FIRMS VIIRS NOAA-20 2025 Thailand; NASA FIRMS MODIS 2025 Thailand; Copernicus</text>
+<text x="40" y="722" font-size="16" fill="#4d4d4d">Sentinel-2 L2A scene list, from Element 84 Earth Search v1; Copernicus Sentinel-2 L2A band files on AWS (sentinel-cogs). Season 2025-01-01 to</text>
+<text x="40" y="744" font-size="16" fill="#4d4d4d">2025-05-31. Invented village, real satellite data.</text>
+
+</svg>

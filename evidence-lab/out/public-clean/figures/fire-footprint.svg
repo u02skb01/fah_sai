@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="369" viewBox="0 0 1200 369" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>Public example, clean (no village): no fire detection listed near the plot</title>
+<desc>States that the analysis lists no fire detection for this plot.</desc>
+<rect width="1200" height="369" fill="#ffffff"/>
+<text x="40" y="48" font-size="28" fill="#191919" font-weight="700">Public example, clean (no village): no fire detection listed near the plot</text>
+<rect x="40" y="91" width="1120" height="92" rx="6" fill="#f6f6f6"/>
+<text x="64" y="131" font-size="22" fill="#191919" font-weight="700" class="no-fire">No fire detection is listed for this plot in the season (1 Jan to 31 May 2025).</text>
+<text x="64" y="163" font-size="18" fill="#4d4d4d">There is no fire pixel to draw, so no diagram is shown.</text>
+<text x="40" y="217" font-size="18" fill="#191919">A fire point marks the centre of a satellite pixel about 375 m wide or more. It does not show which field burned.</text>
+<text x="40" y="248" font-size="18" fill="#191919">The rule can miss small or cool fires, and fires that happen under cloud or between satellite passes.</text>
+<line x1="40" x2="1160" y1="279" y2="279" stroke="#e4e4e4" stroke-width="1"/>
+<text x="40" y="297" font-size="16" fill="#4d4d4d">Sources: NASA FIRMS VIIRS S-NPP 2025 Thailand; NASA FIRMS VIIRS NOAA-20 2025 Thailand; NASA FIRMS MODIS 2025 Thailand; Copernicus</text>
+<text x="40" y="319" font-size="16" fill="#4d4d4d">Sentinel-2 L2A scene list, from Element 84 Earth Search v1; Copernicus Sentinel-2 L2A band files on AWS (sentinel-cogs). Season 2025-01-01 to</text>
+<text x="40" y="341" font-size="16" fill="#4d4d4d">2025-05-31. Invented village, real satellite data.</text>
+
+</svg>

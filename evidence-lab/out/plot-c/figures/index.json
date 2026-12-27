@@ -1,0 +1,69 @@
+{
+  "schema": "fahsai.figures-index/1",
+  "generated_at": "2026-12-26T19:18:37Z",
+  "fixture": false,
+  "source_file": "analysis.json",
+  "source_analysis_sha256": "0xc7549a72804b9e5c7f596f24a30a57b3906f2cc264d8795f92820875f6c27b06",
+  "note": "Each figure is a self-contained SVG for a plain <img> tag. Design width 1200 px.",
+  "figures": [
+    {
+      "file": "timeseries.svg",
+      "title": "Plot C (invented): burn ratio over the season",
+      "what_it_shows": "Burn ratio of every clear image (median with the p10 to p90 range), images left out for cloud as ticks, fire-detection dates, the before/after pair the rule used, and the rule's 'ends at or below' line. No line crosses a gap longer than 15 days.",
+      "source_analysis_sha256": "0xc7549a72804b9e5c7f596f24a30a57b3906f2cc264d8795f92820875f6c27b06",
+      "generated_at": "2026-12-26T19:18:37Z",
+      "fixture": false,
+      "bytes": 23690
+    },
+    {
+      "file": "fire-footprint.svg",
+      "title": "Plot C (invented): fire-detection pixels and the plot, to scale",
+      "what_it_shows": "The plot square with each fire detection's satellite pixel at its real size and offset. A fire detection marks a satellite pixel this size, not a field.",
+      "source_analysis_sha256": "0xc7549a72804b9e5c7f596f24a30a57b3906f2cc264d8795f92820875f6c27b06",
+      "generated_at": "2026-12-26T19:18:37Z",
+      "fixture": false,
+      "bytes": 12435
+    },
+    {
+      "file": "change-histogram.svg",
+      "title": "Plot C (invented): change in burn ratio inside the plot",
+      "what_it_shows": "Number of plot pixels in each range of burn-ratio change between the before and after images, with the rule's threshold and the share that meets the rule.",
+      "source_analysis_sha256": "0xc7549a72804b9e5c7f596f24a30a57b3906f2cc264d8795f92820875f6c27b06",
+      "generated_at": "2026-12-26T19:18:37Z",
+      "fixture": false,
+      "bytes": 6234
+    },
+    {
+      "file": "evidence-panel.svg",
+      "title": "Plot C (invented): before and after pictures",
+      "what_it_shows": "Before and after pictures in true colour, false colour (infrared) and burn ratio, plus the change picture, with their colour scales. The pictures are embedded unchanged.",
+      "pictures_embedded": 7,
+      "not_shown": [],
+      "source_analysis_sha256": "0xc7549a72804b9e5c7f596f24a30a57b3906f2cc264d8795f92820875f6c27b06",
+      "generated_at": "2026-12-26T19:18:37Z",
+      "fixture": false,
+      "bytes": 218921
+    },
+    {
+      "file": "evidence-panel-fire-1.svg",
+      "title": "Plot C (invented): pictures around the fire detection of 29 Mar 2025",
+      "what_it_shows": "Extra figure. The same panel as evidence-panel.svg for the image pair the analysis lists around a fire-detection date, when that is not the pair the rule used.",
+      "extra": true,
+      "pictures_embedded": 7,
+      "not_shown": [],
+      "source_analysis_sha256": "0xc7549a72804b9e5c7f596f24a30a57b3906f2cc264d8795f92820875f6c27b06",
+      "generated_at": "2026-12-26T19:18:37Z",
+      "fixture": false,
+      "bytes": 252840
+    },
+    {
+      "file": "rule-trace.svg",
+      "title": "Plot C (invented): the rule, test by test",
+      "what_it_shows": "Each test of the rule with the value found, the value needed and whether it was met, the result in words, and every data-quality warning in full.",
+      "source_analysis_sha256": "0xc7549a72804b9e5c7f596f24a30a57b3906f2cc264d8795f92820875f6c27b06",
+      "generated_at": "2026-12-26T19:18:37Z",
+      "fixture": false,
+      "bytes": 7538
+    }
+  ]
+}

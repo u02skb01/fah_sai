@@ -1,0 +1,33 @@
+{
+  "schema": "fahsai.evidence-index/1",
+  "fixture": false,
+  "generated_at": "2026-12-26T14:25:33Z",
+  "plots": [
+    {
+      "id": "plot-c",
+      "dir": "plot-c",
+      "analysis": "plot-c/analysis.json",
+      "location_public": true,
+      "result": "unclear",
+      "fixture": false
+    },
+    {
+      "id": "public-burned",
+      "dir": "public-burned",
+      "analysis": "public-burned/analysis.json",
+      "location_public": true,
+      "result": "burned",
+      "fixture": false
+    },
+    {
+      "id": "public-clean",
+      "dir": "public-clean",
+      "analysis": "public-clean/analysis.json",
+      "location_public": true,
+      "result": "clean",
+      "fixture": false
+    }
+  ],
+  "region": "region/region.json",
+  "scan": "scan/scan-summary.json"
+}

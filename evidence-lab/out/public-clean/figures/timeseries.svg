@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="844" viewBox="0 0 1200 844" role="img" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+<title>Public example, clean (no village): the rule says clean (no burn scar large enough, no fire detection counted)</title>
+<desc>Burn ratio of each clear satellite image over the season, with images left out for cloud, fire-detection dates and the image pair the rule used.</desc>
+<rect width="1200" height="844" fill="#ffffff"/>
+<text x="40" y="48" font-size="28" fill="#191919" font-weight="700">Public example, clean (no village): the rule says clean (no burn scar large</text>
+<text x="40" y="83" font-size="28" fill="#191919" font-weight="700">enough, no fire detection counted)</text>
+<text x="40" y="113" font-size="18" fill="#4d4d4d">Burn ratio (NBR) inside the 400 m plot, one mark per clear Sentinel-2 image, 1 Jan to 31 May 2025. The burn ratio drops sharply after</text>
+<text x="40" y="138" font-size="18" fill="#4d4d4d">a burn.</text>
+<line x1="52" x2="52" y1="159.56" y2="181.56" stroke="#9dc8f7" stroke-width="4" stroke-linecap="round"/><circle cx="52" cy="170.56" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<text x="72" y="176" font-size="16" fill="#4d4d4d">Clear image (19): median in the plot; the bar spans the middle 80% of its pixels (p10 to p90)</text>
+<line x1="52" x2="52" y1="192.56" y2="206.56" stroke="#8a8a8a" stroke-width="3"/>
+<text x="72" y="205" font-size="16" fill="#4d4d4d">Image left out, cloud over the plot (1): tick on the time axis</text>
+<line x1="533.3600000000001" x2="567.3600000000001" y1="199.56" y2="199.56" stroke="#191919" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="575.4" y="205" font-size="16" fill="#4d4d4d">Rule: a scar pixel must end at or below 0.10</text>
+<rect x="40" y="218.56" width="24" height="20" fill="#dbe9fb"/><circle cx="52" cy="228.56" r="8" fill="none" stroke="#191919" stroke-width="2"/>
+<text x="72" y="234" font-size="16" fill="#4d4d4d">Before/after pair the rule used</text>
+<rect x="323.2800000000001" y="218.56" width="24" height="20" fill="#efefef" stroke="#9a9a9a" stroke-width="1"/>
+<text x="355.3" y="234" font-size="16" fill="#4d4d4d">No clear image for more than 15 days</text>
+<rect class="gap-band" data-days="23" x="968.2" y="352" width="159.8" height="340" fill="#efefef"/>
+<text x="1048.1" y="654" font-size="16" fill="#4d4d4d" text-anchor="middle">No clear image</text>
+<text x="1048.1" y="676" font-size="16" fill="#4d4d4d" text-anchor="middle">23 days</text>
+<rect class="pair-band" x="343" y="352" width="34.7" height="340" fill="#dbe9fb"/>
+<line x1="86" x2="1128" y1="692" y2="692" stroke="#e4e4e4" stroke-width="1"/>
+<text x="76" y="698" font-size="16" fill="#4d4d4d" text-anchor="end">−0.5</text>
+<line x1="86" x2="1128" y1="635.3" y2="635.3" stroke="#e4e4e4" stroke-width="1"/>
+<text x="76" y="641.3" font-size="16" fill="#4d4d4d" text-anchor="end">−0.25</text>
+<line x1="86" x2="1128" y1="578.7" y2="578.7" stroke="#e4e4e4" stroke-width="1"/>
+<text x="76" y="584.7" font-size="16" fill="#4d4d4d" text-anchor="end">0</text>
+<line x1="86" x2="1128" y1="522" y2="522" stroke="#e4e4e4" stroke-width="1"/>
+<text x="76" y="528" font-size="16" fill="#4d4d4d" text-anchor="end">0.25</text>
+<line x1="86" x2="1128" y1="465.3" y2="465.3" stroke="#e4e4e4" stroke-width="1"/>
+<text x="76" y="471.3" font-size="16" fill="#4d4d4d" text-anchor="end">0.5</text>
+<line x1="86" x2="1128" y1="408.7" y2="408.7" stroke="#e4e4e4" stroke-width="1"/>
+<text x="76" y="414.7" font-size="16" fill="#4d4d4d" text-anchor="end">0.75</text>
+<line x1="86" x2="1128" y1="352" y2="352" stroke="#e4e4e4" stroke-width="1"/>
+<text x="76" y="358" font-size="16" fill="#4d4d4d" text-anchor="end">1</text>
+<text x="193.7" y="736" font-size="16" fill="#4d4d4d" text-anchor="middle">Jan 2025</text>
+<line x1="301.3" x2="301.3" y1="352" y2="692" stroke="#e4e4e4" stroke-width="1"/>
+<text x="398.6" y="736" font-size="16" fill="#4d4d4d" text-anchor="middle">Feb</text>
+<line x1="495.9" x2="495.9" y1="352" y2="692" stroke="#e4e4e4" stroke-width="1"/>
+<text x="603.5" y="736" font-size="16" fill="#4d4d4d" text-anchor="middle">Mar</text>
+<line x1="711.2" x2="711.2" y1="352" y2="692" stroke="#e4e4e4" stroke-width="1"/>
+<text x="815.4" y="736" font-size="16" fill="#4d4d4d" text-anchor="middle">Apr</text>
+<line x1="919.6" x2="919.6" y1="352" y2="692" stroke="#e4e4e4" stroke-width="1"/>
+<text x="1023.8" y="736" font-size="16" fill="#4d4d4d" text-anchor="middle">May</text>
+<line x1="86" x2="1128" y1="692" y2="692" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="30" y="522" font-size="16" fill="#4d4d4d" text-anchor="middle" transform="rotate(-90 30 522)">Burn ratio</text>
+<line class="rule-line" x1="86" x2="1128" y1="556" y2="556" stroke="#191919" stroke-width="1.5" stroke-dasharray="7 5"/>
+<text x="1136" y="562" font-size="16" fill="#191919" font-weight="700">0.10</text>
+<line class="range" x1="99.9" x2="99.9" y1="458.4" y2="559.5" stroke="#9dc8f7" stroke-width="3" stroke-linecap="round"/>
+<line class="range" x1="169.4" x2="169.4" y1="470.7" y2="563.5" stroke="#9dc8f7" stroke-width="3" stroke-linecap="round"/>
+<line class="range" x1="204.1" x2="204.1" y1="474.3" y2="561.6" stroke="#9dc8f7" stroke-width="3" stroke-linecap="round"/>
+<line class="range" x1="238.8" x2="238.8" y1="480.6" y2="568" stroke="#9dc8f7" stroke-width="3" stroke-linecap="round"/>
+<line class="range" x1="308.3" x2="308.3" y1="487.6" y2="570.6" stroke="#9dc8f7" stroke-width="3" stroke-linecap="round"/>
+<line class="range" x1="343" x2="343" y1="390.3" y2="560.3" stroke="#9dc8f7" stroke-width="3" stroke-linecap="round"/>
+<line class="range" x1="377.8" x2="377.8" y1="497.6" y2="574" stroke="#9dc8f7" stroke-width="3" stroke-linecap="round"/>
+<line class="range" x1="412.5" x2="412.5" y1="402.5" y2="568.6" stroke="#9dc8f7" stroke-width="3" stroke-linecap="round"/>
+<line class="range" x1="447.2" x2="447.2" y1="409.2" y2="576.1" stroke="#9dc8f7" stroke-width="3" stroke-linecap="round"/>
+<line class="range" x1="482" x2="482" y1="407.2" y2="558.3" stroke="#9dc8f7" stroke-width="3" stroke-linecap="round"/>
+<line class="range" x1="516.7" x2="516.7" y1="418.6" y2="579.8" stroke="#9dc8f7" stroke-width="3" stroke-linecap="round"/>
+<line class="range" x1="586.2" x2="586.2" y1="502.9" y2="581.2" stroke="#9dc8f7" stroke-width="3" stroke-linecap="round"/>
+<line class="range" x1="655.6" x2="655.6" y1="500.6" y2="581.5" stroke="#9dc8f7" stroke-width="3" stroke-linecap="round"/>
+<line class="range" x1="690.4" x2="690.4" y1="501.6" y2="573" stroke="#9dc8f7" stroke-width="3" stroke-linecap="round"/>
+<line class="range" x1="759.8" x2="759.8" y1="490.7" y2="565.6" stroke="#9dc8f7" stroke-width="3" stroke-linecap="round"/>
+<line class="range" x1="773.7" x2="773.7" y1="492.2" y2="566.2" stroke="#9dc8f7" stroke-width="3" stroke-linecap="round"/>
+<line class="range" x1="829.3" x2="829.3" y1="481.2" y2="550.1" stroke="#9dc8f7" stroke-width="3" stroke-linecap="round"/>
+<line class="range" x1="864" x2="864" y1="493.3" y2="561" stroke="#9dc8f7" stroke-width="3" stroke-linecap="round"/>
+<line class="range" x1="968.2" x2="968.2" y1="475.6" y2="538.3" stroke="#9dc8f7" stroke-width="3" stroke-linecap="round"/>
+<line class="series-seg" data-from="2025-01-03" data-to="2025-01-13" data-gap-days="10" x1="99.9" y1="515.5" x2="169.4" y2="525.2" stroke="#257de0" stroke-width="2"/>
+<line class="series-seg" data-from="2025-01-13" data-to="2025-01-18" data-gap-days="5" x1="169.4" y1="525.2" x2="204.1" y2="521.5" stroke="#257de0" stroke-width="2"/>
+<line class="series-seg" data-from="2025-01-18" data-to="2025-01-23" data-gap-days="5" x1="204.1" y1="521.5" x2="238.8" y2="528.3" stroke="#257de0" stroke-width="2"/>
+<line class="series-seg" data-from="2025-01-23" data-to="2025-02-02" data-gap-days="10" x1="238.8" y1="528.3" x2="308.3" y2="533.6" stroke="#257de0" stroke-width="2"/>
+<line class="series-seg" data-from="2025-02-02" data-to="2025-02-07" data-gap-days="5" x1="308.3" y1="533.6" x2="343" y2="488.8" stroke="#257de0" stroke-width="2"/>
+<line class="series-seg" data-from="2025-02-07" data-to="2025-02-12" data-gap-days="5" x1="343" y1="488.8" x2="377.8" y2="540" stroke="#257de0" stroke-width="2"/>
+<line class="series-seg" data-from="2025-02-12" data-to="2025-02-17" data-gap-days="5" x1="377.8" y1="540" x2="412.5" y2="505.6" stroke="#257de0" stroke-width="2"/>
+<line class="series-seg" data-from="2025-02-17" data-to="2025-02-22" data-gap-days="5" x1="412.5" y1="505.6" x2="447.2" y2="511.6" stroke="#257de0" stroke-width="2"/>
+<line class="series-seg" data-from="2025-02-22" data-to="2025-02-27" data-gap-days="5" x1="447.2" y1="511.6" x2="482" y2="490.2" stroke="#257de0" stroke-width="2"/>
+<line class="series-seg" data-from="2025-02-27" data-to="2025-03-04" data-gap-days="5" x1="482" y1="490.2" x2="516.7" y2="517.3" stroke="#257de0" stroke-width="2"/>
+<line class="series-seg" data-from="2025-03-04" data-to="2025-03-14" data-gap-days="10" x1="516.7" y1="517.3" x2="586.2" y2="546" stroke="#257de0" stroke-width="2"/>
+<line class="series-seg" data-from="2025-03-14" data-to="2025-03-24" data-gap-days="10" x1="586.2" y1="546" x2="655.6" y2="548.7" stroke="#257de0" stroke-width="2"/>
+<line class="series-seg" data-from="2025-03-24" data-to="2025-03-29" data-gap-days="5" x1="655.6" y1="548.7" x2="690.4" y2="545.3" stroke="#257de0" stroke-width="2"/>
+<line class="series-seg" data-from="2025-03-29" data-to="2025-04-08" data-gap-days="10" x1="690.4" y1="545.3" x2="759.8" y2="529.7" stroke="#257de0" stroke-width="2"/>
+<line class="series-seg" data-from="2025-04-08" data-to="2025-04-10" data-gap-days="2" x1="759.8" y1="529.7" x2="773.7" y2="530.8" stroke="#257de0" stroke-width="2"/>
+<line class="series-seg" data-from="2025-04-10" data-to="2025-04-18" data-gap-days="8" x1="773.7" y1="530.8" x2="829.3" y2="514.2" stroke="#257de0" stroke-width="2"/>
+<line class="series-seg" data-from="2025-04-18" data-to="2025-04-23" data-gap-days="5" x1="829.3" y1="514.2" x2="864" y2="529.6" stroke="#257de0" stroke-width="2"/>
+<line class="series-seg" data-from="2025-04-23" data-to="2025-05-08" data-gap-days="15" x1="864" y1="529.6" x2="968.2" y2="507.3" stroke="#257de0" stroke-width="2"/>
+<circle class="mark-used" data-date="2025-01-03" cx="99.9" cy="515.5" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle class="mark-used" data-date="2025-01-13" cx="169.4" cy="525.2" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle class="mark-used" data-date="2025-01-18" cx="204.1" cy="521.5" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle class="mark-used" data-date="2025-01-23" cx="238.8" cy="528.3" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle class="mark-used" data-date="2025-02-02" cx="308.3" cy="533.6" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle class="mark-used" data-date="2025-02-07" cx="343" cy="488.8" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle class="mark-used" data-date="2025-02-12" cx="377.8" cy="540" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle class="mark-used" data-date="2025-02-17" cx="412.5" cy="505.6" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle class="mark-used" data-date="2025-02-22" cx="447.2" cy="511.6" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle class="mark-used" data-date="2025-02-27" cx="482" cy="490.2" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle class="mark-used" data-date="2025-03-04" cx="516.7" cy="517.3" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle class="mark-used" data-date="2025-03-14" cx="586.2" cy="546" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle class="mark-used" data-date="2025-03-24" cx="655.6" cy="548.7" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle class="mark-used" data-date="2025-03-29" cx="690.4" cy="545.3" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle class="mark-used" data-date="2025-04-08" cx="759.8" cy="529.7" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle class="mark-used" data-date="2025-04-10" cx="773.7" cy="530.8" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle class="mark-used" data-date="2025-04-18" cx="829.3" cy="514.2" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle class="mark-used" data-date="2025-04-23" cx="864" cy="529.6" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<circle class="mark-used" data-date="2025-05-08" cx="968.2" cy="507.3" r="5" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+<line class="tick-excluded" data-date="2025-05-03" data-reason="cloud_in_plot" x1="933.5" x2="933.5" y1="695" y2="711" stroke="#8a8a8a" stroke-width="3"/>
+<circle class="pair-ring" cx="343" cy="488.8" r="10" fill="none" stroke="#191919" stroke-width="2.5"/>
+<circle class="pair-ring" cx="377.8" cy="540" r="10" fill="none" stroke="#191919" stroke-width="2.5"/>
+<rect x="149.7" y="358" width="421.5" height="28" rx="4" fill="#ffffff" stroke="#191919" stroke-width="1.5"/>
+<text x="360.4" y="378" font-size="16" fill="#191919" text-anchor="middle" font-weight="700" class="pair-label">Pair the rule used: before 7 Feb, after 12 Feb 2025</text>
+<line x1="40" x2="1160" y1="754" y2="754" stroke="#e4e4e4" stroke-width="1"/>
+<text x="40" y="772" font-size="16" fill="#4d4d4d">Sources: NASA FIRMS VIIRS S-NPP 2025 Thailand; NASA FIRMS VIIRS NOAA-20 2025 Thailand; NASA FIRMS MODIS 2025 Thailand; Copernicus</text>
+<text x="40" y="794" font-size="16" fill="#4d4d4d">Sentinel-2 L2A scene list, from Element 84 Earth Search v1; Copernicus Sentinel-2 L2A band files on AWS (sentinel-cogs). Season 2025-01-01 to</text>
+<text x="40" y="816" font-size="16" fill="#4d4d4d">2025-05-31. Invented village, real satellite data.</text>
+
+</svg>
