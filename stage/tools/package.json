@@ -1,0 +1,16 @@
+{
+  "name": "fahsai-stage-tools",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Builds and checks stage/data from real sources. Read-only: sends no transaction and holds no key.",
+  "scripts": {
+    "snapshot": "node chain-snapshot.mjs && node build-data.mjs",
+    "build": "node build-data.mjs",
+    "verify": "node verify-data.mjs",
+    "all": "node chain-snapshot.mjs && node build-data.mjs && node verify-data.mjs"
+  },
+  "dependencies": {
+    "ethers": "^6.13.0"
+  }
+}

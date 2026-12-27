@@ -1,0 +1,187 @@
+{
+  "schema": "fahsai.stage-manifest/1",
+  "fixture": false,
+  "generated_at": "2026-12-26T18:52:52.217Z",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "0x0d9e310254880255197d920bdd8e4dd0e184fcf7742baafc56640629788bba4b",
+      "bytes": 1432,
+      "origin": "made by build-data.mjs"
+    },
+    {
+      "path": "chain.json",
+      "sha256": "0x0b63a780fd1a256b2fd69f307481e3a10b1c0be0f1b3098252e421423a8c92eb",
+      "bytes": 55401,
+      "origin": "Arbitrum Sepolia RPC, read-only (chain-snapshot.mjs)"
+    },
+    {
+      "path": "evidence/example-burn/analysis.json",
+      "sha256": "0x907c88b646a227e7149b78af8d4ed688b059a0d355ca22de2b687cf71e702d5f",
+      "bytes": 43563,
+      "origin": "evidence lab, out/public-burned/analysis.json (byte-identical copy)"
+    },
+    {
+      "path": "evidence/example-burn/dnbr.png",
+      "sha256": "0x39599f5f01dec24f37bfa6038bf7bc9848cf172fd4db2d30618a280b1d5be62e",
+      "bytes": 20135,
+      "origin": "evidence lab, out/public-burned/dnbr_2025-02-22_2025-02-27.png (byte-identical copy, renamed)"
+    },
+    {
+      "path": "evidence/example-burn/falsecolor_after.png",
+      "sha256": "0x35506404c8ca6ad5b74973353d33ca2625ac679e51dd7b52c003e7bf561873d1",
+      "bytes": 13037,
+      "origin": "evidence lab, out/public-burned/falsecolor_2025-02-27.png (byte-identical copy, renamed)"
+    },
+    {
+      "path": "evidence/example-burn/falsecolor_before.png",
+      "sha256": "0x5dce386c8357ab0d1bdff6d440091dbb1bb2b5fa35baa98ced39681782e6320e",
+      "bytes": 14017,
+      "origin": "evidence lab, out/public-burned/falsecolor_2025-02-22.png (byte-identical copy, renamed)"
+    },
+    {
+      "path": "evidence/example-burn/meta.json",
+      "sha256": "0x9fddd2192cb9bd46de45eca5a22483010c97b2681a2e96524af995408c8cbbf7",
+      "bytes": 2350,
+      "origin": "made by build-data.mjs from evidence lab out/public-burned/analysis.json"
+    },
+    {
+      "path": "evidence/example-burn/nbr_after.png",
+      "sha256": "0x458c676e95cae01556fd864cfec8d33cf6420cf061ee400fa06cc18fe5890306",
+      "bytes": 13023,
+      "origin": "evidence lab, out/public-burned/nbr_2025-02-27.png (byte-identical copy, renamed)"
+    },
+    {
+      "path": "evidence/example-burn/nbr_before.png",
+      "sha256": "0x57b9d8a90b728e67943e543ac6fa002da8004ae14d51eb0ecad62ea6b84586e2",
+      "bytes": 17045,
+      "origin": "evidence lab, out/public-burned/nbr_2025-02-22.png (byte-identical copy, renamed)"
+    },
+    {
+      "path": "evidence/example-burn/truecolor_after.png",
+      "sha256": "0x843655cc1b6fae0851d7616a75d37c9545a8dce71c701fa48acef236aa7bbe4a",
+      "bytes": 42514,
+      "origin": "evidence lab, out/public-burned/truecolor_2025-02-27.png (byte-identical copy, renamed)"
+    },
+    {
+      "path": "evidence/example-burn/truecolor_before.png",
+      "sha256": "0x00543c34a210dd86db3a204ecc2401e472320f1319d3ffef0da19558159ba66f",
+      "bytes": 42815,
+      "origin": "evidence lab, out/public-burned/truecolor_2025-02-22.png (byte-identical copy, renamed)"
+    },
+    {
+      "path": "evidence/plot-c/analysis.json",
+      "sha256": "0xc7549a72804b9e5c7f596f24a30a57b3906f2cc264d8795f92820875f6c27b06",
+      "bytes": 46124,
+      "origin": "evidence lab, out/plot-c/analysis.json (byte-identical copy)"
+    },
+    {
+      "path": "evidence/plot-c/dnbr.png",
+      "sha256": "0x55a0c271e7075c179a1eaadff601e024c97928f2ef374e043d605078fae6754a",
+      "bytes": 15438,
+      "origin": "evidence lab, out/plot-c/dnbr_2025-03-04_2025-03-07.png (byte-identical copy, renamed)"
+    },
+    {
+      "path": "evidence/plot-c/falsecolor_after.png",
+      "sha256": "0x4f02ead24dff55938b34cfb265156b2d941465edc492d4d961ee5286e148a099",
+      "bytes": 12713,
+      "origin": "evidence lab, out/plot-c/falsecolor_2025-03-07.png (byte-identical copy, renamed)"
+    },
+    {
+      "path": "evidence/plot-c/falsecolor_before.png",
+      "sha256": "0xce11c64671d0f86bd6cb8ca720c6d4fe02fa9a6382664da5e216b18a4985a186",
+      "bytes": 13426,
+      "origin": "evidence lab, out/plot-c/falsecolor_2025-03-04.png (byte-identical copy, renamed)"
+    },
+    {
+      "path": "evidence/plot-c/meta.json",
+      "sha256": "0x7dcf50c3fceba169b564d333f1e21f02932dab48f31d73d534c681250bb66f9d",
+      "bytes": 2138,
+      "origin": "made by build-data.mjs from evidence lab out/plot-c/analysis.json"
+    },
+    {
+      "path": "evidence/plot-c/nbr_after.png",
+      "sha256": "0xb5f214691721e89de40df0381c77b642c804acdb10965404f52f471fc558856d",
+      "bytes": 14445,
+      "origin": "evidence lab, out/plot-c/nbr_2025-03-07.png (byte-identical copy, renamed)"
+    },
+    {
+      "path": "evidence/plot-c/nbr_before.png",
+      "sha256": "0x619b332b3279335705da5d6814f070b6a3cf7732048dd617dc2d847c4dc090e9",
+      "bytes": 14868,
+      "origin": "evidence lab, out/plot-c/nbr_2025-03-04.png (byte-identical copy, renamed)"
+    },
+    {
+      "path": "evidence/plot-c/truecolor_after.png",
+      "sha256": "0xe2c1e90823843c65a58652bb5b65fc962c271d8c681b3e242f9826bc400d4277",
+      "bytes": 43019,
+      "origin": "evidence lab, out/plot-c/truecolor_2025-03-07.png (byte-identical copy, renamed)"
+    },
+    {
+      "path": "evidence/plot-c/truecolor_before.png",
+      "sha256": "0xc4bfa5699cafcfb057e0e6445ab12ec16bfd8312d44f3c57ee97781fdc871755",
+      "bytes": 43849,
+      "origin": "evidence lab, out/plot-c/truecolor_2025-03-04.png (byte-identical copy, renamed)"
+    },
+    {
+      "path": "evidence/village-a/after.png",
+      "sha256": "0x9e3b802c35c9d7e06579cb16d5d754fb9eb488f21cd63d6dcb48a091eca46fe7",
+      "bytes": 42464,
+      "origin": "team repo at 26b50b7, evidence/village-a/after.png (byte-identical copy)"
+    },
+    {
+      "path": "evidence/village-a/before.png",
+      "sha256": "0xca19dc4df5b9bb7b932e870d055f13c501ef5d3efb6f84d34bf9a3f346021618",
+      "bytes": 42005,
+      "origin": "team repo at 26b50b7, evidence/village-a/before.png (byte-identical copy)"
+    },
+    {
+      "path": "evidence/village-a/evidence.json",
+      "sha256": "0x42525f143da150d3981db5901776595974a77c3b0a1823449f965cdc6c028eb3",
+      "bytes": 1901,
+      "origin": "team repo at 26b50b7, evidence/village-a/evidence.json (byte-identical copy)"
+    },
+    {
+      "path": "evidence/village-b/after.png",
+      "sha256": "0xe17158e7d6ce61bfd457302c67ee49ebc711ed6e4d84251c946073fcf43829b9",
+      "bytes": 41493,
+      "origin": "team repo at 26b50b7, evidence/village-b/after.png (byte-identical copy)"
+    },
+    {
+      "path": "evidence/village-b/before.png",
+      "sha256": "0xa7637d3d9214ec3bf3a94deed1e8acac2cc02910e4184ca806ff5995efd76b14",
+      "bytes": 40785,
+      "origin": "team repo at 26b50b7, evidence/village-b/before.png (byte-identical copy)"
+    },
+    {
+      "path": "evidence/village-b/evidence.json",
+      "sha256": "0xf3234a9dabf363d85713481eea3f04f13b1b8be3a8c348ad90043bd9d192c5b7",
+      "bytes": 1669,
+      "origin": "team repo at 26b50b7, evidence/village-b/evidence.json (byte-identical copy)"
+    },
+    {
+      "path": "reconciliation.json",
+      "sha256": "0xafdc191f767002e2e36cf62ba16f491d64e6ffe30158bd2dc8a202ebf32b5d4c",
+      "bytes": 1946,
+      "origin": "made by build-data.mjs from chain.json, the team repo's evidence/village-b/evidence.json and reference/teammate-dashboard/index.html"
+    },
+    {
+      "path": "region/basemap.png",
+      "sha256": "0xac2ef8a97fb1dbdd7b0ce62a6f9b91523a088218c9869a89028cb9dcd34d2507",
+      "bytes": 3940124,
+      "origin": "evidence lab, out/region/basemap.png (byte-identical copy)"
+    },
+    {
+      "path": "region/region.json",
+      "sha256": "0xa83a451f7ffa741dd1892f285c3a02f97b64bb89b9cfbe43051b6fceddd027a0",
+      "bytes": 73256,
+      "origin": "evidence lab, out/region/region.json (byte-identical copy)"
+    },
+    {
+      "path": "sensor-recorded.json",
+      "sha256": "0x063bc75023a1fdafc3c2e7d926589e3558639a657eda1f689d8e313e2c69462d",
+      "bytes": 73819,
+      "origin": "wt-station/station/data/telemetry-20261226.ndjson (every record with fixture false, in order; gas channels left out)"
+    }
+  ]
+}

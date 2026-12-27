@@ -1,0 +1,66 @@
+{
+  "fixture": false,
+  "label": "Plot C, public location",
+  "not_a_village": true,
+  "no_agreement": true,
+  "before": "2025-03-04",
+  "after": "2025-03-07",
+  "scar_share": 0.1,
+  "rule_result": "unclear",
+  "land_cover_note": null,
+  "picked_as_clear_example": false,
+  "picture_m": 1200,
+  "plot_m": 400,
+  "false_colour_bands": "short-wave infrared, near infrared, red",
+  "false_colour_bands_as_named": "swir22,nir08,red",
+  "unclear_reason": "fire_no_scar",
+  "rule_pixels": 40,
+  "compared_pixels": 400,
+  "scar_threshold": 0.2,
+  "plot_name_in_analysis": "Plot C (invented)",
+  "pictures": {
+    "truecolor_before.png": {
+      "from": "truecolor_2025-03-04.png",
+      "date": "2025-03-04",
+      "date_b": null,
+      "sha256": "0xc4bfa5699cafcfb057e0e6445ab12ec16bfd8312d44f3c57ee97781fdc871755"
+    },
+    "truecolor_after.png": {
+      "from": "truecolor_2025-03-07.png",
+      "date": "2025-03-07",
+      "date_b": null,
+      "sha256": "0xe2c1e90823843c65a58652bb5b65fc962c271d8c681b3e242f9826bc400d4277"
+    },
+    "falsecolor_before.png": {
+      "from": "falsecolor_2025-03-04.png",
+      "date": "2025-03-04",
+      "date_b": null,
+      "sha256": "0xce11c64671d0f86bd6cb8ca720c6d4fe02fa9a6382664da5e216b18a4985a186"
+    },
+    "falsecolor_after.png": {
+      "from": "falsecolor_2025-03-07.png",
+      "date": "2025-03-07",
+      "date_b": null,
+      "sha256": "0x4f02ead24dff55938b34cfb265156b2d941465edc492d4d961ee5286e148a099"
+    },
+    "nbr_before.png": {
+      "from": "nbr_2025-03-04.png",
+      "date": "2025-03-04",
+      "date_b": null,
+      "sha256": "0x619b332b3279335705da5d6814f070b6a3cf7732048dd617dc2d847c4dc090e9"
+    },
+    "nbr_after.png": {
+      "from": "nbr_2025-03-07.png",
+      "date": "2025-03-07",
+      "date_b": null,
+      "sha256": "0xb5f214691721e89de40df0381c77b642c804acdb10965404f52f471fc558856d"
+    },
+    "dnbr.png": {
+      "from": "dnbr_2025-03-04_2025-03-07.png",
+      "date": "2025-03-04",
+      "date_b": "2025-03-07",
+      "sha256": "0x55a0c271e7075c179a1eaadff601e024c97928f2ef374e043d605078fae6754a"
+    }
+  },
+  "source": "evidence lab, out/plot-c/analysis.json"
+}
