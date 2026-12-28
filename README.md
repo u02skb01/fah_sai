@@ -1,6 +1,6 @@
 # Fah Sai (ฟ้าใส, "clear sky")
 
-🏆 **3rd prize, ETHChiangmai & Longevity Hackathon 2026.** Built in two days (26 to 27 December) by a team of three.
+> 3rd prize, ETHChiangmai & Longevity Hackathon 2026. Built in two days (26 to 27 December) by a team of three.
 
 **Clean air is longevity.** If pollution persists, it could cut the average life in northern Thailand by 2.7 years ([AQLI 2025](https://aqli.epic.uchicago.edu/files/Thailand%20FactSheet_2025_FINAL.pdf), 2023 data). Crop burning is one source of that smoke, and we pay villages to stop it.
 
