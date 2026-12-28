@@ -14,6 +14,42 @@ City residents, hotels and wellness businesses pay village groups not to burn cr
 
 > **Early prototype, test network only.** The satellite data is real. The villages, funders and agreements are invented, and the money has no value. A Clean Air Certificate records checked plots and dates. It is not a carbon credit or a health claim.
 
+## The system in three layers
+```mermaid
+flowchart TB
+  subgraph HW["HARDWARE LAYER: sees"]
+    SAT["Satellites<br/>field images, fire points"]
+    AIR["Our own air sensor<br/>PM2.5 every 2 seconds"]
+  end
+  subgraph AI["AI LAYER: checks"]
+    ENG["AI engine + fixed rules<br/>compare the evidence, recommend"]
+  end
+  OP(["A person decides<br/>what to report"])
+  subgraph CH["CHAIN LAYER: pays"]
+    ESC["Escrow contract<br/>holds the money"]
+    KLE["Kleros jurors<br/>settle disputes"]
+    PAY["Payout<br/>clean: village paid<br/>burned: rest back to funder"]
+  end
+  SAT --> AI
+  AIR -.->|"context only"| AI
+  AI --> OP --> CH
+  ESC <-->|"if challenged"| KLE
+  ESC --> PAY
+  classDef hw fill:#d5f5ec,stroke:#1f9d84,color:#10302a
+  classDef ai fill:#ffe6c7,stroke:#e08a1e,color:#3a2408
+  classDef ch fill:#dfe5ff,stroke:#4a63d8,color:#141d4a
+  classDef person fill:#ffffff,stroke:#666666,color:#222222
+  class SAT,AIR hw
+  class ENG ai
+  class ESC,KLE,PAY ch
+  class OP person
+  style HW fill:none,stroke:#1f9d84
+  style AI fill:none,stroke:#e08a1e
+  style CH fill:none,stroke:#4a63d8
+```
+
+*This is the design. Today each layer runs on its own: the testnet run used the fixed rules, the AI engine runs on a stand-in program, and the air sensor feeds the portal's live strip, not the AI engine.* More detail: [architecture diagrams](docs/ARCHITECTURE.md).
+
 ## How it works
 1. **Fund:** a funder locks test USDC in the escrow.
 2. **Choose and sign:** the village sees the [residue guide](docs/residue-guide.md), picks an alternative to burning, signs, and gets 30%.
