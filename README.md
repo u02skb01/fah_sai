@@ -10,7 +10,7 @@ City residents, hotels and wellness businesses pay village groups not to burn cr
 
 *Real satellite images, invented village, simulated payment. Transaction links open our test run on another field.*
 
-Built at the ETHChiangmai & Longevity Hackathon, 26 to 27 December 2026.
+**3rd prize, ETHChiangmai & Longevity Hackathon 2026.** Built in two days (26 to 27 December) by a team of three.
 
 > **Early prototype, test network only.** The satellite data is real. The villages, funders and agreements are invented, and the money has no value. A Clean Air Certificate records checked plots and dates. It is not a carbon credit or a health claim.
 
