@@ -1,5 +1,7 @@
 # Fah Sai (ฟ้าใส, "clear sky")
 
+🏆 **3rd prize, ETHChiangmai & Longevity Hackathon 2026.** Built in two days (26 to 27 December) by a team of three.
+
 **Clean air is longevity.** If pollution persists, it could cut the average life in northern Thailand by 2.7 years ([AQLI 2025](https://aqli.epic.uchicago.edu/files/Thailand%20FactSheet_2025_FINAL.pdf), 2023 data). Crop burning is one source of that smoke, and we pay villages to stop it.
 
 City residents, hotels and wellness businesses pay village groups not to burn crop residue. Satellites check the fields, an escrow contract pays, Kleros jurors settle disputes, and the funder gets a Clean Air Certificate.
@@ -9,8 +11,6 @@ City residents, hotels and wellness businesses pay village groups not to burn cr
 ![Fah Sai portal: before and after satellite images of Village B with a burn mark, 7 USDC returned to the funder, and the dispute ruled burned](docs/images/portal-village-b.png)
 
 *Real satellite images, invented village, simulated payment. Transaction links open our test run on another field.*
-
-**3rd prize, ETHChiangmai & Longevity Hackathon 2026.** Built in two days (26 to 27 December) by a team of three.
 
 > **Early prototype, test network only.** The satellite data is real. The villages, funders and agreements are invented, and the money has no value. A Clean Air Certificate records checked plots and dates. It is not a carbon credit or a health claim.
 
