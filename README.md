@@ -1,6 +1,14 @@
 # Fah Sai (ฟ้าใส, "clear sky")
 
+**Clean air is longevity.** If pollution persists, it could cut the average life in northern Thailand by 2.7 years ([AQLI 2025](https://aqli.epic.uchicago.edu/files/Thailand%20FactSheet_2025_FINAL.pdf), 2023 data). Crop burning is one source of that smoke, and we pay villages to stop it.
+
 City residents, hotels and wellness businesses pay village groups not to burn crop residue. Satellites check the fields, an escrow contract pays, Kleros jurors settle disputes, and the funder gets a Clean Air Certificate.
+
+**[Try the portal online](https://claude.ai/artifact/84SDfJzf6NA97MWGayQWRY)** · [Kleros case 25](https://dev--kleros-v2-testnet.netlify.app/#/cases/25) · [Escrow contract](https://sepolia.arbiscan.io/address/0x3026982b5c236d6894A14659d6FDda6BA727297c)
+
+![Fah Sai portal: before and after satellite images of Village B with a burn mark, 7 USDC returned to the funder, and the dispute ruled burned](docs/images/portal-village-b.png)
+
+*Real satellite images, invented village, simulated payment. Transaction links open our test run on another field.*
 
 Built at the ETHChiangmai & Longevity Hackathon, 26 to 27 December 2026.
 
@@ -15,10 +23,12 @@ Built at the ETHChiangmai & Longevity Hackathon, 26 to 27 December 2026.
 
 Fixed rules decide the result. A local AI model can introduce the evidence to jurors in the voice of a TV lawyer, while the code writes the facts (`verifier/explain.js`). It doesn't decide anything and can't move money.
 
+In the portal, the AI engine goes further: it compares images, fire points, plant health and air quality, and weighs other causes such as a neighbour's fire or ploughing. It only recommends. A person, the operator, decides what to report.
+
 ## See it
 | What | Open it |
 |---|---|
-| **Portal:** Village A gets paid, Village B goes to dispute | Open `mock-ui/index.html?station=off` in a browser. No setup needed. Follow the [portal demo script](docs/PORTAL_DEMO.md) |
+| **Portal:** Village A gets paid, Village B goes to dispute | [Open it online](https://claude.ai/artifact/84SDfJzf6NA97MWGayQWRY), or open `mock-ui/index.html?station=off` from this repo. No setup needed. Follow the [portal demo script](docs/PORTAL_DEMO.md) |
 | **Stage view:** four-scene presentation | `cd stage && node serve.mjs`, then open `http://127.0.0.1:4173/` |
 | **AI engine:** compares images, fire points, plant health and air quality | [How it works](ai-engine/README.md) |
 | **Air station:** live PM2.5 from a physical sensor | [Set it up](station/README.md), then open the portal without `?station=off` |
@@ -78,6 +88,8 @@ node scripts/testnet.js dispute
 - `verifier/`: satellite check and AI note
 - `evidence/`: public evidence for the demo villages
 - `scripts/`: testnet run and live demo step
+- `test/`: contract tests
+- `deployments/`: contract addresses and every testnet transaction
 - `mock-ui/`: the portal
 - `ai-engine/`, `ai-engine-data/`: evidence assessment and the data it uses
 - `station/`: air sensor firmware and the laptop service that reads it
@@ -85,6 +97,7 @@ node scripts/testnet.js dispute
 - `evidence-lab/`: the satellite rule with pictures, tried on public plots
 - `qa/`, `verifier-diff/`: test records
 - `docs/`: residue guide, dispute policy, demo script, guides and contract ABIs
+- `HANDOFF.md`: working notes for the team
 
 ## Known limits
 - The testnet run covers one clean season and one dispute. The market contract is deployed, but no certificate has been listed, bought or retired on the public testnet.
