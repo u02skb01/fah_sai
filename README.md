@@ -19,7 +19,7 @@ City residents, hotels and wellness businesses pay village groups not to burn cr
 flowchart TB
   subgraph HW["HARDWARE LAYER: sees"]
     SAT["Satellites<br/>field images, fire points"]
-    AIR["Our own air sensor<br/>PM2.5 every 2 seconds"]
+    AIR["Our own air sensor<br/>PM2.5, PM10, temperature,<br/>humidity, gases (TVOC)"]
   end
   subgraph AI["AI LAYER: checks"]
     ENG["AI engine + fixed rules<br/>compare the evidence, recommend"]
@@ -67,7 +67,7 @@ In the portal, the AI engine goes further: it compares images, fire points, plan
 | **Portal:** Village A gets paid, Village B goes to dispute | [Open it online](https://claude.ai/artifact/84SDfJzf6NA97MWGayQWRY), or open `mock-ui/index.html?station=off` from this repo. No setup needed. Follow the [portal demo script](docs/PORTAL_DEMO.md) |
 | **Stage view:** four-scene presentation | `cd stage && node serve.mjs`, then open `http://127.0.0.1:4173/` |
 | **AI engine:** compares images, fire points, plant health and air quality | [How it works](ai-engine/README.md) |
-| **Air station:** live PM2.5 from a physical sensor | [Set it up](station/README.md), then open the portal without `?station=off` |
+| **Air station:** PM2.5, PM10, temperature, humidity and gases (TVOC) from a physical sensor, every 2 seconds. It also estimates CO2 and formaldehyde from the TVOC reading | [Set it up](station/README.md), then open the portal without `?station=off` |
 
 **What is real:** the satellite and air-quality data, the test-network transactions and Kleros case 25. **What is simulated:** payments in the portal, and its AI steps, which run on a stand-in program. The Claude connection is built but hasn't been run. The portal's fields are different from the fields in the testnet run below.
 
