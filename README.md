@@ -50,6 +50,12 @@ flowchart TB
 
 *This is the design. Today each layer runs on its own: the testnet run used the fixed rules, the AI engine runs on a stand-in program, and the air sensor feeds the portal's live strip, not the AI engine.* More detail: [architecture diagrams](docs/ARCHITECTURE.md).
 
+**We built the air sensor.** Here it is running at the hackathon:
+
+![Our air sensor wired to an Arduino board, with live PM2.5 on a laptop: median 13 µg/m³ in a room with an air purifier, 30 µg/m³ outside the venue](docs/images/air-station.jpg)
+
+*Real readings from one prototype, not calibrated against a reference instrument. [How it works](station/README.md).*
+
 ## How it works
 1. **Fund:** a funder locks test USDC in the escrow.
 2. **Choose and sign:** the village sees the [residue guide](docs/residue-guide.md), picks an alternative to burning, signs, and gets 30%.
